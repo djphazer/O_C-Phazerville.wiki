@@ -1,12 +1,16 @@
-"A"SR is an "Analog" Shift Register simulation with a 256-step ring buffer. When selected in one hemisphere (Unlinked Mode), it has two indexed outputs. When selected in both hemispheres (Linked Mode), the same buffer is used across all four outputs and a link icon will appear in the upper right corner of the screen.
+#generator/CV #sampler #generator/CV/sequencer  #stepped #CH2/gate/freeze #dualOutput/CVs #CH1/trig/mainClock 
+
+*"A"SR* is an "Analog" Shift Register simulation with a 256-step ring buffer.
+
+When selected in one hemisphere (Unlinked Mode), it has two indexed outputs. When selected in both hemispheres (Linked Mode), the same buffer is used across all four outputs and a link icon will appear in the upper right corner of the screen.
 
 ### I/O (Unlinked Mode)
 
-|                |              1/3            |                   2/4                                    |
-| -------------- |:---------------------------:|:--------------------------------------------------------:|
-| Trig (Digital) | Clock (Advance buffer)      | Gate freeze writing buffer                         |
-| CV In          | Signal to be sampled        | Index (n) modulation (bipolar between -32 and 32 steps)  |
-| Output         | Most recent value in buffer | Buffer value n steps back                         |
+|        |             1/3             |                           2/4                           |
+| ------ | :-------------------------: | :-----------------------------------------------------: |
+| TRIG   |   Clock (Advance buffer)    |               Gate freeze writing buffer                |
+| CV INs |    Signal to be sampled     | Index (n) modulation (bipolar between -32 and 32 steps) |
+| OUTs   | Most recent value in buffer |                Buffer value n steps back                |
 
 ### I/O (Linked Mode)
 When linked, the scale may be different for each hemisphere, but the base index will be the same (and may be modulated independently).

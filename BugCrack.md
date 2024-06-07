@@ -1,14 +1,16 @@
+#generator/audio #generator/audio/dualOutput/drum #dualChannels #dualOutput #dualInput 
+
 Bug Crack is a hi-fi replacement for BootsNCats. It has a nice and boomy kick, as well as a versatile snare/percussion channel. The snare is inspired by the FM drum voice in [Peaks](https://mutable-instruments.net/modules/peaks/), by Mutable Instruments, and can blend between a sine wave oscillator and noise source.
 
 Hear it in action: https://youtu.be/ToZaxJ_7NpM
 
 ### I/O
 
-|                |              1/3           |                   2/4                |
-| -------------- |:---------------------------:|:-------------------------------------:|
-| Trig (Digital) |  Kick drum trigger   | Snare drum trigger |
-| CV In          | Kick drum modulation (assignable) |      Snare drum modulation (assignable)      |
-| Output         |          Kick drum           |         Snare drum         |
+|        |                1/3                |                2/4                 |
+| ------ | :-------------------------------: | :--------------------------------: |
+| TRIG   |         Kick drum trigger         |         Snare drum trigger         |
+| CV INs | Kick drum modulation (assignable) | Snare drum modulation (assignable) |
+| OUTs   |             Kick drum             |             Snare drum             |
 
 
 ### UI Parameters

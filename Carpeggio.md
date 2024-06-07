@@ -1,12 +1,14 @@
+#generator/CV/quantized #generator/CV/sequencer #CH2/trig/reset
+
 Carpeggio is an arpeggiator/sequencer that uses coordinates on a 4x4 Cartesian plane to select notes. Notes can be assigned to the plane from among 55 chord patterns. Carpeggio can also be clocked and reset, to function as a more traditional arpeggiator. Additionally, any of the 16 notes may be edited on the fly, allowing Carpeggio to function as a Cartesian or traditional 16-step sequencer.
 
 ### I/O
 
-|                |              1/3           |                   2/4                |
-| -------------- |:---------------------------:|:-------------------------------------:|
-| Trig (Digital) |  Advance to the next step (x, then y)   | Reset to (1,1) |
-| CV In          | X position |      Y position       |
-| Output         |          Quantized pitch CV          |         Modulation output proportional to x*y          |
+|        |                 1/3                  |                  2/4                  |
+| ------ | :----------------------------------: | :-----------------------------------: |
+| TRIG   | Advance to the next step (x, then y) |            Reset to (1,1)             |
+| CV INs |              X position              |              Y position               |
+| OUTs   |          Quantized pitch CV          | Modulation output proportional to x*y |
 
 ### UI Parameters
 * Chord

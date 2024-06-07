@@ -1,12 +1,14 @@
-AttenOff is a dual attenuverter with a -200% to +200% range plus an offset voltage. Offsets are selectable in increments of one semitone, approximately 0.08V.
+#utility #polarizer #mixer #dualInput/inCVs #dualOutput/CVs  #CH1/trig/none #CH2/gate 
+
+*AttenOff* is a dual attenuverter with a -200% to +200% range plus an offset voltage. Offsets are selectable in increments of one semitone, approximately 0.08V.
 
 ### I/O
 
-|                |              1/3            |                   2/4                |
-| -------------- |:---------------------------:|:-------------------------------------:|
-| Trig (Digital) |  No effect                  | Mix Ch 1 into Ch 2 while Gated |
-| CV In          | Channel 1 Input             |      Channel 2 Input       |
-| Output         | Attenuverted Ch 1 input + offset  |          Attenuverted Ch 2 input + offset     |
+|        |               1/3                |               2/4                |
+| ------ | :------------------------------: | :------------------------------: |
+| TRIG   |            No effect             |   Mix CH1 into CH2 while Gated   |
+| CV INs |         Channel 1 Input          |         Channel 2 Input          |
+| OUTs   | Attenuverted Ch 1 input + offset | Attenuverted Ch 2 input + offset |
 
 ### UI Parameters
 * Ch 1 Offset voltage

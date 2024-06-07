@@ -3,3 +3,5 @@ All of the Apps included in your firmware build have Config Settings that can ch
 * Then, long-press the right encoder again.
 
 This will save the state of all applications in the module.
+
+As of v1.6.999, when storing a Preset within Hemispheres, settings are immediately written to EEPROM - no more need to manually do an EEPROM Save! Combined with Auto-save, this can result in frequent EEPROM writes... (only 100,000 write cycles are guaranteed, so use at your own risk!)

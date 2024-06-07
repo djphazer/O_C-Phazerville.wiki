@@ -1,14 +1,14 @@
-Brancher is a Bernoulli Gate, inspired by Mutable Instruments Branches. It sends incoming gate or clock to one of two outputs, based on a selected probability.
+#generator/trigger #CH1/trig/mainClock #CH2/trig/none #CH2/CV/none #aleatoric #dualOutput/triggers #CH1/trig/mainClock 
+
+*Brancher* is a Bernoulli Gate, inspired by Mutable Instruments Branches. It sends incoming gate or clock to one of two outputs, based on a selected probability.
 
 ### I/O
 
-|                |              1/3           |                   2/4                |
-| -------------- |:---------------------------:|:-------------------------------------:|
-| Trig (Digital) |  Signal (clock or gate) for routing   | No effect |
-| CV In          | Probability modulation (bipolar) |      No effect       |
-| Output         |          Output A/C           |        Output B/D        |
-
-Note that triggering the envelope in reverse does not change the CV modulation controls, meaning that CV 1 controls the effective "attack" segment regardless of direction.
+|        |                1/3                 |    2/4     |
+| ------ | :--------------------------------: | :--------: |
+| TRIG   | Signal (clock or gate) for routing | No effect  |
+| CV INs |  Probability modulation (bipolar)  | No effect  |
+| OUTs   |             Output A/C             | Output B/D |
 
 ### UI Parameters
 * Probability
