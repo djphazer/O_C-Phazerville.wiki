@@ -1,5 +1,3 @@
-#generator/CV/sequencer #CH1/trig/mainClock  #CH2/trig/reset 
-
 https://youtu.be/zsqAbNRgHJI
 
 SequenceX is an 8-step quantized sequencer, adapted from Chysn's original Sequence5.

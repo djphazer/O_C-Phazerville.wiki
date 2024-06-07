@@ -1,5 +1,3 @@
-#generator/CV #sampler #generator/CV/sequencer  #stepped #CH2/gate/freeze #dualOutput/CVs #CH1/trig/mainClock 
-
 *"A"SR* is an "Analog" Shift Register simulation with a 256-step ring buffer.
 
 When selected in one hemisphere (Unlinked Mode), it has two indexed outputs. When selected in both hemispheres (Linked Mode), the same buffer is used across all four outputs and a link icon will appear in the upper right corner of the screen.

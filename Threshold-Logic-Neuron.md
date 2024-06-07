@@ -1,5 +1,3 @@
-#logic #dualInput/inTrigs/asGates #CH1/CV/asGate #CH2/CV/none #generator/gate 
-
 https://youtu.be/NdHY-eDipkY
 
 Threshold Logic Neuron is a three-input programmable logic gate.

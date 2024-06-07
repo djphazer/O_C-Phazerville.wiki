@@ -1,5 +1,3 @@
-#CH1/trig/mainClock #CH2/trig/reset #generator/trigger #generator/CV/sequencer 
-
 https://youtu.be/qPRspJApd1Y
 
 Trigger Sequencer is a dual eight-step trigger sequencer.

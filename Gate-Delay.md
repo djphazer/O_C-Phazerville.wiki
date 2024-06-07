@@ -1,5 +1,3 @@
-#dualInput #dualOutput 
-
 Gate Delay is a dual trigger/gate delay loosely based on the Ladik S-189.
 
 ### I/O

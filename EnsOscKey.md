@@ -1,5 +1,3 @@
-#generator/CV/quantized 
-
 **EnsOscKey** was designed for use with the 4ms Ensemble Oscillator. The goal is to change the Ensemble Oscillator's **Scale** value to the appropriate chord shape, given the root, scale, and current note. Check out a [video demonstration](https://youtu.be/lqLH0176VFw?si=NIXoEPxWpawai7iP)
 
 The applet is essentially a repurposed DualQuant, another applet from Hemispheres. Some functionality and behavior is retained.

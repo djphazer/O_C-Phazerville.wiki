@@ -1,5 +1,3 @@
-#generator/trigger #dualOutput 
-
 A deluxe Euclidean pattern generator, two channels, up to 32 steps each. Using UI code from qiemem; named after adegani's version of the applet with the flexible CV Input routing. The extra zero-padding parameter makes it worthy of the *X* ;-)
 
 ### I/O

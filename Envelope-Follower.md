@@ -1,5 +1,3 @@
-#dualInput/inCVs/asAudio #dualOutput/CVs #generator/envelope #encoder/performanceReady
-
 EnvFollow is a dual envelope follower / ducker, with adjustable gain and response speed
 
 ### I/O
