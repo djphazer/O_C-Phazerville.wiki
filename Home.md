@@ -22,15 +22,15 @@ _sideNOTE:_ If applets like Stairs, Carpeggio or Shredder appear unresponsive, y
 You can reverse the scrolling direction of either/both of your encoders via the **Setup / About** app at the end of the Calibration process.
 
 ## Presets for Hemisphere
-Applet settings are not remembered unless you store to a Preset, or turn on Auto Save - both are inside [[**Hemisphere Config**|Hemisphere-Config]]. When storing a Preset, it immediately triggers an EEPROM Save (with a potential 2ms interruption, fyi) so there is no need to also long-press-save on the main menu.
+Applet settings are not remembered unless you store to a Preset, or turn on Auto Save - both are inside **[[Hemisphere Config|Hemisphere-Config]]**. When storing a Preset, it immediately triggers an EEPROM Save (with a potential 2ms interruption, fyi) so there is no need to also long-press-save on the main menu.
 
 ## Hemisphere Gestures
-* [[**Clock / Trigger Setup**|Clock-Setup]] — Dual-press both UP + DOWN buttons
+* **[[Clock / Trigger Setup|Clock-Setup]]** — Dual-press both UP + DOWN buttons
   - Adjust BPM, external sync, and per-trigger clock mult/div; remap trigger inputs; and manually perform triggers.
 * **Cycle Clock state** [Stop]->[Armed]->[Start] — Long-press Left Encoder
   - Extra VOR button on units that have it also Starts/Stops the Clock (v1.6.999)
 * **Cycle VBias offset** -5V, -3V, 0V — Dual-press both Encoders [VOR-only]
-* [[**Hemisphere Config**|Hemisphere-Config]] — Long-press DOWN button
+* **[[Hemisphere Config|Hemisphere-Config]]** — Long-press DOWN button
   - Load/save presets, adjust trigger length, screensaver, and cursor mode.
 * **Invoke screensaver/blank screen** — Long-press UP button [global] 
 * **Return to main menu** — Long-press Right Encoder [global]
