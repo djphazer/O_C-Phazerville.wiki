@@ -105,7 +105,7 @@ Applet settings are not remembered unless you store to a Preset, or turn on Auto
 * **[[Metronome]]** - internal clock tempo control + multiplier output
 * **[[MIDI In|MIDI-Input]]** - from USB to CV
 * **[[MIDI Out|MIDI-Out]]** - from CV to USB
-* **[[MixerBal|Mixer-Bal]]** - basic mixer
+* **[[MixerBal|Mixer-Balance]]** - basic CV mixer
 * **[[Palimpsest|Palimpsest-Accent-Sequencer]]** - accent sequencer
 * **[[Pigeons]]** - dual Fibonacci-style melody generator
 * **[[PolyDiv]]** - four concurrent clock dividers with assignable outputs
