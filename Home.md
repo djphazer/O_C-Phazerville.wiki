@@ -95,7 +95,7 @@ Applet settings are not remembered unless you store to a Preset, or turn on Auto
 * **[[EnvFollow|Envelope-Follower]]** - follows or ducks based on incoming audio
   - added Speed control
 * **[[EuclidX]]** - Euclidean pattern generator (replacement for [AnnularFusion](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Annular-Fusion-Euclidean-Drummer))
-* **[[GameOfLife|Game-Of-Life]]** - experimental cellular automaton modulation source
+* **[[GameOfLife]]** - experimental cellular automaton modulation source
 * **[[GateDelay|Gate-Delay]]** - simple gate delay
 * **[[GatedVCA|Gated-VCA]]** - simple VCA
 * **[[Dr. LoFi|Dr.-LoFi]]** - super crunchy PCM delay line with bitcrushing and rate reduction
