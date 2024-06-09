@@ -11,3 +11,6 @@ See it in action: https://youtu.be/yLr3vQJm3wM
 * Encoder Turn: Changes the range, changes which channels go through the quantizer, or changes the quantizer scale
 
 _Note: Due to memory limitations, generated sequences cannot be saved. However, all parameters will be saved and new sequences will be generated from those settings on power up._
+
+### Credits
+Copied/Adapted from [Shredder](https://github.com/benirose/O_C-BenisphereSuite/wiki/Shredder) by benirose
