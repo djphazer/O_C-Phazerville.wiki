@@ -1,0 +1,20 @@
+The **Seq32** applet reinterprets the 8 pattern storage slots from the original **Sequins** app as 32-step note sequences. (This will corrupt your Sequins patterns, if you have any!)
+
+Each step has a bipolar range of -32 to +31 (scale degrees) and can be Muted or Accented. Accent currently means a longer gate + glide. Mute means no gate is sent and the Pitch output doesn't change.
+
+### I/O
+
+|        |         1/3        |        2/4          |
+| ------ | :----------------: | :-----------------: |
+| TRIG   |        Clock       |       Reset         |
+| CV INs |   Sequence Select  |     Transpose       |
+| OUTs   |        Pitch       |    Gate/Trigger     |
+
+### AuxButton Actions
+With certain parameters highlighted for editing, the select button will execute a secondary action:
+* Pattern# - Clear pattern
+* Length - Randomize current pattern completely
+* Transpose - Randomize pitches of current pattern, using transpose as the range
+
+### Step Editing
+Use the encoder to move the cursor to a step, and push to toggle editing the note value. While editing, use the AuxButton to toggle Mute. Double-click to toggle Accent, indicated by a solid square.
