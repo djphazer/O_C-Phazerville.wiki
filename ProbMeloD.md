@@ -21,3 +21,6 @@ ProbMeloD has a range of 5 octaves. Lower and upper range are displays in an _oc
 ## Pairing with ProbDiv and Looping
 
 ProbMeloD does not have any looping functionality on its own, but can loop when paired with [[ProbDiv]]. Like ProbDiv, a new loop is generated in both applets when any parameter in ProbDiv or ProbMeloD are changed. If ProbDiv and ProbMeloD are loaded in each hemisphere, they will automatically link. Clock division outputs from ProbDiv will automatically trigger ProbMeloD, and ProbMeloD will capture a loop when ProbDiv is looping as well. When used together they can be treated as a whole probabilistic sequencer!
+
+### Credits
+Copied/Adapted from [ProbMeloD](https://github.com/benirose/O_C-BenisphereSuite/wiki/ProbMeloD) by benirose
