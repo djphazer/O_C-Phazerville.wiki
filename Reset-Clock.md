@@ -18,3 +18,6 @@ See it in action: https://youtu.be/i1xU6-oPwfA
 * Offset - Reset jumps back to this position; changing with encoder actively corrects current position
 * Spacing between pulses
 * Current position - to calibrate display with actual sequencer position
+
+### Credits
+Copied/Adapted from [Peter Kyme](https://github.com/pkyme/O_C-HemisphereSuite/tree/reset-additions)
