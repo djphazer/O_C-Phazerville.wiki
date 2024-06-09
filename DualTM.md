@@ -5,7 +5,7 @@ Adapted from the original [**ShiftReg**](https://github.com/Chysn/O_C-Hemisphere
 |        |                                 1/3                                 |    2/4     |
 | ------ | :-----------------------------------------------------------------: | :--------: |
 | TRIG   |                                Clock                                |   p Gate   |
-| CV INs | Assignable (Slew, length, probability, range, transpose, crossfade) | Assignable |
+| CV INs | Assignable (Slew, length, probability, quantizer, range, transpose, crossfade) | Assignable |
 | OUTs   |                 Assignable (Pitch, mod, trig, gate)                 |            |
 
 
@@ -14,7 +14,7 @@ The **Slew** parameter allows extreme smoothing on the output stage for portamen
 ## Parameters:
 * Length - how many bits are looped in the registers
 * p=Probability (%) - when unlocked with the cursor or a gate input on TR2, how likely the current bit will be flipped
-* Scale (and Root Note in v1.6.6) - for pitch quantization
+* Quantizer select (v1.7.1) - for pitch quantization
 * Range - how many discrete notes, in scale degrees (only applies to pitches)
 * Slew - smoothing parameter (hybrid linear/logarithmic function)
 * Input modes CV1 and CV2 - see below
@@ -39,6 +39,7 @@ Each CV input can be assigned to modulate (bi-polar) one of the following:
 * Slew
 * Length
 * p - probability
+* Q - Quantizer select
 * Range
 * Transpose 1 - offset Pitch 1 (basic voltage adder)
 * Transpose 2 - offset Pitch 2
