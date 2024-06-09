@@ -26,3 +26,5 @@ Changing any of the probabilities while loop is enabled will generate a new loop
 
 If ProbDiv and [[ProbMeloD]] are loaded in each hemisphere, they will automatically link. Clock division outputs from ProbDiv will automatically trigger ProbMeloD, and ProbMeloD will capture a loop when ProbDiv is looping as well. A new loop is generated in both applets when any parameter in ProbDiv or ProbMeloD are changed. When used together they can be treated as a whole probabilistic sequencer!
 
+### Credits
+Copied/Adapted from [ProbDiv](https://github.com/benirose/O_C-BenisphereSuite/wiki/ProbDiv) by benirose
