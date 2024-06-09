@@ -1,23 +1,18 @@
-TB-3PO is a TB-303 style, pitch CV and gate pattern generator robot, capable of fixed-time, exponential slides on the pitch CV for that secret TB sauce. It will do mono-pitched style 303 lines on one end, or full-range, Turing Machine style stuff on the other, all designed and tuned for musicality and calls/responses in live wiggling.
+**TB-3PO** is a TB-303 style, pitch CV and gate pattern generator robot, capable of fixed-time, exponential slides on the pitch CV for that secret TB sauce. It will do mono-pitched style 303 lines on one end, or full-range, Turing Machine style stuff on the other, all designed and tuned for musicality and calls/responses in live wiggling.
 
 ### I/O
 
 |        | 1/3 | 2/4 |
 | ------ | :-: | :-: |
-| TRIG   |     |     |
-| CV INs |     |     |
-| OUTs   |     |     |
+| TRIG   | Clock | Reset / Regenerate |
+| CV INs | Transpose | Density |
+| OUTs   | Pitch CV (with glide) | Gate (3v normal, 5v accent) |
 
 
 * Video overview: https://www.youtube.com/watch?v=AHC2zWnkjJY
 * Synth Dad Tutorial: https://youtu.be/m08NMHuhFnE
 
-
-Controls
-
-- Digital Ins: 1:Clock,  2:Reset / Regenerate
-- CV Ins:   1:Transpose, 2:Density (Center point)
-- CV Outs:  A:V/Oct CV + glide, B:Gate (3v normal, 5v Accent)
+### UI Controls
 - Encoder: Sets the seed as unlocked or locked, edits unlocked seeds, sets note/pitch density, quantization scale, root note, and number of steps in the pattern.
 
 ## Seed
