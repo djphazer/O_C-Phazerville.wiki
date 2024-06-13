@@ -20,11 +20,16 @@ As of v1.6.999, when storing a Preset, settings are immediately written to EEPRO
 This sets the pulse width (in milliseconds, approximate) for applets that generate simple triggers, such as **EuclidX** or **TrigSeq**. The old default was close to 3ms, but some modules may require longer pulses.
 
 ### Screensaver
-New in v1.6.999 - options are "[blank]", "Meters", "Zaps" and "Zips" (or "Stars" in Teensy 4.x builds)
+Options are:
+* [blank]
+* Meters
+* Scope
+* Zips (or "Stars" in Teensy 4.x builds)
 
 ### Cursor Wrap
-As of v1.7, most applets use a **modal** edit cursor - rotate to move cursor, push to toggle editing, rotate to edit, push to toggle editing.
-This config option determines whether the cursor will **wrap** around or not when moving it.
+As of v1.7, most applets use a **modal** edit cursor - rotate to move cursor, push to toggle editing, rotate to edit, push to toggle editing. (Legacy cursor mode has been removed.)
+
+The "Cursor" config option determines whether the cursor will **wrap** around or not when moving it.
 
 ### Auto MIDI Output
 (Experimental) When enabled, MIDI messages are sent automatically based on applet outputs. Outputs A/C are interpreted as Note values, and B/D as gates for NoteOn/NoteOff. MIDI Channel is configure with the [[MIDI-Out]] applet.
@@ -34,6 +39,8 @@ This config option determines whether the cursor will **wrap** around or not whe
 ![Screenshot 2024-06-13 14-12-03](https://github.com/djphazer/O_C-Phazerville/assets/109086194/865b4089-79c7-4c39-a9cb-e1e3e2d8350d)
 
 There are 8 global quantizer engines, each with a **Scale**, **Root Note**, and **Octave** setting. An encoder push will open the popup editor. Use left encoder to change Scale, right encoder for Root Note, and UP/DOWN select buttons to jump octaves. Push either encoder again to exit.
+
+Currently, settings for the first 4 quantizers can be reliably saved with [[Calibr8or]]. Some applets may also save/restore quantizer settings, but this may change.
 
 ## Input Mapping (page 3)
 ![Screenshot 2024-06-13 14-12-20](https://github.com/djphazer/O_C-Phazerville/assets/109086194/cb3b940c-c975-43ce-af30-54436ed1297b)
