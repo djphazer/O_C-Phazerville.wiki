@@ -1,3 +1,5 @@
+![Screenshot 2024-06-13 14-35-42](https://github.com/djphazer/O_C-Phazerville/assets/109086194/5bb55b47-c946-4311-a33a-0314548b7fa7)
+
 Clock Skipper is a dual probability skipper, with independent inputs.
 
 When an incoming clock is received at the digital input, that clock may or may not be sent to the corresponding output, depending on the probability. A probability of 100% means that the gate will always be passed along. Probability can be modified with voltage to the CV inputs. Negative voltage decreases probability, and positive voltage increases probability.
