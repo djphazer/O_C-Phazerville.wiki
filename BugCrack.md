@@ -1,4 +1,6 @@
-Bug Crack is a hi-fi replacement for BootsNCats. It has a nice and boomy kick, as well as a versatile snare/percussion channel. The snare is inspired by the FM drum voice in [Peaks](https://mutable-instruments.net/modules/peaks/), by Mutable Instruments, and can blend between a sine wave oscillator and noise source.
+![Screenshot 2024-06-13 14-24-10](https://github.com/djphazer/O_C-Phazerville/assets/109086194/3a8c3cfd-ecf0-4fa4-9cea-74413443f407)
+
+**Bug Crack** is a hi-fi replacement for [[BootsNCat]]. It has a nice and boomy kick, as well as a versatile snare/percussion channel. The snare is inspired by the FM drum voice in [Peaks](https://mutable-instruments.net/modules/peaks/), by Mutable Instruments, and can blend between a sine wave oscillator and noise source.
 
 Hear it in action: https://youtu.be/ToZaxJ_7NpM
 
@@ -44,4 +46,6 @@ Blend between the oscillator and noise.
 **CV Assignment**
 In addition to all of the parameters above, the CV inputs can also be assigned to attenuation (atn). A positive voltage increases the attenuation, meaning it gets more quiet. This is opposite to what a "volume" parameter would do, but is required due to constraints of the o_C.
 
+### Credits
+Written by benirose & herrkami, with mods by djphazer.
 Adapted from [BugCrack](https://github.com/benirose/O_C-BenisphereSuite/wiki/Bug-Crack)
