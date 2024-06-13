@@ -1,6 +1,8 @@
+![Screenshot 2024-06-13 15-35-12](https://github.com/djphazer/O_C-Phazerville/assets/109086194/ee475e5b-1e4b-4e65-8da5-157fd4206858)
+
 https://youtu.be/zsqAbNRgHJI
 
-SequenceX is an 8-step quantized sequencer, adapted from Chysn's original Sequence5.
+**SequenceX** is an 8-step semitone-quantized sequencer, adapted from the original Sequence5 applet. It now features bipolar output values and CV-triggered randomization.
 
 ### I/O
 
@@ -11,8 +13,11 @@ SequenceX is an 8-step quantized sequencer, adapted from Chysn's original Sequen
 | OUTs   | Pitch | BOC Trigger |
 
 
-### Controls
-* Encoder: select/edit each step
+### UI Controls
+* Encoder: select/edit each step; scroll further for mute toggles
 * AuxButton: mute/unmute selected step
 
-Each step is a semitone increment over a 2.5 octave (32-note) range. To change the length of the sequence, you can mute one or more steps by moving the slider all the way down until the slider handle disappears. The clock will skip muted steps.
+Each step is a semitone increment over a bipolar 5-octave (60-note) range. To change the length of the sequence, you can mute one or more steps by moving the slider all the way down until the slider handle disappears, or using the mute toggles. The clock will skip muted steps.
+
+### Credits
+Adapted from [Sequence5](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Sequence5) by Chysn
