@@ -106,6 +106,7 @@ Applet settings are not remembered unless you store to a Preset, or turn on Auto
 * **[[MIDI In|MIDI-Input]]** - from USB to CV
 * **[[MIDI Out|MIDI-Out]]** - from CV to USB
 * **[[MixerBal|Mixer-Balance]]** - basic CV mixer
+* **[[MultiScale]]** - like ScaleDuet, but with 4 scale masks
 * **[[Palimpsest|Palimpsest-Accent-Sequencer]]** - accent sequencer
 * **[[Pigeons]]** - dual Fibonacci-style melody generator
 * **[[PolyDiv]]** - four concurrent clock dividers with assignable outputs
