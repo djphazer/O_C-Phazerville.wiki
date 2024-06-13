@@ -1,4 +1,6 @@
-DivSeq is a dual sequential clock divider with a single input clock. Each of the two channels is composed of a sequence of up to 5 clock dividers. Under normal operation, a step "n" triggers 1 clock pulse, skips n-1 pulses, and then steps to the next clock divider.
+![Screenshot 2024-06-13 14-39-30](https://github.com/djphazer/O_C-Phazerville/assets/109086194/ea877c33-d9d6-4653-94d5-0ac3fe2ddb1c)
+
+**DivSeq** is a dual sequential clock divider with a single input clock. Each of the two channels is composed of a sequence of up to 5 clock dividers. Under normal operation, a step "n" triggers 1 clock pulse, skips n-1 pulses, and then steps to the next clock divider.
 
 Via the CV inputs, each channel may also be in inverted mode (skip 1, trigger n-1 pulses, step) with positive voltage, or cross-channel XOR mode with negative voltage. There is a virtual detent around 0v for normal mode.
 
@@ -21,3 +23,5 @@ See it in action: https://youtu.be/J1OH-oomvMA?si=Z97wJ3HXe0HocaBa&t=357
 * Ch 2 divider value steps 1-5
 * Ch 1 performance mutes steps 1-5
 * Ch 2 performance mutes steps 1-5
+
+With a step highlighted for editing, the AuxButton action will also toggle mute
