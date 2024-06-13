@@ -1,6 +1,11 @@
-Scope is a simple CV and clock monitoring tool.
+![Screenshot 2024-06-13 15-24-57](https://github.com/djphazer/O_C-Phazerville/assets/109086194/66b6a983-14c4-460a-9c51-505e860262f0)
+
+**Scope** is a simple CV and clock monitoring tool.
 
 Phazerville Suite has updated it with more options and an X-Y view mode that plots both inputs in 2 dimensions. In v1.7.1, the help screen has also been replaced with a full-screen view for maximum resolution.
+
+![Screenshot 2024-06-13 15-26-15](https://github.com/djphazer/O_C-Phazerville/assets/109086194/d37fa85a-462f-40c7-8900-7b38d1887797)
+![Screenshot 2024-06-13 15-32-19](https://github.com/djphazer/O_C-Phazerville/assets/109086194/d6f8adb7-0ce3-4b82-9264-5926ebacc0ee)
 
 ### I/O
 
