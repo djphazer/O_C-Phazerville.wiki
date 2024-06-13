@@ -1,20 +1,23 @@
-Voltage is a dual gate-activated fixed-voltage emitter.
+![Screenshot 2024-06-13 15-54-04](https://github.com/djphazer/O_C-Phazerville/assets/109086194/1ac30678-a0f4-495f-a95c-e479a9fcdd88)
+
+**Voltage** is a dual gate-activated fixed-voltage emitter.
 
 ### I/O
 
 |        | 1/3 | 2/4 |
 | ------ | :-: | :-: |
-| TRIG   |     |     |
+| TRIG   | Gate Ch1 | Gate Ch2 |
 | CV INs |     |     |
-| OUTs   |     |     |
+| OUTs   | Voltage Ch1 | Voltage Ch2 |
 
+### UI Parameters
+* Ch1 Voltage
+* Ch1 Gate state
+* Ch2 Voltage
+* Ch2 Gate state
 
-Controls
-* Digital Ins: Gate for each channel
-* CV Outs: For each channel, outputs specified voltage or 0V, depending on gate state
-* Encoder: Determine gate behavior for each channel
-
-The voltage range is -3V to +5V, selectable in 1 semitone (approx. .08V) increments.
+### Notes
+The voltage per channel is selectable in 1 semitone (approx. .08V) increments. The available range is the min/max your hardware supports. On VOR-capable units, this depends on the current Vbias setting (default -5V to +5V).
 
 For output, there are two gate states available:
 
@@ -23,4 +26,5 @@ For output, there are two gate states available:
 
 The indicator over the output name (A,B,C,D) will display when the corresponding output is emitting non-zero voltage.
 
-Voltage is available in Hemisphere Suite from v1.4.
+### Credits
+Adapted from [Voltage](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Voltage) by Chysn; available in Hemisphere Suite from v1.4.
