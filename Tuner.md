@@ -1,9 +1,13 @@
-Tuner is a chromatic tuner with adjustable A4 setting.
+![Screenshot 2024-06-13 15-48-34](https://github.com/djphazer/O_C-Phazerville/assets/109086194/663af09c-d67f-461d-a056-7eba66c3a6c0)
 
-_Important: Tuner can only run in the right hemisphere. It will remind you if you try to place it in the left. This is because technical reasons beyond my control._
+**Tuner** is a chromatic tuner with adjustable A4 setting.
 
-Controls
-* Digital Inputs: Digital 2 is the oscillator input
+**_Important:_** Tuner can only measure frequencies on the physical TR4 input on Teensy 3.2-based hardware. It will remind you which side it needs to be on. ;)
+<br>_(pictured above running in a FLIP_180 build, upside-down orientation)_
+
+The underlying FreqMeasure driver is currently unimplemented on Teensy 4.x...
+
+## UI Controls
 * Encoder: Set A4 frequency
 * Encoder push: Reset tuner
 
