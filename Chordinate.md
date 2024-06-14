@@ -1,4 +1,6 @@
-Chordinate is a quantizer with a scale mask: outputting a basis pitch (i.e. the root note, notwithstanding any transposition) and a scale degree offset. The scale mask allows only user-determined intervals relative to the root note to be a valid output on CV 2/4.
+![Screenshot 2024-06-13 14-32-57](https://github.com/djphazer/O_C-Phazerville/assets/109086194/073a1afd-edf6-49b4-b23c-330b9bfc0620)
+
+**Chordinate** is a quantizer with a scale mask: outputting a basis pitch (i.e. the root note, notwithstanding any transposition) and a scale degree offset. The scale mask allows only user-determined intervals relative to the root note to be a valid output on CV 2/4.
 
 ### I/O
 
@@ -15,4 +17,5 @@ _Note that sending a trigger to either digital input will initiate a clocked S&H
 * Root note (affects output 2/4 only)
 * Scale mask
 
+### Credits
 Chordinate is authored by [qiemem](https://github.com/qiemem/O_C-HemisphereSuite)
