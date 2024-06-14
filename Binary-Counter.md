@@ -1,4 +1,6 @@
-*Binary Counter* is weird. It takes four logic inputs (high or low) and provides a binary-summed output and a count output.
+![Screenshot 2024-06-13 14-20-22](https://github.com/djphazer/O_C-Phazerville/assets/109086194/020223f3-ef53-4206-b10b-b66430f29853)
+
+**Binary Counter** is weird. It takes four logic inputs (high or low) and provides a binary-summed output and a count output.
 
 ### I/O
 
@@ -19,5 +21,5 @@
 ### UI Parameters
 * None
 
-
+### Credits
 Adapted from [Binary Counter](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Binary-Counter-(Retired)) © 2018-2022, Jason Justian and Beige Maze Laboratories.
