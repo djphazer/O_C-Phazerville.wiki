@@ -1,4 +1,6 @@
-*"A"SR* is an "Analog" Shift Register simulation with a 256-step ring buffer.
+![Screenshot 2024-06-13 14-18-20](https://github.com/djphazer/O_C-Phazerville/assets/109086194/5350b4c4-f263-4374-944b-25beb01e46c8)
+
+**"A"SR** is an "Analog" Shift Register simulation with a 256-step ring buffer.
 
 When selected in one hemisphere (Unlinked Mode), it has two indexed outputs. When selected in both hemispheres (Linked Mode), the same buffer is used across all four outputs and a link icon will appear in the upper right corner of the screen.
 
@@ -23,7 +25,7 @@ Note: At an index of 0, all outputs will be the same. When the index value is mo
 
 ### UI Parameters
 * Index
-* Scale
+* Edit Quantizer settings, per output
 
-
+### Credits
 Adapted from ["A"SR](https://github.com/Chysn/O_C-HemisphereSuite/wiki/%22A%22SR) © 2018-2022, Jason Justian and Beige Maze Laboratories. 
