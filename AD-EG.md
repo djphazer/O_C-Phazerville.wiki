@@ -1,4 +1,6 @@
-*AD-EG* is an attack/decay envelope generator with forward and reverse trigger inputs, and end-of-cycle trigger output.
+![Screenshot 2024-06-13 14-17-08](https://github.com/djphazer/O_C-Phazerville/assets/109086194/0adc1a5c-f74c-440e-911a-4efd7e4b7a1d)
+
+**AD-EG** is an attack/decay envelope generator with forward and reverse trigger inputs, and end-of-cycle trigger output.
 
 ### I/O
 
@@ -15,5 +17,5 @@ Note that triggering the envelope in reverse does not change the CV modulation c
 * Attack duration
 * Decay Duration 
 
-
+### Credits
 Adapted from [AD EG](https://github.com/Chysn/O_C-HemisphereSuite/wiki/AD-EG) © 2018-2022, Jason Justian and Beige Maze Laboratories. 
