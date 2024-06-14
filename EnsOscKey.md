@@ -1,3 +1,5 @@
+![Screenshot 2024-06-13 15-00-36](https://github.com/djphazer/O_C-Phazerville/assets/109086194/f0c00813-1747-4e0c-bc3b-9442e5430760)
+
 **EnsOscKey** was designed for use with the 4ms Ensemble Oscillator. The goal is to change the Ensemble Oscillator's **Scale** value to the appropriate chord shape, given the root, scale, and current note. Check out a [video demonstration](https://youtu.be/lqLH0176VFw?si=NIXoEPxWpawai7iP)
 
 The applet is essentially a repurposed DualQuant, another applet from Hemispheres. Some functionality and behavior is retained.
@@ -33,4 +35,5 @@ Channel 2 isn't needed for the primary functions of this applet. These are some 
 - **TR2**: If the cursor is not already in Edit Mode (i.e. not currently highlighting any value), a trigger into TR2 will activate Edit Mode, with the `I` field selected. Each subsequent trigger will move the cursor to the next voltage output setting (i.e. one of the bottom 4 fields). It will continue looping around the 4 voltage output settings.
 - **CV2**: CV into CV2 will change the value of whichever voltage output setting field is highlighted.
 
+## Credits
 Authored by ParkerMJones. In Phazerville from v1.7.1
