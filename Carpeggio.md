@@ -1,4 +1,6 @@
-Carpeggio is an arpeggiator/sequencer that uses coordinates on a 4x4 Cartesian plane to select notes. Notes can be assigned to the plane from among 55 chord patterns. Carpeggio can also be clocked and reset, to function as a more traditional arpeggiator. Additionally, any of the 16 notes may be edited on the fly, allowing Carpeggio to function as a Cartesian or traditional 16-step sequencer.
+![Screenshot 2024-06-13 14-31-57](https://github.com/djphazer/O_C-Phazerville/assets/109086194/291b577c-c139-4e04-81db-a900f47de58b)
+
+**Carpeggio** is an arpeggiator/sequencer that uses coordinates on a 4x4 Cartesian plane to select notes. Notes can be assigned to the plane from among 55 chord patterns. Carpeggio can also be clocked and reset, to function as a more traditional arpeggiator. Additionally, any of the 16 notes may be edited on the fly, allowing Carpeggio to function as a Cartesian or traditional 16-step sequencer.
 
 ### I/O
 
@@ -31,7 +33,9 @@ When the cursor is flashing under the chord name, select a chord with the encode
 ### Transposition
 Carpeggio has a four octave transposition range, 24 semitones in either direction.
 
-
+### Credits
 _Thanks to Roel Das for writing the chord pattern code, and generously allowing it to be used here._
 
-Adapted from [Carpeggio](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Carpeggio-Cartesian-Arpeggiator) © 2018-2022, Jason Justian and Beige Maze Laboratories. 
+Adapted from [Carpeggio](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Carpeggio-Cartesian-Arpeggiator) © 2018-2022, Jason Justian and Beige Maze Laboratories.
+
+Shuffled operation added by benirose
