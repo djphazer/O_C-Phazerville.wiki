@@ -1,4 +1,6 @@
-While Enigma imposes a track-song workflow, Enigma, Jr. allows you to organize your Turing Machines via CV. It allows playback and temporary manipulation of registers in your Enigma Register Library.
+![Screenshot 2024-06-13 14-47-58](https://github.com/djphazer/O_C-Phazerville/assets/109086194/3a64ad53-73ff-4fc0-9d10-4e4f345ffaa3)
+
+While Enigma imposes a track-song workflow, **Enigma, Jr.** allows you to organize your Turing Machines via CV. It allows playback and temporary manipulation of registers in your Enigma Register Library.
 
 In many respects, Enigma, Jr. is similar to ShiftReg. But instead of generating a random sixteen-bit register, Enigma, Jr. uses a Register from the Enigma Register Library. Enigma may be used to shape and curate this Library (see https://github.com/Chysn/O_C-HemisphereSuite/wiki/Enigma).
 
