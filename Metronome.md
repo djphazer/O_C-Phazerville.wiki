@@ -1,4 +1,6 @@
-Metronome is a control system for the [Hemisphere internal clock](https://github.com/Chysn/O_C-HemisphereSuite/wiki/_Hemisphere-Basic-Instructions#5-internal-clock)
+![Screenshot 2024-06-13 15-09-08](https://github.com/djphazer/O_C-Phazerville/assets/109086194/edc51d8c-2093-44b5-bdff-03344b200703)
+
+**Metronome** is a simple tempo control for the Hemisphere [[internal clock|Clock Setup]].
 
 ### I/O
 
@@ -6,17 +8,16 @@ Metronome is a control system for the [Hemisphere internal clock](https://github
 | ------ | :-: | :-: |
 | TRIG   |     |     |
 | CV INs |     |     |
-| OUTs   |     |     |
+| OUTs   | Multiplied Clock | Beat Clock |
 
 
-Controls
-* CV Outs: Out 1 sends a clock pulse on the specified multiples of the beat, and Out 2 sends a clock pulse on each beat.
+### UI Controls
 * Encoder: Sets the tempo of the internal clock
 
-The internal clock provides a way to use Hemisphere's sequencers and other clocked applets without an external clock source. A Clock Setup screen allows changes to tempo and clock multiplier.
+Out 1 sends a clock pulse on the specified multiples of the beat, and Out 2 sends a clock pulse on each beat.
 
-To access the Clock Setup screen, long-hold the Down control button for about two seconds. When you release it, the Clock Setup screen will appear. Use either encoder button to move the cursor between the clock source, tempo (in beats per minute), and multiplier (from x 1 to x 24). Turn either encoder to change the value at the cursor. Push either the Up or Down control button to return to Hemisphere's main screen.
+The internal clock provides a way to use Hemisphere's sequencers and other clocked applets without an external clock source. The Clock Setup screen allows changes to tempo and clock multipliers.
 
-If the clock source is set to Internal, you'll see a small metronome icon on the main screen. To start or stop the clock, long-hold the left encoder button. The clock will start or stop when you release the button. While the internal clock is running, any digital input that expects a "clock" signal will respond as though a clock signal is present at the jack.
+To access the [[Clock Setup]] screen, dual-press both UP and DOWN select buttons. Use either encoder to move the cursor between parameters and push to cycle or edit. Push either the Up or Down control button to exit.
 
-Metronome is in Hemisphere Suite starting at v1.6.
+If the clock is running, you'll see a small metronome icon on the main screen header. To arm, start or stop the clock, long-hold the left encoder button. 
