@@ -1,12 +1,14 @@
+![Screenshot 2024-06-13 15-16-10](https://github.com/djphazer/O_C-Phazerville/assets/109086194/8aca80c8-8dbb-4af7-9626-55a7551c8842)
+
 _Palimpsest_ is an accent sequencer that composes a pattern by way of a repeated sequence of trigger impressions.
 
 ### I/O
 
 |        | 1/3 | 2/4 |
 | ------ | :-: | :-: |
-| TRIG   |     |     |
-| CV INs |     |     |
-| OUTs   |     |     |
+| TRIG   | Clock    | Brush    |
+| CV INs | Decompose    | Compose    |
+| OUTs   | Accent    | Trigger    |
 
 
 Controls
