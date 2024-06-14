@@ -1,4 +1,6 @@
-Burst is a burst generator based loosely on the Ladik S-075.
+![Screenshot 2024-06-13 14-27-59](https://github.com/djphazer/O_C-Phazerville/assets/109086194/429431f8-649b-44f8-8fdf-4920367fd0cf)
+
+**Burst** is a burst generator based loosely on the Ladik S-075.
 
 ### I/O
 
@@ -15,10 +17,12 @@ Burst is a burst generator based loosely on the Ladik S-075.
 * Randomization (humanizes trigger timing)
 * Clock input multiplication/division
 
+### Notes
 If Burst receives another trigger at Digital 2 before the burst sequence has finished, a new sequence will start.
 
 When CV is received at CV 1, the Number setting at the panel is overridden. There is a center detent around 0V, so slightly more than 0V is required to change the Number.
 
 When CV is received at CV 2, the Spacing setting at the panel is modulated. There is a center detent around 0V, so slightly more than 0V is required to change the Spacing.
 
+### Credits
 Adapted from [Burst](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Burst) © 2018-2022, Jason Justian and Beige Maze Laboratories. 
