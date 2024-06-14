@@ -1,19 +1,21 @@
-Vector LFO is a dual low-frequency oscillator based on Vector Oscillator waveforms. There is a variety of built-in waveforms from which to choose, or you can create your own with the [Waveform Editor](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Waveform-Editor).
+![Screenshot 2024-06-13 15-51-26](https://github.com/djphazer/O_C-Phazerville/assets/109086194/8def472b-f8ad-49aa-8f8b-0ffb61a42096)
+
+**Vector LFO** is a dual low-frequency oscillator based on Vector Oscillator waveforms. There is a variety of built-in waveforms from which to choose, or you can create your own with the [Waveform Editor](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Waveform-Editor).
 
 ### I/O
 
 |        | 1/3 | 2/4 |
 | ------ | :-: | :-: |
-| TRIG   |     |     |
-| CV INs |     |     |
-| OUTs   |     |     |
+| TRIG   | Sync Clock Ch1    | Sync Clock Ch2    |
+| CV INs | Freq mod Ch1    | Mix Ch1 into Ch2    |
+| OUTs   | LFO Ch1    | LFO Ch2 + Ch1 mix    |
 
 
 Controls
 * Digital Ins: A trigger at each channel syncs the corresponding LFO
 * CV Ins: CV 1 is bi-polar modulation of the frequency of LFO 1. CV2 is attenuation of the amount of LFO 1 that's fed into Output B/D.
 * Outputs: Output A/C is the signal for LFO 1. Output B/D is the signal for LFO 2 mixed with the signal for LFO 1, with the mix based on the input to CV 2.
-* Encoders: Push to alternate the cursor between LFO 1 frequency, LFO 1 waveform select, LFO 2 frequency and LFO 2 waveform select.
+* Encoders: Move the cursor between LFO 1 frequency, LFO 1 waveform select, LFO 2 frequency and LFO 2 waveform select. Push to edit.
 
 The LFO range is from .10Hz to 999Hz.
 
@@ -23,7 +25,7 @@ Output A/C is a the output of only LFO 1. LFO 1 can be synchronized with an exte
 
 ## Output B/D and LFO 2
 
-Output B/D is a mixed output. By default, it is a 50%/50% mix of LFO 1 and LFO 2. Increasing voltage to CV 2 causes increasing attenuation of the LFO 1 signal. At 5V, the LFO 1 signal will be absent at Output B/D.
+Output B/D is a mixed output. By default, it is 100% LFO 2. Increasing voltage to CV 2 mixes in the LFO 1 signal up to a max of 50%/50% of each.
 
 ## Manual Oscillator Reset
 
