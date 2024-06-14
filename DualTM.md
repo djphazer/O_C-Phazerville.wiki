@@ -1,3 +1,5 @@
+![Screenshot 2024-06-13 14-45-21](https://github.com/djphazer/O_C-Phazerville/assets/109086194/5b0be757-9e41-42b6-8f5f-b7590a91e740)
+
 Adapted from the original [**ShiftReg**](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Shift-Register-(formerly-Turing)) applet, this pair of 32-bit shift registers is designed to be the ultimate source of generative sequences. Digital inputs 1 & 2 are still _Clock_ & _p-gate_, respectively. The CV inputs and outputs are assignable.
 
 ### I/O
@@ -5,8 +7,8 @@ Adapted from the original [**ShiftReg**](https://github.com/Chysn/O_C-Hemisphere
 |        |                                 1/3                                 |    2/4     |
 | ------ | :-----------------------------------------------------------------: | :--------: |
 | TRIG   |                                Clock                                |   p Gate   |
-| CV INs | Assignable (Slew, length, probability, quantizer, range, transpose, crossfade) | Assignable |
-| OUTs   |                 Assignable (Pitch, mod, trig, gate)                 |            |
+| CV INs | Assignable<br>(Slew, Length, Probability, Quantizer, Range, Transpose, Crossfade) | Assignable |
+| OUTs   |                 Assignable (Pitch, Mod, Trig, Gate)                 | Assignable           |
 
 
 The **Slew** parameter allows extreme smoothing on the output stage for portamento and gentle modulation. It acts as a Decay tail on the Trigger output modes. With CV input modulation of Slew, you can modulate the smoothing - CV control over decay envelopes, or variable portamento.
@@ -46,3 +48,8 @@ Each CV input can be assigned to modulate (bi-polar) one of the following:
 * Crossfade 1+2 - Affects the combo Pitch 1+2 Output mode only
   - at 0V or unpatched, the two pitches are averaged
   - Positive voltage fades toward Pitch 2; negative voltage toward Pitch 1 (i think, lol, somebody should check my math)
+
+### Credits
+Authored by djphazer. Adapted from [ShiftReg](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Shift-Register-(formerly-Turing)) by Chysn, with mods by benirose.
+
+Inspired by the original [Turing Machine](https://www.musicthing.co.uk/Turing-Machine/) by Music Thing Modular / Tom Whitwell.
