@@ -9,7 +9,9 @@ The Fine Tune controls at the bottom of the main view apply voltage _Scaling_ an
 
 Accurate performance will depend on the calibration of your o_C module itself.
 
-### Calibr8or Controls:
+### UI Controls
+![Screenshot 2024-06-13 15-55-32](https://github.com/djphazer/O_C-Phazerville/assets/109086194/1993a0d6-eeb6-444d-b6b8-3579fde9c4cc)
+
 - UP / DOWN buttons - switch channels
 - Quick-press Left Encoder - switch between Transpose and Fine-Tune controls
 - Quick-press Right Encoder - toggle Scale & Root Note selection
