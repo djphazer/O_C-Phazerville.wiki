@@ -1,14 +1,16 @@
+![Screenshot 2024-06-13 15-47-37](https://github.com/djphazer/O_C-Phazerville/assets/109086194/86711d36-e192-477e-9283-fd19ee236271)
+
 https://youtu.be/qPRspJApd1Y
 
-Trigger Sequencer is a dual eight-step trigger sequencer.
+**TrigSeq** is a dual eight-step trigger sequencer with shared Clock and Reset.
 
 ### I/O
 
 |        | 1/3 | 2/4 |
 | ------ | :-: | :-: |
-| TRIG   |     |     |
-| CV INs |     |     |
-| OUTs   |     |     |
+| TRIG   | Clock    | Reset    |
+| CV INs | Swap Channels if > 3v | Offset position for Reset (square outline)   |
+| OUTs   | Ch1 Trigger    | Ch2 Trigger    |
 
 
 Controls
