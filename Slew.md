@@ -1,18 +1,17 @@
-Slew is a simple slew (or lag) processor. Two independent channels share the same settings. Channel 1's output is linear, and Channel 2's output is exponential.
+![Screenshot 2024-06-13 15-38-53](https://github.com/djphazer/O_C-Phazerville/assets/109086194/547fe806-1acb-4628-9b65-b408316e7c39)
+
+**Slew** is a simple slew (or lag) processor. Two independent channels share the same settings. Channel 1's output is linear, and Channel 2's output is exponential.
 
 ### I/O
 
 |        | 1/3 | 2/4 |
 | ------ | :-: | :-: |
-| TRIG   |     |     |
-| CV INs |     |     |
-| OUTs   |     |     |
+| TRIG   | Defeat Ch1    | Defeat Ch2    |
+| CV INs | Input Ch1    | Input Ch2    |
+| OUTs   | Linear Ch1 output    | Exponential Ch2 output    |
 
 
-Controls
-* Digital Ins: Slew defeat for Channels 1 and 2
-* CV Ins: Input signals for Channels 1 and 2
-* Outputs: A/C is the linear Channel 1 output, and B/D is the exponential Channel 2 output
+### UI Controls
 * Encoder Push: Select between Rise and Fall
 * Encoder Turn: Increase and decrease Rise or Fall time
 
