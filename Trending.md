@@ -1,4 +1,6 @@
-Trending is a dual slope detector with assignable outputs.
+![Screenshot 2024-06-13 15-46-34](https://github.com/djphazer/O_C-Phazerville/assets/109086194/b7dd6304-b608-40fc-97ff-4ee642cc1b21)
+
+**Trending** is a dual slope detector with assignable outputs.
 
 ### I/O
 
