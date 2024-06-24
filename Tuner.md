@@ -17,8 +17,9 @@ The underlying FreqMeasure driver is currently unimplemented on Teensy 4.x...
 
 
 
-## UI Paraters
+## UI Parameters
 * Set A4 frequency (press to reset to A=440hz)
+
 
 The A4 frequency has a range of 400-500Hz. The closest note is displayed under the frequency. Under that, it shows how far off from that note in cents the input is. When the note is in tune, it will become highlighted.
 
