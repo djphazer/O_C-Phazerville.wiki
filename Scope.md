@@ -22,7 +22,7 @@ Phazerville Suite has updated it with more options and an X-Y view mode that plo
   - 2+1
   - 2+2
   - 1,2
-  - (see notes)
+- Rate (see notes)
 - Freeze (toggle)
 
 
