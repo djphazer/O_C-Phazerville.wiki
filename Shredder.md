@@ -4,13 +4,19 @@
 
 See it in action: https://youtu.be/yLr3vQJm3wM
 
-## Controls
+### I/O
 
-* Digital Ins: A clock to Digital 1 plays the CV at the current position for both channels and advances to the next step (x, then y), and Digital 2 resets to (1,1)
-* CV Ins: CV 1 is the x position on the plane, and CV 2 is the y position
-* Outputs: A/C is Channel 1's output, and B/D is Channel 2's output
-* Encoder: Changes the range, changes which channels go through the quantizer, or changes the quantizer scale
-  * AuxButton action to Shred selected channel
+|        | 1/3 | 2/4 |
+| ------ | :-: | :-: |
+| TRIG   |  Clock   |  Reset   |
+| CV INs | X position    |  Y position   |
+| OUTs   |  Pitch Ch 1   | Pitch Ch 1    |
+
+## UI Parameters
+ * Range
+ * Quantized channels
+ * Quantizer edit
+ * Auxbutton: Shred selected channel
 
 _Note: Due to memory limitations, generated sequences cannot be saved. However, all parameters will be saved and new sequences will be generated from those settings on power up._
 
