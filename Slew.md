@@ -11,9 +11,9 @@
 | OUTs   | Linear Ch1 output    | Exponential Ch2 output    |
 
 
-### UI Controls
-* Encoder Push: Select between Rise and Fall
-* Encoder Turn: Increase and decrease Rise or Fall time
+### UI Parameters
+* Rise time
+* Fall time
 
 When Rise or Fall values are changed, a time (in ms) will briefly appear on the display. This indicates the approximate time that it would take for the linear signal to rise or fall 5 volts. The time between actual voltages will be proportionate to this time, and the exponential signal will take less time.
 
