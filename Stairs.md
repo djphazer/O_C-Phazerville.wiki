@@ -11,8 +11,10 @@
 | OUTs   | Stepped CV output 0-5v    | Beginning-of-Cycle trigger    |
 
 
-## Controls
-- Encoder: Sets number of steps, step direction, and toggles random on/off
+## UI Parameters
+- Steps
+- Direction (up, down, pendulum)
+- Random (toggle)
 
 ### Steps
 Controls the total number of steps taken from 0 to 5v or 5v to 0 volts.
