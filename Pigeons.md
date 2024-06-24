@@ -12,6 +12,16 @@
 
 _("Poke" == Clock == Trigger)_
 
+## UI Parameters
+- Seed value 1 (Pigeon 1)
+- Seed value 2 (Pigeon 1)
+- Modulus (Pigeon 1)
+- Quantizer selection/edit (Pigeon 1)
+- Seed value 1 (Pigeon 2)
+- Seed value 2 (Pigeon 2)
+- Modulus (Pigeon 2)
+- Quantizer selection/edit (Pigeon 2)
+
 ## What is the Pigeonhole Principle?
 The core concept is related to the Fibonacci Sequence, based on [**this most excellent video**](https://www.youtube.com/watch?v=_aIf4WUCNZU) by Marc Evanstein. Something about the way numbers behave in modular arithmetic being akin to a limited number of pigeonholes for an infinite number of pigeons...
 
