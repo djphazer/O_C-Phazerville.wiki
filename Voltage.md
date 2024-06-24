@@ -7,7 +7,7 @@
 |        | 1/3 | 2/4 |
 | ------ | :-: | :-: |
 | TRIG   | Gate Ch1 | Gate Ch2 |
-| CV INs |     |     |
+| CV INs |   N/A  |  N/A   |
 | OUTs   | Voltage Ch1 | Voltage Ch2 |
 
 ### UI Parameters
