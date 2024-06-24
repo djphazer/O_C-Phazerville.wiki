@@ -10,15 +10,19 @@ https://youtu.be/qPRspJApd1Y
 | ------ | :-: | :-: |
 | TRIG   | Clock    | Reset    |
 | CV INs | Swap Channels if > 3v | Offset position for Reset (square outline)   |
-| OUTs   | Ch1 Trigger    | Ch2 Trigger    |
+| OUTs   | Ch A Trigger    | Ch B Trigger    |
 
 
-Controls
-* Digital Ins: A clock at Digital 1 advances both sequences. A trigger at Digital 2 resets both sequences to the top.
-* CV Ins: While a gate is present at CV 1, the A/C and B/D outputs are swapped
-* Outputs: A/C is Channel 1's trigger output, and B/D is Channel 2's trigger output
-* Encoder Push: Cycles cursor between editing first and second half of Channel 1, length of Channel 1, first and second half of Channel 2, and length of Channel 2.
-* Encoder Turn: Adjust the selected setting
+## UI Parameters
+* Edit steps (cursor selects 4 steps at a time)
+  - Ch 1 1st half
+  - Ch 1 2nd half
+  - Ch 2 1st half
+  - Ch 2 2nd half
+* Ch 1 length
+* Ch 2 length
+
+### Step Editing
 
 The cursor appears over four steps at a time. Turning the encoder selects a binary representation of the bit pattern. Each half of the sequence has sixteen possible values. That is, turning the encoder clockwise will cycle through
 
