@@ -2,21 +2,21 @@
 
 This applet is a dual Schmitt Trigger with a programmable threshold range.
 
+A Schmitt Trigger is a type of comparator that provides hysteresis in a modular patch. Each Schmitt Trigger's output goes high when its input crosses the High threshold (default of 2.6V), and stays high until the input goes back below the Low threshold (default of 2.1V).
+
 ### I/O
 
 |        | 1/3 | 2/4 |
 | ------ | :-: | :-: |
-| TRIG   |     |     |
-| CV INs |     |     |
-| OUTs   |     |     |
+| TRIG   |  N/A   |   N/A  |
+| CV INs |  Signal 1   |  Signal 2   |
+| OUTs   |  Gate A (if Signal 1 between high and low threshold)  |  Gate B Gate A (if Signal 2 between high and low threshold)  |
 
 
-Controls
-* CV Inputs: Input for each channel
-* Outputs: Gate signal for each channel
-* Encoder push: Alternates between Low threshold, High threshold, and locked
-* Encoder turn: Set Low and High thresholds
+### UI Parameters
+* Low threshold
+* High threshold
 
-A Schmitt Trigger is a type of comparator that provides hysteresis in a modular patch. Each Schmitt Trigger's output goes high when its input crosses the High threshold (default of 2.6V), and stays high until the input goes back below the Low threshold (default of 2.1V).
+
 
 Schmitt Trigger is in Hemisphere Suite from v1.4.
