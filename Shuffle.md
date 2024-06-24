@@ -7,14 +7,11 @@
 |        | 1/3 | 2/4 |
 | ------ | :-: | :-: |
 | TRIG   | Clock    | Reset    |
-| CV INs | Delay for 1st step | Delay for 2nd step |
+| CV INs | % Delay for 1st step (bipolar) | % Delay for 2nd step (bipolar) |
 | OUTs   | Shuffled Clock | Triplet Clock |
 
 
-Controls:
-* Digital Ins: Digital 1 is the clock, and a trigger to Digital 2 resets to the first-numbered step
-* CV Ins: Bi-polar modulation of the percentage delay for each step
-* Outputs: Output 1 is the outgoing, potentially-delayed, clock
-* Encoder: Set the percentage delay of each step
+### UI Parameters
+* Percentage delay of each step
 
 Note that reset does not, itself, trigger a clock. It just brings the step back to the beginning so that another clock can trigger the first step.
