@@ -2,15 +2,22 @@
 
 **ProbMeloD** is a stochastic melody generator inspired by the [Melodicer](https://www.modulargrid.net/e/vermona-melodicer) and [Stochastic Inspiration Generator](https://www.modulargrid.net/e/stochastic-instruments-stochastic-inspiration-generator). It allows you to assign probability to each note in a chromatic scale, as well as set the range of octaves to pick notes from. It can be used by itself or with [[ProbDiv]], which it will automatically link to.
 
+ProbMeloD has 2 channels, which can output independently clocked pitch values based on the same note ranges and probabilities. 
+
 See it in action: https://www.youtube.com/watch?v=uR8pLUVNDjI
 
-## Controls
+### I/O
 
-* Digital Ins: Digital 1 selects a note based on the current probability and range values
-* CV Ins: CV1 sets the lower bound for range, CV2 sets the upper bound for range
-* Outputs: A/C is the current selected note
-* Encoder Push: Toggles editing of the current value the cursor is on
-* Encoder Turn: When not editing, changes parameter. When editing, changes value of the current parameter
+|        | 1/3 | 2/4 |
+| ------ | :-: | :-: |
+| TRIG   |  Clock A   |  Clock B   |
+| CV INs |   Low range |  High range   |
+| OUTs   |  Pitch A  |  Pitch B   |
+
+### UI Parameters
+ - Low range
+ - High range
+ - Probability per note
 
 ## Probabilities
 
