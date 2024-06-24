@@ -6,13 +6,19 @@ At the heart of ProbDiv is a clock divider. There are four clock divisions that 
 
 See it in action: https://www.youtube.com/watch?v=uR8pLUVNDjI
 
-## Controls
+### I/O
 
-* Digital Ins: Digital 1 clocks the divider, and Digital 2 resets the divider or loop
-* CV Ins: CV1 sets the loop length, CV2 reseeds the loop using the current probability values (when signal > 2.5v)
-* Outputs: A/C is the divided clock, B/D is clock pulses that are skipped when a division > `/1` is active
-* Encoder Push: Cycles the cursor between clock divisions and the loop length
-* Encoder Turn: Changes probability for division, enable/disable loop and change loop length
+|        | 1/3 | 2/4 |
+| ------ | :-: | :-: |
+| TRIG   |  Clock   |  Reset   |
+| CV INs |   Loop length  |  Reseed loop using current probabilities (when > 2.5v)   |
+| OUTs   |  Divided clock | Skipped pulses (when a division `/1` is active)   |
+
+### UI Parameters
+ - Probability per division
+ - Enable / disable loop
+ - Loop length
+
 
 ## Probabilities
 
