@@ -12,16 +12,16 @@ Phazerville Suite has updated it with more options and an X-Y view mode that plo
 |        | 1/3 | 2/4 |
 | ------ | :-: | :-: |
 | TRIG   | Clock for BPM counter | Sync pulse for display wavelength |
-| CV INs | Input 1   | Input 2   |
+| CV INs | Signal 1   | Signal 2   |
 | OUTs   | Pass-thru | Pass-thru |
 
 ## UI Parameters
 - Mode
-  - 1+1
-  - 1+2
-  - 2+1
-  - 2+2
-  - 1,2
+  - 1+1 (Scope signal 1, Report signal 1)
+  - 1+2 (Scope signal 1, Report signal 2)
+  - 2+1 (Scope signal 2, Report signal 1)
+  - 2+2 (Scope signal 2, Report signal 2)
+  - 1,2 (Scope XY)
 - Rate (see notes)
 - Freeze (toggle)
 
