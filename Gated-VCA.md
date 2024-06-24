@@ -1,20 +1,15 @@
 ![Screenshot 2024-06-13 15-05-45](https://github.com/djphazer/O_C-Phazerville/assets/109086194/72906be7-478b-449f-8edf-cea1327e662c)
 
-**Gated VCA** is a VCA for CV, with the ability to gate the first output. It can sort of be used for audio, but works best as an extra CV VCA.
+**Gated VCA** is a VCA with the ability to gate the first output, and independently mute the second output. It can sort of be used for audio, but works best as an extra CV VCA.
 
 ### I/O
 
 |        | 1/3 | 2/4 |
 | ------ | :-: | :-: |
-| TRIG   |     |     |
-| CV INs |     |     |
-| OUTs   |     |     |
+| TRIG   | Ch A Gate    |  Ch B Mute (reverse gate)  |
+| CV INs |  Input signal   |   Amplification CV  |
+| OUTs   |  Ch A output   |  Ch B output    |
 
 
 Controls
-* Digital Ins: Digital 1 gates Output A, Digital 2 reverse-gates Output B
-* CV Ins: Input 1 is the CV signal and Input 2 is the CV amount
-* Outputs: A/C is silent until Digital In 1 is gated, and B/D is on until Digital 2 is gated
-* Encoder Turn: Increase and decrease CV Offset
-
-This works like a fairly simple VCA, with the ability to suppress one of the outputs completely, regardless of the CV amount.
+* CV offset
