@@ -12,9 +12,9 @@
 
 ### UI Parameters
 * Ch1 Voltage
-* Ch1 Gate state
+* Ch1 Gate behaviour
 * Ch2 Voltage
-* Ch2 Gate state
+* Ch2 Gate behaviour
 
 ### Notes
 The voltage per channel is selectable in 1 semitone (approx. .08V) increments. The available range is the min/max your hardware supports. On VOR-capable units, this depends on the current Vbias setting (default -5V to +5V).
