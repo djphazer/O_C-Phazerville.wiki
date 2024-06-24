@@ -13,7 +13,7 @@ See it in action: https://youtu.be/yLr3vQJm3wM
 | OUTs   |  Pitch Ch 1   | Pitch Ch 1    |
 
 ## UI Parameters
- * Range
+ * Octave range
  * Quantized channels
  * Quantizer edit
  * Auxbutton: Shred selected channel
