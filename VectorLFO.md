@@ -11,11 +11,11 @@
 | OUTs   | LFO Ch1    | LFO Ch2 + Ch1 mix    |
 
 
-Controls
-* Digital Ins: A trigger at each channel syncs the corresponding LFO
-* CV Ins: CV 1 is bi-polar modulation of the frequency of LFO 1. CV2 is attenuation of the amount of LFO 1 that's fed into Output B/D.
-* Outputs: Output A/C is the signal for LFO 1. Output B/D is the signal for LFO 2 mixed with the signal for LFO 1, with the mix based on the input to CV 2.
-* Encoders: Move the cursor between LFO 1 frequency, LFO 1 waveform select, LFO 2 frequency and LFO 2 waveform select. Push to edit.
+### UI Parameters
+* LFO 1 frequency
+* LFO 1 waveform select
+* LFO 2 frequency
+* LFO 2 waveform select
 
 The LFO range is from .10Hz to 999Hz.
 
