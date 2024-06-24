@@ -7,7 +7,7 @@ VectorEG is a dual AR envelope generator based on Vector Oscillator waveforms. T
 |        | 1/3 | 2/4 |
 | ------ | :-: | :-: |
 | TRIG   | Gate Ch1    | Gate Ch2    |
-| CV INs |     |     |
+| CV INs |  N/A   | N/A    |
 | OUTs   | Ch1 EG    | Ch2 EG    |
 
 
