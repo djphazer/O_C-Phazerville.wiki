@@ -6,18 +6,17 @@
 
 |        | 1/3 | 2/4 |
 | ------ | :-: | :-: |
-| TRIG   |     |     |
-| CV INs |     |     |
-| OUTs   |     |     |
+| TRIG   |  N/A   |  N/A   |
+| CV INs |  Signal 1   |  Signal 2   |
+| OUTs   |  Gate / trigger Ch A (corresponding to Signal 1)  |  Gate / trigger Ch B (corresponding to Signal 1)   |
 
 
-Controls
-* Inputs: CV 1 and CV 2 are the incoming signals for each channel
-* Outputs: Outputs A/C and B/D are assignable, and correspond to CV 1 and CV 2 channels
-* Encoder: Assigns output functions, sets Sensitivity
+### UI Parameters
+* Channel A mode
+* Channel B mode
+* Sensitivity
 
-The following functions can be assigned to each output:
-
+## Output modes:
 * Rising: The assigned output is a gate, which is high when the signal is rising
 * Falling: The assigned output is a gate, which is high when the signal is falling
 * Steady: The assigned output is a gate, which is high when the signal is steady
