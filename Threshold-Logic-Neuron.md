@@ -8,17 +8,15 @@ https://youtu.be/NdHY-eDipkY
 
 |        | 1/3 | 2/4 |
 | ------ | :-: | :-: |
-| TRIG   |     |     |
-| CV INs |     |     |
-| OUTs   |     |     |
+| TRIG   |   Dendrite 1 (True if high)  |  Dendrite 2 (True if high)   |
+| CV INs |  Dendrite 3 (True if > 5v)   |   None  |
+| OUTs   |  Gate if sum of Dendrite weights > Axon threshold   |  Same   |
 
 
-Controls
-* Digital Ins: Logical states of Dendrites 1 and 2
-* CV Ins: CV 1 is the logical state of Dendrite 3 (5 volts is high, or True)
-* Outputs: A/C and B/D are the output of the Axon. Both outputs are the same so that one may be patched back to an input, if desired.
-* Encoder Push: Cycle cursor between Dendrite 1, 2, and 3 weight, and Axon threshold
-* Encoder Turn: Set the selected weight or threshold
+## UI Parameters
+* Weights (dendrites 1, 2, 3)
+* Axon threshold
+
 
 Threshold Logic Neuron is a three-input/single-output logic gate. Each of three inputs ("Dendrites") is given a weight (in the case of Hemisphere, a weight of between -9 and 9). The output ("Axon") is given a threshold (in Hemisphere, between -27 and 27). When the sum of the weights of high inputs exceeds the threshhold, the output goes high.
 
