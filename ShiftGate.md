@@ -6,16 +6,14 @@
 
 |        | 1/3 | 2/4 |
 | ------ | :-: | :-: |
-| TRIG   |     |     |
-| CV INs |     |     |
-| OUTs   |     |     |
+| TRIG   |  Clock   |  Freeze   |
+| CV INs |   Flip bit 0 (Ch A)  |  Flip bit 0 (Ch B)   |
+| OUTs   | Gate/Trigger Ch A   |  Gate/Trigger Ch B   |
 
 
-Controls
-* Digital Inputs: Digital 1 clocks the sequencer by shifting both registers to the left, and Digital 2 freezes the sequencer and locks out changes.
-* CV Inputs: Flip input for each channel. When CV is high, the bit rotating off the left side of the corresponding channel's register will be replaced at bit 0 with the opposite value.
-* Outputs: Trigger or gate output for each channel
-* Encoders: Change the length and output type for each channel
+## UI Parameters
+* Length
+* Output type
 
 ShiftGate has two channels controlled by a single clock input. Each channel starts with a random 16-bit register*. When a clock is received at Digital 1, the following things happen:
 
