@@ -8,15 +8,16 @@ https://youtu.be/WrENiAQHhq0
 
 |        | 1/3 | 2/4 |
 | ------ | :-: | :-: |
-| TRIG   |     |     |
-| CV INs |     |     |
-| OUTs   |     |     |
+| TRIG   |   N/A  |  N/A   |
+| CV INs |  Phase Ch 1 (and Ch 2 when linked)   |  Phase Ch 2   |
+| OUTs   |  Ch 1   |  Ch 2   |
 
 
-Controls
-* CV Ins: With Linked Mode enabled, CV 1 controls the phase of A/C and B/D outputs. With Linked Mode disabled, CV 1 controls the phase of A/C and CV 2 controls the phase of B/D (see Linked Mode below)
-* CV Outs: Morph controller outputs
-* Encoders: Alternate between Phase Offset and waveform for each channel
+### UI Parameters
+* Channel 1 Phase Offset
+* Channel 1 Waveform selection
+* Channel 2 Phase Offset
+* Channel 2 Waveform selection
 
 The Vector Morph Controller (VectMorph) is a modulation source for sending phase-offset output to one or more destinations. A typical use case would involve sending overlapping phased triangular waves to control a voltage-controlled mixer.
 
