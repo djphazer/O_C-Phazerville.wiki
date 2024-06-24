@@ -6,16 +6,16 @@ VectorMod is a dual triggered one-shot or cycling modulation source based on Vec
 
 |        | 1/3 | 2/4 |
 | ------ | :-: | :-: |
-| TRIG   |     |     |
-| CV INs |     |     |
-| OUTs   |     |     |
+| TRIG   |  Trigger Ch 1   | Trigger Ch 2    |
+| CV INs | Cycle Ch 1 > 3v    |    Cycle Ch 2 > 3v |
+| OUTs   |  Ch 1   |  Ch 2   |
 
 
 Controls
-* Digital Ins: A trigger at each input starts the corresponding Modulator
-* CV Ins: A high signal (gate) at each input causes the corresponding Modulator to cycle
-* Outputs: Output A/C is bi-polar the signal for Mod 1, and Output B/D is the bi-polar signal for Mod 2
-* Encoders: Push to alternate the cursor between Mod 1 frequency, Mod 1 waveform select, Mod 2 frequency and Mod 2 waveform select
+* Mod 1 frequency
+* Mod 1 waveform select
+* Mod 2 frequency
+* Mod 2 waveform select
 
 The speed of the Modulator is determined with a single frequency control. The higher the frequency, the faster the Modulator will run.
 
