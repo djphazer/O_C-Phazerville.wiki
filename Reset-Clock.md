@@ -9,7 +9,7 @@ See it in action: https://youtu.be/i1xU6-oPwfA
 |        |                1/3                |                2/4                 |
 | ------ | :-------------------------------: | :--------------------------------: |
 | TRIG   |         Clock                     |         Reset         |
-| CV INs | Offset (actively corrects position)  |   |
+| CV INs | Offset (actively corrects position)  | N/A   |
 | OUTs   |     Sequence Advance Trigger      |             Final Trigger             |
 
 * The first output is the primary one to use for advancing another sequencer.
