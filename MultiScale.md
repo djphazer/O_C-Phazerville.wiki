@@ -2,6 +2,8 @@
 
 Similar to [[Scale Duet Quantizer]], **MultiScale** provides 4 separate editable scale masks, with CV control to switch between them. Unlike ScaleDuet, this applet outputs a trigger on B/D when the active scale changes. Eventually, the functionality of the two applets will be merged.
 
+The number next to the Play icon indicates the scale mask currently playing (selectable by CV input 2/4). The number next to the Pencil icon indicates the scale mask currently being edited and displayed in the UI.
+
 Operation is continuous by default, until a Clock is received.
 
 ## I/O
@@ -11,6 +13,10 @@ Operation is continuous by default, until a Clock is received.
 | TRIG   | Clock | Unclock (switch back to continuous) |
 | CV INs | Input Signal | Scale select |
 | OUTs   | Quantized Pitch | Trigger when Scale select changes |
+
+## UI Parameters
+- Scale selection for edit
+- Enable/disable notes in currently editable mask
 
 ### Credits
 Authored by zerbian
