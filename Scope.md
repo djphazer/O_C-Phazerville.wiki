@@ -17,12 +17,12 @@ Phazerville Suite has updated it with more options and an X-Y view mode that plo
 
 ## UI Parameters
 - Mode
-- ** 1+1
-- ** 1+2
-- ** 2+1
-- ** 2+2
-- ** 1,2
-- Rate (see notes)
+  - 1+1
+  - 1+2
+  - 2+1
+  - 2+2
+  - 1,2
+  - (see notes)
 - Freeze (toggle)
 
 
