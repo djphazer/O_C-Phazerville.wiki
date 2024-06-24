@@ -16,14 +16,14 @@ Phazerville Suite has updated it with more options and an X-Y view mode that plo
 | OUTs   | Pass-thru | Pass-thru |
 
 ## UI Parameters
-* - Mode
- - 1+1
- - 1+2
- - 2+1
- - 2+2
- - 1,2
-* - Rate (see notes)
-* - Freeze (toggle)
+- Mode
+* - 1+1
+* - 1+2
+* - 2+1
+* - 2+2
+* - 1,2
+- Rate (see notes)
+- Freeze (toggle)
 
 
 ### Notes
