@@ -8,9 +8,9 @@ MIDI Out is a monophonic CV-to-MIDI interface that uses the USB port on the back
 
 |        | 1/3 | 2/4 |
 | ------ | :-: | :-: |
-| TRIG   | Gate |     |
+| TRIG   | Gate |  N/A   |
 | CV INs | Pitch Input | Assignable |
-| OUTs   |     |     |
+| OUTs   | N/A    |  N/A   |
 
 ### UI Parameters
 * MIDI Out channel
