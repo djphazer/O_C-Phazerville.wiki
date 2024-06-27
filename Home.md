@@ -16,7 +16,7 @@ Ornament and Crime is a **collaborative open-source project** originated by Pat
 
 Some apps and applets have special behaviour for the various encoders and buttons (and encoder buttons), which *should* be noted somewhere in these docs. If your encoders don't rotate the way you expect, you can flip the behaviour of one, the other, or both as part of the `Setup / About` calibration routine.
 
-Full screen apps in Phazerville are mostly from the original Ornament and Crime firmware, with a few notable additions (Callibr8or and Passencore). Each of the full screen apps takes advantage of all inputs and outputs in their own way, which is usually configurable. 
+Full screen apps in Phazerville are mostly from the original Ornament and Crime firmware, with a few notable additions (Calibr8or and Passencore). Each of the full screen apps takes advantage of all inputs and outputs in their own way, which is usually configurable. 
 
 Hemispheres splits the screen into two halves: each side available to load any one of a long list of applets. On o_C hardware with inputs and outputs arranged in 3 rows of 4 columns, the I/O corresponding to an applet should be in line with that half of the display.
 
