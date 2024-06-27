@@ -57,9 +57,9 @@ Applet settings are not remembered unless you store to a Preset, or turn on Auto
 # Documentation
 ## Apps
 * Hemisphere (obviously, lol)
-* [[Calibr8or]]
-* [[Scenes]]
-* [Captain MIDI](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Captain-MIDI)
+* [Calibr8or](https://github.com/djphazer/O_C-Phazerville/wiki/Calibr8or) - Quad performance quantizer with pitch tracking calibration
+* [Scenes](https://github.com/djphazer/O_C-Phazerville/wiki/Scenes) - Macro CV switch / crossfader
+* [Captain MIDI](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Captain-MIDI) - Configurable CV-to-MIDI and MIDI-to-CV interface
 * [Pong](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Pong)
 * [Enigma](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Enigma)
 * [The Darkest Timeline](https://github.com/Chysn/O_C-HemisphereSuite/wiki/The-Darkest-Timeline-2.0)
