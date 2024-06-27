@@ -56,16 +56,16 @@ Applet settings are not remembered unless you store to a Preset, or turn on Auto
 
 # Documentation
 ## Apps
-* Hemisphere (obviously, lol)
+* Hemisphere (obviously, lol) - 2 [applet](https://github.com/djphazer/O_C-Phazerville/wiki#applets) at a time
 * [Calibr8or](https://github.com/djphazer/O_C-Phazerville/wiki/Calibr8or) - Quad performance quantizer with pitch tracking calibration
 * [Scenes](https://github.com/djphazer/O_C-Phazerville/wiki/Scenes) - Macro CV switch / crossfader
 * [Captain MIDI](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Captain-MIDI) - Configurable CV-to-MIDI and MIDI-to-CV interface
-* [Pong](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Pong)
-* [Enigma](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Enigma)
-* [The Darkest Timeline](https://github.com/Chysn/O_C-HemisphereSuite/wiki/The-Darkest-Timeline-2.0)
-* [Neural Net](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Neural-Net)
-* [Scale Editor](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Scale-Editor)
-* [Waveform Editor](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Waveform-Editor)
+* [Pong](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Pong) - It's Pong!
+* [Enigma](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Enigma) – Sequencer of shift registers (Turing Machines)
+* [The Darkest Timeline](https://github.com/Chysn/O_C-HemisphereSuite/wiki/The-Darkest-Timeline-2.0) - Parallel universe sequencer
+* [Neural Net](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Neural-Net) - 6 neuron logic processor
+* [Scale Editor](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Scale-Editor) - Edit and save microtonal scales
+* [Waveform Editor](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Waveform-Editor) - Edit and save vector waveforms (for [LFOs](https://github.com/djphazer/O_C-Phazerville/wiki/VectorLFO), [envelopes](https://github.com/djphazer/O_C-Phazerville/wiki/VectorEG), [one-shots](https://github.com/djphazer/O_C-Phazerville/wiki/VectorMod), and [phase scrubbing](https://github.com/djphazer/O_C-Phazerville/wiki/VectorMorph))
 * [CopierMaschine](https://ornament-and-cri.me/user-manual-v1_3/#anchor-copiermaschine)
 * [Harrington 1200](https://ornament-and-cri.me/user-manual-v1_3/#anchor-harrington-1200)
 * [Automatonnetz](https://ornament-and-cri.me/user-manual-v1_3/#anchor-automatonnetz)
