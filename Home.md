@@ -11,6 +11,17 @@ You can request a **Custom Build** for Teensy 3.2 with a simple bot command on [
 
 Read a bit about my [[Development Philosophy|_Philosophy]] to understand my motives behind this project.
 
+## For First Time o_C Users
+Ornament and Crime is a **collaborative open-source project** originated by Patrick Dowling, mxmxmx, and Tim Churches, and extended by many contributors. The **Phazerville** firmware optimizes the code base so that many new apps and applets can fit on the original hardware (in their many forms — see [Build Choices](https://github.com/djphazer/O_C-Phazerville/wiki#build-choices)), and paves the way for new hardware with Teensy 4.1 compatibility.
+
+Some apps and applets have special behaviour for the various encoders and buttons (and encoder buttons), which *should* be noted somewhere in these docs. If your encoders don't rotate the way you expect, you can flip the behaviour of one, the other, or both as part of the `Setup / About` calibration routine.
+
+Full screen apps in Phazerville are mostly from the original Ornament and Crime firmware, with a few notable additions (Callibr8or and Passencore). Each of the full screen apps takes advantage of all inputs and outputs in their own way, which is usually configurable. 
+
+Hemispheres splits the screen into two halves: each side available to load any one of a long list of applets. On o_C hardware with inputs and outputs arranged in 3 rows of 4 columns, the I/O corresponding to an applet should be in line with that half of the display.
+
+In Phazerville, Hemispheres also allows you to remap the software trigger and CV inputs to any of the hardware inputs, or even the outputs (i.e. internal routing between hemispheres — see `Input Mapping`). You can also create complex clocking with built-in multiplication or division independently for each trigger input (see [`Clock Set-Up`](https://github.com/djphazer/O_C-Phazerville/wiki/Clock-Setup)). Also available are Applet state presets (which may be loaded via Midi CC), cursor and screensaver preferences, and a suite of quantizer settings — all available in the the [Hemisphere configuration menu](https://github.com/djphazer/O_C-Phazerville/wiki/Hemisphere-Config) (Hold DOWN button)
+
 ## Build Choices
 
 By default, all builds include **Hemisphere**, **Pong**, and the **Scale** & **Waveform Editor**s, plus a selection of different Apps mentioned in the release notes.
