@@ -56,7 +56,7 @@ Applet settings are not remembered unless you store to a Preset, or turn on Auto
 
 # Documentation
 ## Apps
-* Hemisphere (obviously, lol) - 2 [applet](https://github.com/djphazer/O_C-Phazerville/wiki#applets) at a time
+* Hemisphere (obviously, lol) - 2 [applets](https://github.com/djphazer/O_C-Phazerville/wiki#applets) at a time
 * [Calibr8or](https://github.com/djphazer/O_C-Phazerville/wiki/Calibr8or) - Quad performance quantizer with pitch tracking calibration
 * [Scenes](https://github.com/djphazer/O_C-Phazerville/wiki/Scenes) - Macro CV switch / crossfader
 * [Captain MIDI](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Captain-MIDI) - Configurable CV-to-MIDI and MIDI-to-CV interface
