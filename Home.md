@@ -78,7 +78,7 @@ Applet settings are not remembered unless you store to a Preset, or turn on Auto
 * [Dialectic Ping Pong](https://ornament-and-cri.me/user-manual-v1_3/#anchor-dialectic-ping-pong) - Quad bouncing ball envelopes
 * [Viznutcracker, sweet!](https://ornament-and-cri.me/user-manual-v1_3/#anchor-viznutcracker-sweet) - Quad Bytebeat generator
 * [Acid Curds](https://ornament-and-cri.me/user-manual-v1_3/#anchor-acid-curds) - Quad 8-step chord progression sequencer
-* [References](https://ornament-and-cri.me/user-manual-v1_3/#anchor-references) - Tuning utility app
+* [References](https://ornament-and-cri.me/user-manual-v1_3/#anchor-references) - Tuning utility
 * [Passencore](https://llllllll.co/t/passencore-chord-ornament-music-theory-crime/45925) - Generate a chord progression from LFOs
 
 ## Applets
