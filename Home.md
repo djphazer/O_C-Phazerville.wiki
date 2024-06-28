@@ -63,23 +63,23 @@ Applet settings are not remembered unless you store to a Preset, or turn on Auto
 * [Pong](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Pong) - It's Pong!
 * [Enigma](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Enigma) – Sequencer of shift registers (Turing Machines)
 * [The Darkest Timeline](https://github.com/Chysn/O_C-HemisphereSuite/wiki/The-Darkest-Timeline-2.0) - Parallel universe sequencer
-* [Neural Net](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Neural-Net) - 6 neuron logic processor
+* [Neural Net](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Neural-Net) - 6 Neuron logic processor
 * [Scale Editor](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Scale-Editor) - Edit and save microtonal scales
 * [Waveform Editor](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Waveform-Editor) - Edit and save vector waveforms (for [LFOs](https://github.com/djphazer/O_C-Phazerville/wiki/VectorLFO), [envelopes](https://github.com/djphazer/O_C-Phazerville/wiki/VectorEG), [one-shots](https://github.com/djphazer/O_C-Phazerville/wiki/VectorMod), and [phase scrubbing](https://github.com/djphazer/O_C-Phazerville/wiki/VectorMorph))
-* [CopierMaschine](https://ornament-and-cri.me/user-manual-v1_3/#anchor-copiermaschine)
-* [Harrington 1200](https://ornament-and-cri.me/user-manual-v1_3/#anchor-harrington-1200)
-* [Automatonnetz](https://ornament-and-cri.me/user-manual-v1_3/#anchor-automatonnetz)
-* [Quantermain](https://ornament-and-cri.me/user-manual-v1_3/#anchor-quantermain)
-* [Meta-Q](https://ornament-and-cri.me/user-manual-v1_3/#anchor-meta-q)
-* [Quadraturia](https://ornament-and-cri.me/user-manual-v1_3/#anchor-quadraturia)
-* [Low-rents](https://ornament-and-cri.me/user-manual-v1_3/#anchor-low-rents)
-* [Piqued](https://ornament-and-cri.me/user-manual-v1_3/#anchor-piqued)
-* [Sequins](https://ornament-and-cri.me/user-manual-v1_3/#anchor-sequins)
-* [Dialectic Ping Pong](https://ornament-and-cri.me/user-manual-v1_3/#anchor-dialectic-ping-pong)
-* [Viznutcracker, sweet!](https://ornament-and-cri.me/user-manual-v1_3/#anchor-viznutcracker-sweet)
-* [Acid Curds](https://ornament-and-cri.me/user-manual-v1_3/#anchor-acid-curds)
-* [References](https://ornament-and-cri.me/user-manual-v1_3/#anchor-references)
-* [Passencore](https://llllllll.co/t/passencore-chord-ornament-music-theory-crime/45925)
+* [CopierMaschine](https://ornament-and-cri.me/user-manual-v1_3/#anchor-copiermaschine) - Quantizing Analogue Shift Register
+* [Harrington 1200](https://ornament-and-cri.me/user-manual-v1_3/#anchor-harrington-1200) - Neo-Riemannian transformations for triad progressions
+* [Automatonnetz](https://ornament-and-cri.me/user-manual-v1_3/#anchor-automatonnetz) - Neo-Riemannian transformations on a 5x5 matrix!
+* [Quantermain](https://ornament-and-cri.me/user-manual-v1_3/#anchor-quantermain) - Quad quantizer
+* [Meta-Q](https://ornament-and-cri.me/user-manual-v1_3/#anchor-meta-q) - Dual sequenced quantizer
+* [Quadraturia](https://ornament-and-cri.me/user-manual-v1_3/#anchor-quadraturia) - Quadrature wavetable LFO
+* [Low-rents](https://ornament-and-cri.me/user-manual-v1_3/#anchor-low-rents) - Lorenz attractor
+* [Piqued](https://ornament-and-cri.me/user-manual-v1_3/#anchor-piqued) - Quad envelope generator
+* [Sequins](https://ornament-and-cri.me/user-manual-v1_3/#anchor-sequins) - Basic dual-channel sequancer
+* [Dialectic Ping Pong](https://ornament-and-cri.me/user-manual-v1_3/#anchor-dialectic-ping-pong) - Quad bouncing ball envelopes
+* [Viznutcracker, sweet!](https://ornament-and-cri.me/user-manual-v1_3/#anchor-viznutcracker-sweet) - Quad Bytebeat generator
+* [Acid Curds](https://ornament-and-cri.me/user-manual-v1_3/#anchor-acid-curds) - Quad 8-step chord progression sequencer
+* [References](https://ornament-and-cri.me/user-manual-v1_3/#anchor-references) - Tuning utility app
+* [Passencore](https://llllllll.co/t/passencore-chord-ornament-music-theory-crime/45925) - Generate a chord progression from LFOs
 
 ## Applets
 
