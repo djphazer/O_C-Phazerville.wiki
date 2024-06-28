@@ -52,7 +52,8 @@ Applet settings are not remembered unless you store to a Preset, or turn on Auto
 | **[[Save Settings to EEPROM\|EEPROM-Save]]** | Long-press RIGHT encoder _again_ while on main menu | |
 | _Easter Egg_ | Press the LEFT encoder while on the main menu to find the secret Debug Screen! | |
 
-### VOR (Variable Output Range) Gestures _[compatible hardware only]_
+### VOR Gestures
+_[Variable Output Range compatible hardware only]_
 * **Start/ stop clock:** press VOR button
 * **Cycle VBias offset (-5V, -3V, 0V):** Press LEFT and RIGHT encoders together
 
