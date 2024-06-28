@@ -44,9 +44,9 @@ Applet settings are not remembered unless you store to a Preset, or turn on Auto
 
 |        |               Gesture            |               Details            | 
 | ------ | :------------------------------: | :------------------------------: | 
-| **[[Open Clock / Trigger Setup\|Clock-Setup]]**   | Press both UP + DOWN buttons together  | Adjust BPM, external sync, and per-trigger clock mult/div; remap trigger inputs; and manually perform triggers.   |
+| **[[Open Clock / Trigger Setup\|Clock-Setup]]**   | Press both UP + DOWN buttons together  | Adjust BPM, external sync, and per-trigger clock mult/div; remap trigger inputs (also available within [[Hemisphere Config\|Hemisphere-Config]]; and manually perform triggers.   |
 | **Cycle Internal Clock state** |  Long-press LEFT Encoder  | Stop -> Arm (play on next input trigger) -> Start |
-| **[[Hemisphere Config\|Hemisphere-Config]]**   | Long-press DOWN button (scroll pages with LEFT encoder, scroll options with RIGHT encoder) | Load/save presets, adjust trigger length, select screensaver and cursor mode, toggle auto-MIDI out, input mapping, quantizer settings, applet filtering |
+| **[[Hemisphere Config\|Hemisphere-Config]]**   | Long-press DOWN button (scroll pages with LEFT encoder, scroll options with RIGHT encoder) | Load/save presets; adjust trigger length; select screensaver and cursor mode; toggle auto-MIDI out; trigger and CV input mapping; quantizer settings; applet filtering |
 | **Invoke screensaver** | Long-press UP button | Global |
 | **Return to main menu** | Long-press RIGHT encoder | Global, execution continues in the background. |
 | **[[Save Settings to EEPROM\|EEPROM-Save]]** | Long-press RIGHT encoder _again_ while on main menu | |
