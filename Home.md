@@ -44,17 +44,15 @@ Applet settings are not remembered unless you store to a Preset, or turn on Auto
 
 |        |               Gesture            |               Details            | 
 | ------ | :------------------------------: | :------------------------------: | 
-| **[[Open Clock / Trigger Setup|Clock-Setup]]**   | Press both UP + DOWN buttons together  | Adjust BPM, external sync, and per-trigger clock mult/div; remap trigger inputs; and manually perform triggers.   |
+| **[[Open Clock / Trigger Setup\|Clock-Setup]]**   | Press both UP + DOWN buttons together  | Adjust BPM, external sync, and per-trigger clock mult/div; remap trigger inputs; and manually perform triggers.   |
 | **Cycle Internal Clock state** |  Long-press LEFT Encoder  | Stop -> Arm (play on next input trigger) -> Start |
-| **[[Hemisphere Config|Hemisphere-Config]]**   | Long-press DOWN button (scroll pages with left encoder, scroll options with right encoder) | Load/save presets adjust trigger length, screensaver, cursor mode, auto-MIDI out, input mapping, quantizer settings, applet filtering |
+| **[[Hemisphere Config\|Hemisphere-Config]]**   | Long-press DOWN button (scroll pages with left encoder, scroll options with right encoder) | Load/save presets adjust trigger length, screensaver, cursor mode, auto-MIDI out, input mapping, quantizer settings, applet filtering |
 | **Invoke screensaver/blank screen** | Long-press UP button | (global) |
 | **Return to main menu** | Long-press RIGHT Encoder | Global, execution continues in the background. |
-| **[[Save Settings to EEPROM|EEPROM-Save]]** | Long-press RIGHT encoder again while on main menu | |
+| **[[Save Settings to EEPROM\|EEPROM-Save]]** | Long-press RIGHT encoder again while on main menu | |
 | _Easter Egg_ | On the main menu, press the Left Encoder to find the secret Debug Screen! | |
 
-[[Open Clock / Trigger Setup|Clock-Setup]]
-
-### VOR (Variable Output Range) Gestures (compatible hardware only)
+### VOR (Variable Output Range) Gestures _[compatible hardware only]_
 * **Start/ stop clock:** press VOR button
 * **Cycle VBias offset (-5V, -3V, 0V):** Press LEFT and RIGHT encoders together
 
