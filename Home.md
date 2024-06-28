@@ -41,18 +41,20 @@ You can reverse the scrolling direction of either/both of your encoders via the 
 Applet settings are not remembered unless you store to a Preset, or turn on Auto Save - both are inside **[[Hemisphere Config|Hemisphere-Config]]**. When storing a Preset, it immediately triggers an EEPROM Save (with a potential 2ms interruption, fyi) so there is no need to also long-press-save on the main menu.
 
 ## Hemisphere Gestures
-* **[[Clock / Trigger Setup|Clock-Setup]]** — Dual-press both UP + DOWN buttons
-  - Adjust BPM, external sync, and per-trigger clock mult/div; remap trigger inputs; and manually perform triggers.
-* **Cycle Clock state** [Stop]->[Armed]->[Start] — Long-press Left Encoder
-  - Extra VOR button on units that have it also Starts/Stops the Clock (v1.6.999)
-* **Cycle VBias offset** -5V, -3V, 0V — Dual-press both Encoders [VOR-only]
-* **[[Hemisphere Config|Hemisphere-Config]]** — Long-press DOWN button
-  - Load/save presets, adjust trigger length, screensaver, and cursor mode.
-* **Invoke screensaver/blank screen** — Long-press UP button [global] 
-* **Return to main menu** — Long-press Right Encoder [global]
-  - Execution continues in the background
-  - Long-press Right Encoder again on main menu to manually [[Save Settings to EEPROM|EEPROM-Save]]
-* _Easter Egg_ — On the main menu, press the Left Encoder to find the secret Debug Screen!
+
+|        |               Gesture            |               Details            | 
+| ------ | :------------------------------: | :------------------------------: | 
+| **[[Open Clock / Trigger Setup|Clock-Setup]]**   | Press both UP + DOWN buttons together  | Adjust BPM, external sync, and per-trigger clock mult/div; remap trigger inputs; and manually perform triggers.   |
+| **Cycle Internal Clock state** |  Long-press LEFT Encoder  | Stop -> Arm (play on next input trigger) -> Start |
+| **[[Hemisphere Config|Hemisphere-Config]]**   | Long-press DOWN button (scroll pages with left encoder, scroll options with right encoder) | Load/save presets adjust trigger length, screensaver, cursor mode, auto-MIDI out, input mapping, quantizer settings, applet filtering |
+| **Invoke screensaver/blank screen** | Long-press UP button | (global) |
+| **Return to main menu** | Long-press RIGHT Encoder | Global, execution continues in the background. |
+| **[[Save Settings to EEPROM|EEPROM-Save]]** | Long-press RIGHT encoder again while on main menu | |
+| _Easter Egg_ | On the main menu, press the Left Encoder to find the secret Debug Screen! | |
+
+### VOR (Variable Output Range) Gestures (compatible hardware only)
+* **Start/ stop clock:** press VOR button
+* **Cycle VBias offset (-5V, -3V, 0V):** Press LEFT and RIGHT encoders together
 
 # Documentation
 ## Apps
