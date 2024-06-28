@@ -48,9 +48,9 @@ Applet settings are not remembered unless you store to a Preset, or turn on Auto
 | **Cycle Internal Clock state** |  Long-press LEFT Encoder  | Stop -> Arm (play on next input trigger) -> Start |
 | **[[Hemisphere Config\|Hemisphere-Config]]**   | Long-press DOWN button (scroll pages with left encoder, scroll options with right encoder) | Load/save presets adjust trigger length, screensaver, cursor mode, auto-MIDI out, input mapping, quantizer settings, applet filtering |
 | **Invoke screensaver/blank screen** | Long-press UP button | Global |
-| **Return to main menu** | Long-press RIGHT Encoder | Global, execution continues in the background. |
-| **[[Save Settings to EEPROM\|EEPROM-Save]]** | Long-press RIGHT encoder again while on main menu | |
-| _Easter Egg_ | On the main menu, press the Left Encoder to find the secret Debug Screen! | |
+| **Return to main menu** | Long-press RIGHT encoder | Global, execution continues in the background. |
+| **[[Save Settings to EEPROM\|EEPROM-Save]]** | Long-press RIGHT encoder _again_ while on main menu | |
+| _Easter Egg_ | Press the LEFT encoder while on the main menu to find the secret Debug Screen! | |
 
 ### VOR (Variable Output Range) Gestures _[compatible hardware only]_
 * **Start/ stop clock:** press VOR button
