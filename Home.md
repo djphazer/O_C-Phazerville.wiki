@@ -122,7 +122,7 @@ _[Variable Output Range compatible hardware only]_
 * **[[Dr. LoFi|Dr.-LoFi]]** - super crunchy PCM delay line with bitcrushing and rate reduction
   - based on [LoFi Tape](https://github.com/Chysn/O_C-HemisphereSuite/wiki/LoFi-Tape) and Dr. Crusher
 * **[[Logic]]** - AND / OR / XOR / NAND / NOR / XNOR
-* **[[LowerRenz]]** - orbiting particles
+* **[[LowerRenz]]** - orbiting particles, chaotic modulation source
 * **[[Metronome]]** - internal clock tempo control + multiplier output
 * **[[MIDI In|MIDI-Input]]** - from USB to CV
 * **[[MIDI Out|MIDI-Out]]** - from CV to USB
@@ -137,7 +137,7 @@ _[Variable Output Range compatible hardware only]_
 * **[[RndWalk|Random-Walk]]** - clocked random walk CV generator (from [adegani](https://github.com/adegani/O_C-HemisphereSuite))
 * **[[RunglBook]]** - chaotic shift-register modulation
 * **[[ScaleDuet|Scale-Duet-Quantizer]]** - 2 quantizers with independent scale masks
-* **[[Schmitt|Schmitt-Trigger]]** - hysteresis filter
+* **[[Schmitt|Schmitt-Trigger]]** - Dual comparator with low and high threshold
 * **[[Scope]]** - tiny CV scope / voltmeter / BPM counter
   - expanded with X-Y view
 * **[[Seq32]]** - compact 32-step sequencer using Sequins pattern storage
@@ -149,8 +149,8 @@ _[Variable Output Range compatible hardware only]_
 * **[[Slew]]** - Dual channel slew: one linear, the other exponential
 * **[[Squanch]]** - advanced quantizer with transpose
 * **[[Stairs]]** - stepped CV
-* **[[Strum]]** - the ultimate arpeggiator
-* **[[Switch]]** - CV switch
+* **[[Strum]]** - the ultimate arpeggiator (pairs well with Rings)
+* **[[Switch]]** - CV switch & toggle
 * **[[SwitchSeq|Switch-Seq]]** - multiple Seq32 patterns running in parallel
 * **[[TB-3PO]]** - a brilliant 303-style sequencer
 * **[[TL Neuron|Threshold-Logic-Neuron]]** - clever logic gate
@@ -158,9 +158,9 @@ _[Variable Output Range compatible hardware only]_
 * **[[TrigSeq|Trigger-Sequencer]]** - two 8-step trigger sequences
 * **[[TrigSeq16|Trigger-Sequencer-16]]** - one 16-step trigger sequence
 * **[[Tuner]]** - oscillator frequency detector
-* **[[VectorEG]]** - custom envelope shapes
-* **[[VectorLFO]]** - custom LFO shapes
-* **[[VectorMod]]** - custom modulation
-* **[[VectorMorph]]** - custom waveshaper tool
+* **[[VectorEG]]** - Dual envelopes from a library of bipolar and unipolar shapes (customizable with the [Waveform Editor](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Waveform-Editor))
+* **[[VectorLFO]]** - Dual LFOs from a library of bipolar and unipolar shapes
+* **[[VectorMod]]** - Dual One-shots from a library of bipolar and unipolar shapes
+* **[[VectorMorph]]** - Dual (or linked) phase scrubbing along a library of bipolar and unipolar shapes
 * **[[Voltage]]** - static output CV
 
