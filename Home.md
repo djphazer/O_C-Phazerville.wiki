@@ -47,7 +47,7 @@ Applet settings are not remembered unless you store to a Preset, or turn on Auto
 | **[[Open Clock / Trigger Setup\|Clock-Setup]]**   | Press both UP + DOWN buttons together  | Adjust BPM, external sync, and per-trigger clock mult/div; remap trigger inputs; and manually perform triggers.   |
 | **Cycle Internal Clock state** |  Long-press LEFT Encoder  | Stop -> Arm (play on next input trigger) -> Start |
 | **[[Hemisphere Config\|Hemisphere-Config]]**   | Long-press DOWN button (scroll pages with LEFT encoder, scroll options with RIGHT encoder) | Load/save presets, adjust trigger length, select screensaver and cursor mode, toggle auto-MIDI out, input mapping, quantizer settings, applet filtering |
-| **Invoke screensaver/blank screen** | Long-press UP button | Global |
+| **Invoke screensaver** | Long-press UP button | Global |
 | **Return to main menu** | Long-press RIGHT encoder | Global, execution continues in the background. |
 | **[[Save Settings to EEPROM\|EEPROM-Save]]** | Long-press RIGHT encoder _again_ while on main menu | |
 | _Easter Egg_ | Press the LEFT encoder while on the main menu to find the secret Debug Screen! | |
