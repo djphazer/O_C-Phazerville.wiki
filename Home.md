@@ -15,13 +15,13 @@ Read a bit about my [[Development Philosophy|_Philosophy]] to understand my moti
 
 Ornament and Crime is a Polymorphic CV Generator — a swiss army knife of eurorack control voltage. It can perform as a sequencer, envelope generator, quantizer, and _much_ more via its many apps and applets.
 
-o_C is a **collaborative open-source project** originated by Patrick Dowling, mxmxmx, and Tim Churches, and extended by many contributors. The **Phazerville** firmware optimizes the code base so that more apps can fit on the original hardware (in their many forms — see [[Build Choices|#build-choices]]), and paves the way for new hardware with Teensy 4.1 compatibility.
+o_C is a **collaborative open-source project** originated by Patrick Dowling, mxmxmx, and Tim Churches, and extended by many contributors. The **Phazerville** firmware optimizes the code base so that more apps can fit on the original hardware (in their many forms — see [Build Choices](#build-choices)), and paves the way for new hardware with Teensy 4.1 compatibility.
 
 Some apps and Hemisphere applets have special behaviour for the various encoders and buttons (and encoder buttons), which *should* be noted somewhere in these docs. If your encoders don't rotate the way you expect, you can flip the behaviour of one, the other, or both as part of the `Setup / About` calibration routine.
 
 Full screen apps in Phazerville are mostly from the original Ornament and Crime firmware, with a few notable additions ([[Calibr8or|Calibr8or] and [Passencore](https://llllllll.co/t/passencore-chord-ornament-music-theory-crime/45925)). Each of the full screen apps takes advantage of all inputs and outputs in their own way, which is usually configurable. 
 
-Hemisphere splits the screen into two halves: each side available to load any one of [[a long list of applets|#applets]]. On o_C hardware with inputs and outputs arranged in 3 rows of 4 columns (i.e. most 8hp units), the I/O corresponding to an applet should be in line with that half of the display.
+Hemisphere splits the screen into two halves: each side available to load any one of [a long list of applets](#applets). On o_C hardware with inputs and outputs arranged in 3 rows of 4 columns (i.e. most 8hp units), the I/O corresponding to an applet should be in line with that half of the display.
 
 In Phazerville, Hemisphere also allows you to remap the software trigger and CV inputs to any of the hardware inputs, or even the outputs (i.e. internal routing between hemisphere — see [[`Input Mapping`|Hemisphere-Config#input-mapping-page-3]]). You can also create complex clocking with built-in multiplication or division independently for each trigger input (see [[`Clock Set-Up`|Clock-Setup]]).
 
