@@ -141,7 +141,7 @@ Applet settings are not remembered unless you store to a Preset, or turn on Auto
 * **[[Shredder]]** - clone of Mimetic Digitalis
 * **[[Shuffle]]** - it don't mean a thing if it ain't got that swing
   - triplets added on 2nd output
-* **[[Slew]]** - Dual channel linear slew
+* **[[Slew]]** - Dual channel slew: one linear, the other exponential
 * **[[Squanch]]** - advanced quantizer with transpose
 * **[[Stairs]]** - stepped CV
 * **[[Strum]]** - the ultimate arpeggiator
