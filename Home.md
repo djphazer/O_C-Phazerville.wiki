@@ -23,7 +23,7 @@ Full screen apps in Phazerville are mostly from the original Ornament and Crime 
 
 Hemisphere splits the screen into two halves: each side available to load any one of [a long list of applets](#applets). On o_C hardware with inputs and outputs arranged in 3 rows of 4 columns (i.e. most 8hp units), the I/O corresponding to an applet should be in line with that half of the display.
 
-In Phazerville, Hemisphere also allows you to remap the software trigger and CV inputs to any of the hardware inputs, or even the outputs (i.e. internal routing between hemisphere — see [[Input Mapping|Hemisphere-Config#input-mapping-page-3]]). You can also create complex clocking with built-in multiplication or division independently for each trigger input (see [[Clock Set-Up|Clock-Setup]]).
+In Phazerville, Hemisphere also allows you to remap the software trigger and CV inputs to any of the hardware inputs, or even the outputs (i.e. internal routing between hemisphere — see [[Input Mapping|Hemisphere-Config#input-mapping-page-3]]). You can also create complex clocking with per-channel trigger multiplication or division when using the internal clock (see [[Clock Set-Up|Clock-Setup]]).
 
 Also available are Applet state [[presets|Hemisphere-Config#presets-floating-menu]] (which may be loaded via Midi CC), [[cursor and screen saver preferences|Hemisphere-Config#general-settings-page-1]], and a suite of [[quantizer settings|Hemisphere-Config#quantizer-setup-page-2]] — all accessible in the multi-page Hemisphere [[Config|Hemisphere-Config]] menu (long-press DOWN button).
 
