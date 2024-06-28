@@ -10,7 +10,7 @@ A Schmitt Trigger is a type of comparator that provides hysteresis in a modular 
 | ------ | :-: | :-: |
 | TRIG   |  N/A   |   N/A  |
 | CV INs |  Signal 1   |  Signal 2   |
-| OUTs   |  Gate A (if Signal 1 between high and low threshold)  |  Gate B Gate A (if Signal 2 between high and low threshold)  |
+| OUTs   |  Gate A (if Signal 1 between high and low threshold)  |  Gate B (if Signal 2 between high and low threshold)  |
 
 
 ### UI Parameters
