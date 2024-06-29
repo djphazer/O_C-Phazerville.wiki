@@ -105,7 +105,7 @@ _[Variable Output Range compatible hardware only]_
 * **[[ClockDivider]]** - Dual complex clock pulse multiplier / divider.
 * **[[ClockSkip|Clock-Skipper]]** - Randomly skip pulses
 * **[[Compare]]** - Basic comparator
-* **[[Cumulus]]** - Basic accumulator, inspired by Schlappi Nibbler
+* **[[Cumulus]]** - Bit accumulator, inspired by Schlappi Nibbler
 * **[[CVRec|CV-Recorder]]** - Record / smooth / playback CV up to 384 steps on 2 tracks
 * **[[DivSeq]]** - Two sequences of clock dividers
 * **[[DrumMap]]** - Clone of Mutable Instruments Grids
