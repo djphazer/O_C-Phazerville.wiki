@@ -16,7 +16,7 @@ See it in action: https://youtu.be/yLr3vQJm3wM
  * Octave range
  * Quantized channels
  * Quantizer edit
- * Auxbutton: Shred selected channel
+ * Auxbutton: Shred selected channel (Highlight channel octave range and press the select button — UP or DOWN, depending on Hemisphere)
 
 _Note: Due to memory limitations, generated sequences cannot be saved. However, all parameters will be saved and new sequences will be generated from those settings on power up._
 
