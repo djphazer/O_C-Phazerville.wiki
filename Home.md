@@ -99,7 +99,7 @@ _[Variable Output Range compatible hardware only]_
 * **[[BugCrack]]** - Sick drums, don't bug out
 * **[[Burst]]** - Rapid trigger / ratchet generator
 * **[[Button2]]** - 2 simple triggers or latching gates. Press the button!
-* **[[Calculate]]** - Min, Max, Diff, Mean, Random, S&H
+* **[[Calculate]]** - Dual Min, Max, Sum, Diff, Mean, Random, S&H
 * **[[Calibr8]]** - 2-channel, mini Calibr8or for v/Oct correction
 * **[[Carpeggio]]** - X-Y table of pitches from a scale/chord
 * **[[Chordinate]]** - Quantizer with scale mask, outputs root + scale degree (from qiemem)
