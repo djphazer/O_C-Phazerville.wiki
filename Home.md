@@ -44,7 +44,7 @@ Applet settings are not remembered unless you store to a Preset, or turn on Auto
 
 ## Hemisphere Gestures
 
-|        |               Gesture            |               Details            | 
+|  Action      |               Gesture            |               Notes            | 
 | ------ | :------------------------------: | :------------------------------: | 
 | **[[Open Clock / Trigger Setup\|Clock-Setup]]**   | Press both UP + DOWN buttons together  | Adjust internal BPM, swing, external sync, and per-trigger clock mult/div; remap trigger inputs (also available within the [[Config\|Hemisphere-Config]]); and manually perform triggers.   |
 | **Cycle Internal Clock state** |  Long-press LEFT Encoder  | Stop -> Arm (play on next input trigger) -> Start |
