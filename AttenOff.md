@@ -6,7 +6,7 @@
 
 |        |               1/3                |               2/4                |
 | ------ | :------------------------------: | :------------------------------: |
-| TRIG   |            No effect             |   Mix CH1 into CH2 while Gated   |
+| TRIG   |            No effect             |   Mix Ch 1 into Ch 2 (Gate)   |
 | CV INs |         Channel 1 Input          |         Channel 2 Input          |
 | OUTs   | Attenuverted Ch 1 input + offset | Attenuverted Ch 2 input + offset |
 
