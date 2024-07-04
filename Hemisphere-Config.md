@@ -4,6 +4,7 @@
 * **Page 1:** [[General Settings|Hemisphere-Config#general-settings-page-1]]
 * **Page 2** [[Quantizer Set-Up|Hemisphere-Config#quantizer-setup-page-2]]
 * **Page 3:** [[Input Mapping|Hemisphere-Config#input-mapping-page-3]]
+* **Page 4:** [[Applet Filtering|Hemisphere-Config#applet-filtering-page-4]]
 
 ## Presets (floating menu)
 The first three options are **Load**, **Save**, and **(auto)**. Rotate either encoder to select, push to start. Press UP or DOWN buttons to cancel. Both applets (plus Clock Setup) with their state are recalled, along with the rest of the Config options on this page.
