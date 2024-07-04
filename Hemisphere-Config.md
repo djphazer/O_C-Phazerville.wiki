@@ -1,4 +1,4 @@
-Long-press DOWN button to enter config menu. Short-press DOWN button to exit.
+Long-press DOWN button to enter the Hemisphere Configuration menu. Short-press DOWN button to exit.
 
 As of v1.7.1, the menu is split into several pages. Rotate LEFT encoder to jump to different pages. Use RIGHT encoder to move the cursor and push to edit.
 
