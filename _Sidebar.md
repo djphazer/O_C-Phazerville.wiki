@@ -1,14 +1,12 @@
-##[[Home]]
+## [[Home]]
 * [About](#phazerville-suite)
 * [New to o_C?](#for-first-time-ornament-and-crime-users)
 * [Build Choices](#build-choices)
 * [Saving Presets](#presets-for-hemisphere)
 * [Gestures](#hemisphere-gestures)
-* [List of Full Screen Apps](#apps)
-* [List of Hemisphere Applets](#applets)
 * [Apps and Applets by Function](#apps-and-applets-by-function)
 
-##Full Screen Apps
+## [Full Screen Apps](#apps)
 * [[Calibr8or|Calibr8or]]
 * [[Scenes|Scenes]]
 * [Captain MIDI](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Captain-MIDI)
@@ -33,7 +31,7 @@
 * [References](https://ornament-and-cri.me/user-manual-v1_3/#anchor-references)
 * [Passencore](https://llllllll.co/t/passencore-chord-ornament-music-theory-crime/45925)
 
-##Hemisphere Applets
+## [Hemisphere Applets](#applets)
 * [[ADSR|ADSR-EG]]
 * [[AD EG|AD-EG]]
 * [[ASR]]
