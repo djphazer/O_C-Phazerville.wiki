@@ -1,11 +1,17 @@
 ## [[Home]]
 * [About](#phazerville-suite)
+    * [[Development Philosophy|_Philosophy]]
 * [New to o_C?](#for-first-time-ornament-and-crime-users)
 * [Build Choices](#build-choices)
-* [Saving Presets](#presets-for-hemisphere)
+* [Saving State](#presets-for-hemisphere)
 * [Gestures](#hemisphere-gestures)
-* [Index of Apps and Applets](#documentation)
->* [Apps and Applets by Function](#apps-and-applets-by-function)
+* [App Index](#documentation)
+    * [Apps and Applets by Function](#apps-and-applets-by-function)
+
+## [[Hemisphere Configuration|Hemisphere-Config]]
+* [[Save\/Load Presets|Hemisphere-Config#presets-floating-menu]]
+* [[General Settings|Hemisphere-Config#general-settings-page-1]]
+* [[Quantizer Set-Up|Hemisphere-Config#quantizer-setup-page-2]]
 
 ## [Full Screen Apps](#apps)
 * [[Calibr8or|Calibr8or]]
