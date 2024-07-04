@@ -12,6 +12,8 @@
 * [[Save\/Load Presets|Hemisphere-Config#presets-floating-menu]]
 * [[General Settings|Hemisphere-Config#general-settings-page-1]]
 * [[Quantizer Set-Up|Hemisphere-Config#quantizer-setup-page-2]]
+* [[Input Mapping|Hemisphere-Config#input-mapping-page-3]]
+* [[Applet Filtering|Hemisphere-Config#applet-filtering-page-4]]
 
 ## [Full Screen Apps](#apps)
 * [[Calibr8or|Calibr8or]]
