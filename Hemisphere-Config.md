@@ -1,5 +1,10 @@
 [Long-press DOWN button] to access. As of v1.7.1, the menu is split into several pages. Rotate LEFT encoder to jump to different pages. Use RIGHT encoder to move the cursor and push to edit.
 
+**Floating Menu:** [[Presets|Hemisphere-Config#presets-floating-menu]]
+**Page 1:** [[General Settings|Hemisphere-Config#general-settings-page-1]]
+**Page 2** [[Quantizer Set-Up|Hemisphere-Config#quantizer-setup-page-2]]
+**Page 3:** [[Input Mapping|Hemisphere-Config#input-mapping-page-3]]
+
 ## Presets (floating menu)
 The first three options are **Load**, **Save**, and **(auto)**. Rotate either encoder to select, push to start. Press UP or DOWN buttons to cancel. Both applets (plus Clock Setup) with their state are recalled, along with the rest of the Config options on this page.
 
