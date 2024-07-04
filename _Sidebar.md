@@ -4,7 +4,8 @@
 * [Build Choices](#build-choices)
 * [Saving Presets](#presets-for-hemisphere)
 * [Gestures](#hemisphere-gestures)
-* [Apps and Applets by Function](#apps-and-applets-by-function)
+* [Index of Apps and Applets](#documentation)
+>* [Apps and Applets by Function](#apps-and-applets-by-function)
 
 ## [Full Screen Apps](#apps)
 * [[Calibr8or|Calibr8or]]
