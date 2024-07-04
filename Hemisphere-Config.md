@@ -8,6 +8,8 @@ As of v1.7.1, the menu is split into several pages. Rotate LEFT encoder to jump 
 * **Page 3:** [[Input Mapping|Hemisphere-Config#input-mapping-page-3]]
 * **Page 4:** [[Applet Filtering|Hemisphere-Config#applet-filtering-page-4]]
 
+See also: [[Clock Set-Up|Clock-Setup]]
+
 ## Presets (floating menu)
 The first three options are **Load**, **Save**, and **(auto)**. Rotate either encoder to select, push to start. Press UP or DOWN buttons to cancel. Both applets (plus Clock Setup) with their state are recalled, along with the rest of the Config options on this page.
 
