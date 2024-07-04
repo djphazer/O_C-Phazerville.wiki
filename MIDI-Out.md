@@ -17,6 +17,7 @@ MIDI Out is a monophonic CV-to-MIDI interface that uses the USB port on the back
 * CV 2 function
 * Transposition
 * Legato
+* Display MIDI Log
 
 ## Notes
 Digital 1 is a gate. A new gate causes MIDI Out to send a new Note On message, with the note based on CV 1. CV 1 will be quantized to a MIDI note number, which will be sent when Digital 1 goes high. CV 2 is assignable.
