@@ -1,4 +1,6 @@
-[Long-press DOWN button] to access. As of v1.7.1, the menu is split into several pages. Rotate LEFT encoder to jump to different pages. Use RIGHT encoder to move the cursor and push to edit.
+Long-press DOWN button to access.
+
+As of v1.7.1, the menu is split into several pages. Rotate LEFT encoder to jump to different pages. Use RIGHT encoder to move the cursor and push to edit.
 
 * **Floating Menu:** [[Presets|Hemisphere-Config#presets-floating-menu]]
 * **Page 1:** [[General Settings|Hemisphere-Config#general-settings-page-1]]
