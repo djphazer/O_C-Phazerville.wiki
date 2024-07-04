@@ -86,7 +86,7 @@ _[Variable Output Range compatible hardware only]_
 * [Acid Curds](https://ornament-and-cri.me/user-manual-v1_3/#anchor-acid-curds) - Quad 8-step chord progression sequencer
 * [References](https://ornament-and-cri.me/user-manual-v1_3/#anchor-references) - Tuning utility
 * [Passencore](https://llllllll.co/t/passencore-chord-ornament-music-theory-crime/45925) - Generate a chord progression from LFOs
-* [Backup / Restore](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Backup-and-Restore)
+* [Backup / Restore](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Backup-and-Restore) - Transfer app and calibration data as SysEx
 
 ## Applets
 
