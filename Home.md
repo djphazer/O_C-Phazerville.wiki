@@ -5,6 +5,15 @@ Want to roll your own mix of Apps? You can request a **Custom Build** for Teensy
 
 Read a bit about my [[Development Philosophy|_Philosophy]] to understand my motives behind this project.
 
+Key Features:
+* Squeeze more apps on the same hardware
+* Many new and improved Hemisphere applets
+* Lots of new UI features and QoL improvements
+* Hemisphere presets and auto save (with MIDI PC loading)
+* Trigger and CV Input re-mapping (including internal routing)
+* Internal clock improvements (swing, per channel mult/div)
+* Global per-channel quantizers with performance transposition
+
 ***
 
 ## Quick Links
