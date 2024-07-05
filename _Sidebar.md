@@ -41,6 +41,7 @@
 * [References](https://ornament-and-cri.me/user-manual-v1_3/#anchor-references)
 * [Passencore](https://llllllll.co/t/passencore-chord-ornament-music-theory-crime/45925)
 * [Backup / Restore](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Backup-and-Restore)
+* [[Setup / About|Setup-About]]
 
 ## [Hemisphere Applets](#applets)
 * [[ADSR|ADSR-EG]]
