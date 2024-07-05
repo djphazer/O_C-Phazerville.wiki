@@ -16,9 +16,8 @@
 * [[Applet Filtering|Hemisphere-Config#applet-filtering-page-4]]
 * [[Clock Set-Up|Clock-Setup]]
 
-
-<details><summary>## [Full Screen Apps](#apps)</summary>
-
+## [Full Screen Apps](#apps>)
+<details>
 * [[Calibr8or|Calibr8or]]
 * [[Scenes|Scenes]]
 * [Captain MIDI](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Captain-MIDI)
