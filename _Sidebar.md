@@ -6,13 +6,15 @@
 * [Saving State](#presets-for-hemisphere)
 * [Gestures](#hemisphere-gestures)
 
-## [[Hemisphere Configuration|Hemisphere-Config]]
-* [[Save\/Load Presets|Hemisphere-Config#presets-floating-menu]]
-* [[General Settings|Hemisphere-Config#general-settings-page-1]]
-* [[Quantizer Set-Up|Hemisphere-Config#quantizer-setup-page-2]]
-* [[Input Mapping|Hemisphere-Config#input-mapping-page-3]]
-* [[Applet Filtering|Hemisphere-Config#applet-filtering-page-4]]
-* [[Clock Set-Up|Clock-Setup]]
+## Hemisphere
+* [UI Gestures](#hemisphere-gestures)
+* [[Configuration Menu|Hemisphere-Config]]
+    * [[Save\/Load Presets|Hemisphere-Config#presets-floating-menu]]
+    * [[General Settings|Hemisphere-Config#general-settings-page-1]]
+    * [[Quantizer Set-Up|Hemisphere-Config#quantizer-setup-page-2]]
+    * [[Input Mapping|Hemisphere-Config#input-mapping-page-3]]
+    * [[Applet Filtering|Hemisphere-Config#applet-filtering-page-4]]
+    * [[Clock Set-Up|Clock-Setup]]
 
 ### [[Full Screen Apps|App-and-Applet-Index#full-screen-apps]]
 <details><summary>List of Apps</summary>
