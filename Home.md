@@ -23,7 +23,7 @@ You can find links to documentation for (almost) every single O_C function on th
 
 ## For First Time Ornament and Crime Users
 
-Ornament and Crime is a Polymorphic CV Generator — a swiss army knife of eurorack control voltage. It can perform as a sequencer, envelope generator, quantizer, and [[_much_ more|App-and-Applet-Index#apps-and-applets-by-function]] via its many apps and applets.
+Ornament and Crime is a Polymorphic CV Generator — a swiss army knife of eurorack control voltage. It can perform as a sequencer, envelope generator, quantizer, and [[much more|App-and-Applet-Index#apps-and-applets-by-function]] via its many apps and applets.
 
 o_C is a **collaborative open-source project** originated by Patrick Dowling, mxmxmx, and Tim Churches, and extended by many contributors. The **Phazerville** firmware optimizes the code base so that more apps can fit on the original hardware (in their many forms — see [[Build Choices]], and paves the way for new hardware with Teensy 4.1 compatibility.
 
