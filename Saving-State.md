@@ -1,1 +1,6 @@
-Applet settings are not remembered unless you store to a Preset, or turn on Auto Save - both are inside **[[Hemisphere Config|Hemisphere-Config]]**. When storing a Preset, it immediately triggers an EEPROM Save (with a potential 2ms interruption, fyi) so there is no need to also long-press-save on the main menu.
+App / applet states are not remembered between power cycles unless you
+A) Manually save to EEPROM (Long-press RIGHT encoder to escape to main menu, long-press RIGHT encoder again to save)
+B) Store the current state of Hemisphere to a [[preset|Hemisphere-Config#presets-floating-menu]]
+C) Turn on [[Auto Save|Hemisphere-Config#auto-save---new-in-v16999]]
+
+When storing a Preset, it immediately triggers an EEPROM Save (with a potential 2ms interruption, fyi) so there is no need to also long-press-save on the main menu.
