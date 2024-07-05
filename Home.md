@@ -9,7 +9,7 @@ Read a bit about my [[Development Philosophy|_Philosophy]] to understand my moti
 
 ## Quick Links
 
-You can find links to documentation for (almost) every single O_C function on this page.
+You can find links to documentation for (almost) every single O_C function on this page, or on the sidebar.
 
 **[Full PDF Manual 🗐](https://drive.google.com/file/d/1vHzAUG-yznWaD2wKO5yT4EoQFyG3BZsm/view)** compiled by Saverio Paiella (June 20, 2024)
 
