@@ -8,7 +8,7 @@ Read a bit about my [[Development Philosophy|_Philosophy]] to understand my moti
 Key Features:
 * Squeeze more apps on the same hardware
 * Many new and improved Hemisphere applets
-* Lots of new UI features and QoL improvements
+* New UI features and QoL improvements
 * Hemisphere [[presets|Hemisphere-Config#presets-floating-menu]] and auto save (with MIDI PC loading)
 * [[Trigger and CV Input re-mapping|Hemisphere-Config#input-mapping-page-3]] (including internal routing)
 * [[Internal clock improvements|Clock-Setup]] (swing, per channel mult/div)
