@@ -46,7 +46,7 @@
 * [[Setup / About|Setup-About]]
 </details>
 
-## [Hemisphere Applets](#applets)
+### [[Hemisphere Applets|App-and-Applet-Index#hemisphere-applets]]
 <details><summary>List of Applets</summary>
 
 * [[ADSR|ADSR-EG]]
