@@ -17,6 +17,8 @@
 * [[Clock Set-Up|Clock-Setup]]
 
 ## [Full Screen Apps](#apps)
+<details><summary>Expand List of Full Screen Apps</summary>
+
 * [[Calibr8or|Calibr8or]]
 * [[Scenes|Scenes]]
 * [Captain MIDI](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Captain-MIDI)
@@ -42,6 +44,7 @@
 * [Passencore](https://llllllll.co/t/passencore-chord-ornament-music-theory-crime/45925)
 * [Backup / Restore](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Backup-and-Restore)
 * [[Setup / About|Setup-About]]
+</details>
 
 ## [Hemisphere Applets](#applets)
 * [[ADSR|ADSR-EG]]
