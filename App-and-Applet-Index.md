@@ -2,8 +2,8 @@ Full screen apps in Phazerville are mostly from the original Ornament and Crime 
 
 Hemisphere splits the screen into two halves: each side available to load any one of [a long list of applets](https://github.com/djphazer/O_C-Phazerville/wiki#applets). On o_C hardware with inputs and outputs arranged in 3 rows of 4 columns (i.e. most 8hp units), the I/O corresponding to an applet should be in line with that half of the display. If you're coming from any of the other Hemisphere forks, note that many of the applets have been upgraded for additional flexibility and functionality, and several are brand new.
 
-### List of Full Screen Apps
-<details><summary>Expand</summary>
+### Full Screen Apps
+<details><summary>List of Full Screen Apps</summary>
 
 * Hemisphere - 2 [Applets](#applets) at a time
 * [[Calibr8or]] - Quad performance quantizer with pitch tracking calibration
