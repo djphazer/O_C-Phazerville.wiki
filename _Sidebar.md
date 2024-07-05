@@ -4,9 +4,9 @@
 * [New to o_C?](#for-first-time-ornament-and-crime-users)
 
 ## Installation
-* [How to update the firmware](https://ornament-and-cri.me/firmware/)
-* [[Build Choices]]
-* [Saving State](#presets-for-hemisphere)
+* [Firmware update procedure](https://ornament-and-cri.me/firmware/)
+* [[Build choices]]
+* [Saving state](#presets-for-hemisphere)
 * [[Troubleshooting]]
 
 ## Hemisphere
