@@ -1,7 +1,6 @@
-By default, all builds include **Hemisphere**, **Pong**, and the **Scale** & **Waveform Editor**s, plus a selection of different Apps mentioned in the release notes.
+By default, all [builds](https://github.com/djphazer/O_C-Phazerville/releases) include **Hemisphere, Calibr8or, Scenes, Enigma, Pong, Piqued, Quadraturia, Passencore, Viznutcracker, Dialectic Ping Pong**
 
-Roll Your Own: Generate a https://github.com/djphazer/O_C-BenisphereSuite/discussions/38 with your choice of Apps!
-(Read and leave a comment on the Discussion, and a robot will build it for you.)
+Or you can roll your own! Generate a [custom firmware](https://github.com/djphazer/O_C-BenisphereSuite/discussions/38) with your choice of Apps! (Read and leave a comment on the Discussion, and a robot will build it for you.)
 
 ### Flipped Operation
 
