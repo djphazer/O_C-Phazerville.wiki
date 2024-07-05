@@ -1,4 +1,4 @@
-### Full Screen Apps
+## Full Screen Apps
 Full screen apps in Phazerville are mostly from the original Ornament and Crime firmware, with a few notable additions ([Calibr8or](https://github.com/djphazer/O_C-Phazerville/wiki/Calibr8or) and [Passencore](https://llllllll.co/t/passencore-chord-ornament-music-theory-crime/45925)). Each of the full screen apps takes advantage of all inputs and outputs in their own way, which is usually configurable.
 
 <details><summary>List of Apps</summary>
@@ -30,8 +30,8 @@ Full screen apps in Phazerville are mostly from the original Ornament and Crime 
 * [Backup / Restore](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Backup-and-Restore) - Transfer app and calibration data as SysEx
 </details>
 
-### Full Screen Apps
-Hemisphere splits the screen into two halves: each side available to load any one of [a long list of applets](https://github.com/djphazer/O_C-Phazerville/wiki#applets). On o_C hardware with inputs and outputs arranged in 3 rows of 4 columns (i.e. most 8hp units), the I/O corresponding to an applet should be in line with that half of the display. If you're coming from any of the other Hemisphere forks, note that many of the applets have been upgraded for additional flexibility and functionality, and several are brand new.
+## Hemisphere Applets
+Hemisphere splits the screen into two halves: each side available to load any one of a long list of applets. On o_C hardware with inputs and outputs arranged in 3 rows of 4 columns (i.e. most 8hp units), the I/O corresponding to an applet should be in line with that half of the display. If you're coming from any of the other Hemisphere forks, note that many of the applets have been upgraded for additional flexibility and functionality, and several are brand new.
 
 <details><summary>List of Applets</summary>
 
