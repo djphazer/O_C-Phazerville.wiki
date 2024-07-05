@@ -1,5 +1,5 @@
 
-<details><summary> **List of Apps </summary>
+<details><summary> ## List of Apps </summary>
 
 * Hemisphere (obviously, lol) - 2 [Applets](#applets) at a time
 * [[Calibr8or|Calibr8or]] - Quad performance quantizer with pitch tracking calibration
