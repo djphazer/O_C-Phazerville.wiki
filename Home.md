@@ -9,10 +9,10 @@ Key Features:
 * Squeeze more apps on the same hardware
 * Many new and improved Hemisphere applets
 * Lots of new UI features and QoL improvements
-* Hemisphere presets and auto save (with MIDI PC loading)
-* Trigger and CV Input re-mapping (including internal routing)
-* Internal clock improvements (swing, per channel mult/div)
-* Global per-channel quantizers with performance transposition
+* Hemisphere [[presets|Hemisphere-Config#presets-floating-menu]] and auto save (with MIDI PC loading)
+* [[Trigger and CV Input re-mapping|Hemisphere-Config#input-mapping-page-3]] (including internal routing)
+* [[Internal clock improvements|Clock-Setup]] (swing, per channel mult/div)
+* [[Global per-channel quantizers|Hemisphere-Config#quantizer-setup-page-2]] with performance transposition
 
 ***
 
