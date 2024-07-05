@@ -4,7 +4,7 @@
 * [New to o_C?](#for-first-time-ornament-and-crime-users)
 
 ## Installation
-* [Build Choices](#build-choices)
+* [[Build Choices]]
 * [Saving State](#presets-for-hemisphere)
 * [[Troubleshooting]]
 
