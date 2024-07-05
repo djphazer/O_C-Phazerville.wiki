@@ -1,7 +1,7 @@
-<details><summary>List of Apps</summary>
+<details><summary>List of Fullscreen Apps</summary>
 
 * Hemisphere (obviously, lol) - 2 [Applets](#applets) at a time
-* [[Calibr8or|Calibr8or]] - Quad performance quantizer with pitch tracking calibration
+* [[Calibr8or]] - Quad performance quantizer with pitch tracking calibration
 * [[Scenes|Scenes]] - Macro CV switch / crossfader
 * [Captain MIDI](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Captain-MIDI) - Configurable CV-to-MIDI and MIDI-to-CV interface
 * [Pong](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Pong) - It's Pong!
