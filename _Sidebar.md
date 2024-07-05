@@ -7,7 +7,7 @@
 ## Installation
 * [Firmware update procedure](https://ornament-and-cri.me/firmware/)
 * [[Build choices]]
-* [Saving state](#presets-for-hemisphere)
+* [[Saving state]]
 * [[Troubleshooting]]
 
 ## Hemisphere
