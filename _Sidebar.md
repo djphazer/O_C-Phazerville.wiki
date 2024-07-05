@@ -1,12 +1,10 @@
-## [[Home]]
+# [[Home]]
 * [About](#phazerville-suite)
     * [[Development Philosophy|_Philosophy]]
 * [New to o_C?](#for-first-time-ornament-and-crime-users)
 * [Build Choices](#build-choices)
 * [Saving State](#presets-for-hemisphere)
 * [Gestures](#hemisphere-gestures)
-* [App Index](#documentation)
-    * [Apps and Applets by Function](#apps-and-applets-by-function)
 
 ## [[Hemisphere Configuration|Hemisphere-Config]]
 * [[Save\/Load Presets|Hemisphere-Config#presets-floating-menu]]
