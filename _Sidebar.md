@@ -15,7 +15,8 @@
     * [[Applet Filtering|Hemisphere-Config#applet-filtering-page-4]]
     * [[Clock Set-Up|Clock-Setup]]
 
-### [[Full Screen Apps|App-and-Applet-Index#full-screen-apps]]
+## Apps and Applets
+**[[Full Screen Apps|App-and-Applet-Index#full-screen-apps]]**
 <details><summary>List of Apps</summary>
 
 * [[Calibr8or|Calibr8or]]
@@ -45,7 +46,7 @@
 * [[Setup / About|Setup-About]]
 </details>
 
-### [[Hemisphere Applets|App-and-Applet-Index#hemisphere-applets]]
+**[[Hemisphere Applets|App-and-Applet-Index#hemisphere-applets]]**
 <details><summary>List of Applets</summary>
 
 * [[ADSR|ADSR-EG]]
@@ -121,4 +122,4 @@
 * [[Voltage]]
 </details>
 
-[[Apps and Applets by Function|App-and-Applet-Index#apps-and-applets-by-function]]
+**[[Apps and Applets by Function|App-and-Applet-Index#apps-and-applets-by-function]]**
