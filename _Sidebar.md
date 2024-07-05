@@ -4,10 +4,9 @@
 * [New to o_C?](#for-first-time-ornament-and-crime-users)
 * [Build Choices](#build-choices)
 * [Saving State](#presets-for-hemisphere)
-* [Gestures](#hemisphere-gestures)
 
 ## Hemisphere
-* [UI Gestures](#hemisphere-gestures)
+* [Gestures](#hemisphere-gestures)
 * [[Configuration Menu|Hemisphere-Config]]
     * [[Save\/Load Presets|Hemisphere-Config#presets-floating-menu]]
     * [[General Settings|Hemisphere-Config#general-settings-page-1]]
