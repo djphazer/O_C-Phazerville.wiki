@@ -1,0 +1,3 @@
+If applets like Stairs, Carpeggio or Shredder appear unresponsive, you might need to [calibrate your ADC](https://www.youtube.com/shorts/AIadpDclP7M) to eliminate an offset on the inputs. This can be done without a fancy multimeter - go to the **Setup / About** app and just skip all the other Calibration steps.
+
+You can reverse the scrolling direction of either/both of your encoders via the **Setup / About** app at the end of the Calibration process.
