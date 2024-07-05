@@ -1,23 +1,25 @@
-You can find links to documentation for (almost) every single O_C function on this page.
-
-**[Full PDF Manual 🗐](https://drive.google.com/file/d/1vHzAUG-yznWaD2wKO5yT4EoQFyG3BZsm/view)** compiled by Saverio Paiella (June 20, 2024)
-
-[Download a **Release**](https://github.com/djphazer/O_C-Phazerville/releases) or [Request a **Custom Build**](https://github.com/djphazer/O_C-Phazerville/discussions/38).
-
-***
-
-[[Read the docs for all Apps and Applets|App-and-Applet-Index]]
-
-[[List of Hemisphere gestures / Button combos|Hemisphere-Gestures]]
-
-***
-
 # Phazerville Suite
 Thanks for checking out my firmware. I've basically tried to hoard all the notable Apps and Applets in one repo! All the full-screen apps from [Hemisphere](https://github.com/Chysn/O_C-HemisphereSuite/wiki) are here, plus all of the [stock O&C firmware](https://ornament-and-cri.me/user-manual-v1_3/) apps and a few new ones, albeit in limited combinations depending on which .hex file you grabbed from the [Release page](https://github.com/djphazer/O_C-Phazerville/releases).
 
 Want to roll your own mix of Apps? You can request a **Custom Build** for Teensy 3.2 with a simple bot command on [this discussion post](https://github.com/djphazer/O_C-Phazerville/discussions/38).
 
 Read a bit about my [[Development Philosophy|_Philosophy]] to understand my motives behind this project.
+
+***
+
+## Quick Links
+
+You can find links to documentation for (almost) every single O_C function on this page.
+
+**[Full PDF Manual 🗐](https://drive.google.com/file/d/1vHzAUG-yznWaD2wKO5yT4EoQFyG3BZsm/view)** compiled by Saverio Paiella (June 20, 2024)
+
+[Download a **Release**](https://github.com/djphazer/O_C-Phazerville/releases) or [Request a **Custom Build**](https://github.com/djphazer/O_C-Phazerville/discussions/38).
+
+[[Read the docs for all Apps and Applets|App-and-Applet-Index]]
+
+[[List of Hemisphere gestures / Button combos|Hemisphere-Gestures]]
+
+***
 
 ## For First Time Ornament and Crime Users
 
