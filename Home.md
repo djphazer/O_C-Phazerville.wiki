@@ -23,7 +23,7 @@ You can find links to documentation for (almost) every single O_C function on th
 
 ## For First Time Ornament and Crime Users
 
-Ornament and Crime is a Polymorphic CV Generator — a swiss army knife of eurorack control voltage. It can perform as a sequencer, envelope generator, quantizer, and [_much_ more](#apps-and-applets-by-function) via its many apps and applets.
+Ornament and Crime is a Polymorphic CV Generator — a swiss army knife of eurorack control voltage. It can perform as a sequencer, envelope generator, quantizer, and [[_much_ more|App-and-Applet-Index#apps-and-applets-by-function]] via its many apps and applets.
 
 o_C is a **collaborative open-source project** originated by Patrick Dowling, mxmxmx, and Tim Churches, and extended by many contributors. The **Phazerville** firmware optimizes the code base so that more apps can fit on the original hardware (in their many forms — see [[Build Choices]], and paves the way for new hardware with Teensy 4.1 compatibility.
 
@@ -33,6 +33,6 @@ Hemisphere splits the screen into two halves: each side available to load any on
 
 In Phazerville, Hemisphere also allows you to remap the software trigger and CV inputs to any of the hardware inputs, or even the outputs (i.e. internal routing between hemisphere — see [[Input Mapping|Hemisphere-Config#input-mapping-page-3]]). You can also create complex clocking with per-channel trigger multiplication or division when using the internal clock (see [[Clock Set-Up|Clock-Setup]]).
 
-Also available are Applet state [[presets|Hemisphere-Config#presets-floating-menu]] (which may be loaded via MIDI CC), [[cursor and screen saver preferences|Hemisphere-Config#general-settings-page-1]], and a suite of [[quantizer settings|Hemisphere-Config#quantizer-setup-page-2]] — all accessible in the multi-page Hemisphere [[Config|Hemisphere-Config]] menu (long-press DOWN button).
+You can also save your Applet state in [[presets|Hemisphere-Config#presets-floating-menu]] (which may be loaded via MIDI CC), [[customize your cursor and screen saver preferences|Hemisphere-Config#general-settings-page-1]], and find a suite of [[quantizer settings|Hemisphere-Config#quantizer-setup-page-2]] — all accessible in the multi-page Hemisphere [[Config|Hemisphere-Config]] menu (long-press DOWN button).
 
 Note: Some apps and Hemisphere applets have special behaviour for the various encoders and buttons (and encoder buttons), which *should* be noted somewhere in these docs. If your encoders don't rotate the way you expect, you can flip the behaviour of one, the other, or both as part of the `Setup / About` calibration routine.
