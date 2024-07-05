@@ -1,2 +1,1 @@
-## Presets for Hemisphere
 Applet settings are not remembered unless you store to a Preset, or turn on Auto Save - both are inside **[[Hemisphere Config|Hemisphere-Config]]**. When storing a Preset, it immediately triggers an EEPROM Save (with a potential 2ms interruption, fyi) so there is no need to also long-press-save on the main menu.
