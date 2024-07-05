@@ -1,6 +1,7 @@
 # [[Home]]
 * [About](#phazerville-suite)
     * [[Development Philosophy|_Philosophy]]
+* [Quick Links](#quick-links)
 * [New to o_C?](#for-first-time-ornament-and-crime-users)
 
 ## Installation
