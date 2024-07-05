@@ -23,7 +23,7 @@ Read a bit about my [[Development Philosophy|_Philosophy]] to understand my moti
 
 Ornament and Crime is a Polymorphic CV Generator — a swiss army knife of eurorack control voltage. It can perform as a sequencer, envelope generator, quantizer, and [_much_ more](#apps-and-applets-by-function) via its many apps and applets.
 
-o_C is a **collaborative open-source project** originated by Patrick Dowling, mxmxmx, and Tim Churches, and extended by many contributors. The **Phazerville** firmware optimizes the code base so that more apps can fit on the original hardware (in their many forms — see [Build Choices](#build-choices)), and paves the way for new hardware with Teensy 4.1 compatibility.
+o_C is a **collaborative open-source project** originated by Patrick Dowling, mxmxmx, and Tim Churches, and extended by many contributors. The **Phazerville** firmware optimizes the code base so that more apps can fit on the original hardware (in their many forms — see [[Build Choices]], and paves the way for new hardware with Teensy 4.1 compatibility.
 
 Some apps and Hemisphere applets have special behaviour for the various encoders and buttons (and encoder buttons), which *should* be noted somewhere in these docs. If your encoders don't rotate the way you expect, you can flip the behaviour of one, the other, or both as part of the `Setup / About` calibration routine.
 
