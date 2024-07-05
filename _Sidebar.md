@@ -2,8 +2,11 @@
 * [About](#phazerville-suite)
     * [[Development Philosophy|_Philosophy]]
 * [New to o_C?](#for-first-time-ornament-and-crime-users)
+
+## Installation
 * [Build Choices](#build-choices)
 * [Saving State](#presets-for-hemisphere)
+* [[Troubleshooting]]
 
 ## Hemisphere
 * [[Gestures|Hemisphere-Gestures]]
