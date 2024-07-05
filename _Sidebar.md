@@ -13,7 +13,7 @@
     * [[Quantizer Set-Up|Hemisphere-Config#quantizer-setup-page-2]]
     * [[Input Mapping|Hemisphere-Config#input-mapping-page-3]]
     * [[Applet Filtering|Hemisphere-Config#applet-filtering-page-4]]
-    * [[Clock Set-Up|Clock-Setup]]
+* [[Clock Set-Up|Clock-Setup]]
 
 ## Apps and Applets
 **[[Full Screen Apps|App-and-Applet-Index#full-screen-apps]]**
