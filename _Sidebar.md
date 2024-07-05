@@ -1,8 +1,8 @@
 # [[Home]]
-* [About](wiki#phazerville-suite)
+* [About](home#phazerville-suite)
     * [[Development Philosophy|_Philosophy]]
-* [Quick Links](wiki#quick-links)
-* [New to o_C?](wiki#for-first-time-ornament-and-crime-users)
+* [Quick Links](home#quick-links)
+* [New to o_C?](home#for-first-time-ornament-and-crime-users)
 
 ## Installation
 * [Firmware update procedure](https://ornament-and-cri.me/firmware/)
