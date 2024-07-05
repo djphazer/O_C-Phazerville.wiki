@@ -15,7 +15,7 @@ You can find links to documentation for (almost) every single O_C function on th
 # Phazerville Suite
 Thanks for checking out my firmware. I've basically tried to hoard all the notable Apps and Applets in one repo! All the full-screen apps from [Hemisphere](https://github.com/Chysn/O_C-HemisphereSuite/wiki) are here, plus all of the [stock O&C firmware](https://ornament-and-cri.me/user-manual-v1_3/) apps and a few new ones, albeit in limited combinations depending on which .hex file you grabbed from the [Release page](https://github.com/djphazer/O_C-Phazerville/releases).
 
-You can request a **Custom Build** for Teensy 3.2 with a simple bot command on [this discussion post](https://github.com/djphazer/O_C-Phazerville/discussions/38).
+Want to roll your own mix of Apps? You can request a **Custom Build** for Teensy 3.2 with a simple bot command on [this discussion post](https://github.com/djphazer/O_C-Phazerville/discussions/38).
 
 Read a bit about my [[Development Philosophy|_Philosophy]] to understand my motives behind this project.
 
@@ -35,17 +35,6 @@ In Phazerville, Hemisphere also allows you to remap the software trigger and CV 
 
 Also available are Applet state [[presets|Hemisphere-Config#presets-floating-menu]] (which may be loaded via MIDI CC), [[cursor and screen saver preferences|Hemisphere-Config#general-settings-page-1]], and a suite of [[quantizer settings|Hemisphere-Config#quantizer-setup-page-2]] — all accessible in the multi-page Hemisphere [[Config|Hemisphere-Config]] menu (long-press DOWN button).
 
-## Build Choices
-
-By default, all builds include **Hemisphere**, **Pong**, and the **Scale** & **Waveform Editor**s, plus a selection of different Apps mentioned in the release notes.
-
-Files with "**+VOR**" are only for **Plum Audio / 4ROBOTS** hardware variants equipped with a _Variable Output Range_ circuit - O&C Plus, 1uO_c, & OCP X.
-
-Standard 8HP uO_C, After Later uO_C 1U, or full-size 14HP O_C modules should be installed _without_ VOR - your outputs will behave strangely if you do!
-
-_sideNOTE:_ If applets like Stairs, Carpeggio or Shredder appear unresponsive, you might need to [calibrate your ADC](https://www.youtube.com/shorts/AIadpDclP7M) to eliminate an offset on the inputs. This can be done without a fancy multimeter - go to the **Setup / About** app and just skip all the other Calibration steps.
-
-You can reverse the scrolling direction of either/both of your encoders via the **Setup / About** app at the end of the Calibration process.
 
 ## Presets for Hemisphere
 Applet settings are not remembered unless you store to a Preset, or turn on Auto Save - both are inside **[[Hemisphere Config|Hemisphere-Config]]**. When storing a Preset, it immediately triggers an EEPROM Save (with a potential 2ms interruption, fyi) so there is no need to also long-press-save on the main menu.
