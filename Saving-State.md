@@ -1,4 +1,5 @@
-App / applet states are not remembered between power cycles unless you
+App / applet states are not remembered between power cycles unless you:
+
 A Manually save to EEPROM (Long-press RIGHT encoder to escape to main menu, long-press RIGHT encoder again to save)
 B Store the current state of Hemisphere to a [[preset|Hemisphere-Config#presets-floating-menu]]
 C Turn on [[Auto Save|Hemisphere-Config#auto-save---new-in-v16999]]
