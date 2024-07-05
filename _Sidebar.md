@@ -6,7 +6,7 @@
 * [Saving State](#presets-for-hemisphere)
 
 ## Hemisphere
-* [Gestures](#hemisphere-gestures)
+* [[Gestures|Hemisphere-Gestures]]
 * [[Configuration Menu|Hemisphere-Config]]
     * [[Save\/Load Presets|Hemisphere-Config#presets-floating-menu]]
     * [[General Settings|Hemisphere-Config#general-settings-page-1]]
