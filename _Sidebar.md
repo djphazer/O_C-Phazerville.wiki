@@ -16,8 +16,8 @@
 * [[Applet Filtering|Hemisphere-Config#applet-filtering-page-4]]
 * [[Clock Set-Up|Clock-Setup]]
 
-## [Full Screen Apps](#apps)
-<details><summary>Expand List of Full Screen Apps</summary>
+
+<details><summary>## [Full Screen Apps](#apps)</summary>
 
 * [[Calibr8or|Calibr8or]]
 * [[Scenes|Scenes]]
