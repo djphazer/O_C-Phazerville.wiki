@@ -121,3 +121,5 @@
 * [[VectorMorph]]
 * [[Voltage]]
 </details>
+
+[[Apps and Applets by Function|App-and-Applet-Index#apps-and-applets-by-function]]
