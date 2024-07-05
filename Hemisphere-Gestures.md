@@ -15,6 +15,6 @@ Please note that certain applet or parameter editing contexts may override the d
 | _Easter Egg_ | Press the LEFT encoder while on the main menu to find the secret Debug Screen! | |
 
 ### VOR Gestures
-_[Variable Output Range compatible hardware only]_
+_Variable Output Range compatible hardware only (i.e. Plum Audio 4robots, OCP, and OCP x)_
 * **Start/ stop clock:** press VOR button
 * **Cycle VBias offset (-5V, -3V, 0V):** Press LEFT and RIGHT encoders together
