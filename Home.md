@@ -15,7 +15,7 @@
 * New UI features, codebase optimizations, and QoL improvements
     * [[Hemisphere Presets]] — with auto save and loading via MIDI program changes
     * [[Trigger and CV Input re-mapping|Hemisphere-Input-Mapping]] (including internal routing)
-    * [[Internal clock improvements|Clock-Setup]]: swing, per channel multiplication / division, manual performance triggers
+    * [[Internal clock improvements|Clock-Setup]]: swing, per-channel multiplication / division, manual performance triggers
     * [[Global per-channel quantization|Hemisphere-Quantizer-Setup]] (with pop-up editor and performance transposition)
     * USB MIDI In clock sync
     * Experimental automatic USB MIDI Out
