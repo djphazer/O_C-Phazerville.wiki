@@ -18,7 +18,7 @@
     * [[General Settings|Hemisphere-General-Settings]]
     * [[Quantizer Set-Up|Hemisphere-Quantizer-Set‐Up]]
     * [[Input Mapping|Hemisphere-Input-Mapping]]
-    * [[Applet Filtering|Hemisphere-Config#applet-filtering-page-4]]
+    * [[Applet Filtering|Hemisphere-Applet-Filtering]]
 
 ## Apps and Applets
 **[[Full Screen Apps|App-and-Applet-Index#full-screen-apps]]**
