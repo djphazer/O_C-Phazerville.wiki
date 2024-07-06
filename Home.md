@@ -32,7 +32,7 @@ You can find links to documentation for (almost) every single O_C function on th
 
 #### Hemisphere docs:
 
-* [[List of Hemisphere Gestures / Button combos|Hemisphere-Gestures]]
+* [[Gestures / Button combos|Hemisphere-Gestures]]
 * [[Clock Setup]]
 * [[Config Menu|Hemisphere-Config]]
     * [[Save\/Load Presets|Hemisphere-Presets]]
