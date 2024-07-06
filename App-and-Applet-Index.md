@@ -1,4 +1,4 @@
-Jump to the list of [[Apps|App-and-Applet-Index#full-screen-apps]], [[Applets|App-and-Applet-Index#hemisphere-applets]], also organized [[by function|App-and-Applet-Index#apps-and-applets-by-function]]
+Jump to the lists of [[Full Screen Apps|App-and-Applet-Index#full-screen-apps]] or [[Hemisphere Applets|App-and-Applet-Index#hemisphere-applets]], also organized [[by function|App-and-Applet-Index#apps-and-applets-by-function]]
 
 ## Full Screen Apps
 Full screen apps in Phazerville are mostly from the original Ornament and Crime firmware, with a few notable additions ([[Calibr8or]], [[Scenes]], and [Passencore](https://llllllll.co/t/passencore-chord-ornament-music-theory-crime/45925)). Each of the full screen apps takes advantage of all inputs and outputs in their own way, which is usually configurable.
