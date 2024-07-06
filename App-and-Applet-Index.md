@@ -32,6 +32,8 @@ Not all the apps can fit at once on Teensy 3.2 hardware, but you can use the [de
 * [Backup / Restore](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Backup-and-Restore) - Transfer app and calibration data as SysEx
 * [[Setup / About|Setup-About]] - Check your version, change encoder directions, adjust display/DAC/ADC, screen off time
 
+***
+
 ## Hemisphere Applets
 Hemisphere splits the screen into two halves: each side available to load any one of a long list of applets. On o_C hardware with inputs and outputs arranged in 3 rows of 4 columns (i.e. most 8hp units), the I/O corresponding to an applet should be in line with that half of the display (i.e. paired into 1+2/A+B and 3+4/C+D).
 
@@ -112,6 +114,8 @@ If you're coming from any of the other Hemisphere forks, note that many of the a
 * [[VectorMod]] - Dual One-shots from a library of bipolar and unipolar shapes
 * [[VectorMorph]] - Dual (or linked) phase scrubbing along a library of bipolar and unipolar shapes
 * [[Voltage]] - static output CV
+
+***
 
 ## Apps and Applets by Function
 
