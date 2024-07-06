@@ -1,5 +1,5 @@
 # [[Home]]
-* [[Development Philosophy|_Philosophy]]
+* [[Development Philosophy]]
 * [Quick Links](home#quick-links)
     * [Download a Release](https://github.com/djphazer/O_C-Phazerville/releases)
     * [Request a custom build](https://github.com/djphazer/O_C-Phazerville/discussions/38)
