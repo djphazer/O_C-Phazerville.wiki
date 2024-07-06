@@ -12,7 +12,7 @@
 * [[Troubleshooting]]
 
 ## Hemisphere
-* [[Gestures|Hemisphere-Gestures]]
+* [[Gestures / Button Combos|Hemisphere-Gestures]]
 * [[Clock Set-Up|Clock-Setup]]
 * [[Configuration Menu|Hemisphere-Config]]
     * [[Save\/Load Presets|Hemisphere-Presets]]
