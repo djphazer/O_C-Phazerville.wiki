@@ -5,7 +5,7 @@ As of v1.7.1, the config menu is split into several pages. Rotate LEFT encoder t
 * **Floating Menu:** [[Presets|Hemisphere-Presets]]
 * **Page 1:** [[General Settings|Hemisphere-General-Settings]]
 * **Page 2** [[Quantizer Set-Up|Hemisphere-Quantizer-Set‐Up]]
-* **Page 3:** [[Input Mapping|Hemisphere-Config#input-mapping-page-3]]
+* **Page 3:** [[Input Mapping|Hemisphere-Input-Mapping]]
 * **Page 4:** [[Applet Filtering|Hemisphere-Config#applet-filtering-page-4]]
 
 See also: [[Clock Set-Up|Clock-Setup]]
@@ -13,10 +13,6 @@ See also: [[Clock Set-Up|Clock-Setup]]
 
 
 
-## Input Mapping (page 3)
-![Screenshot 2024-06-13 14-12-20](https://github.com/djphazer/O_C-Phazerville/assets/109086194/cb3b940c-c975-43ce-af30-54436ed1297b)
-
-Every applet has 2 trigger inputs and 2 CV inputs. Here, you can remap which physical inputs are routed to the applet's logical inputs. The trigger map settings also appear in [[Clock Setup]].
 
 ## Applet Filtering (page 4)
 ![Screenshot 2024-06-13 14-13-01](https://github.com/djphazer/O_C-Phazerville/assets/109086194/b6a3abf1-fad8-4ed5-a40c-0316b406a9dc)
