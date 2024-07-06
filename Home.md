@@ -6,7 +6,7 @@
 > 
 > Read a bit about my [[Development Philosophy]] to understand my motives behind this project.
 > 
-> -– _[DJ Phazer](https://ko-fi.com/djphazer)_
+> &mdash; _[DJ Phazer](https://ko-fi.com/djphazer)_
 
 ## Key Features:
 * More apps now fit on the same hardware (you can even [choose your own selection](https://github.com/djphazer/O_C-Phazerville/discussions/38))
