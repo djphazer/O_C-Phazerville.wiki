@@ -17,7 +17,7 @@
     * [[Trigger and CV Input re-mapping|Hemisphere-Input-Mapping]] (including internal routing)
     * [[Internal clock improvements|Clock-Setup]]: swing, per-channel multiplication / division, manual performance triggers
     * [[Global per-channel quantization|Hemisphere-Quantizer-Setup]] (with pop-up editor and performance transposition)
-    * USB MIDI In clock sync
+    * Intuitive USB MIDI In clock sync
     * Experimental [[automatic USB MIDI Out|Hemisphere-General-Settings#auto-midi-output]]
 * And [someday very soon](https://ko-fi.com/djphazer): Teensy 4.1 compatibility
 
