@@ -13,7 +13,7 @@
 
 ## Hemisphere
 * [[Gestures / Button Combos|Hemisphere-Gestures]]
-* [[Clock Set-Up|Clock-Setup]]
+* [[Clock Setup]]
 * [[Configuration Menu|Hemisphere-Config]]
     * [[Save\/Load Presets|Hemisphere-Presets]]
     * [[General Settings|Hemisphere-General-Settings]]
