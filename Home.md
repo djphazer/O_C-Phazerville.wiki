@@ -30,6 +30,12 @@ You can find links to documentation for (almost) every single O_C function on th
 
 [[Index of all Apps and Applets|App-and-Applet-Index]]
 
+#### Installation
+* [Firmware update procedure](https://ornament-and-cri.me/firmware/)
+* [[Build choices]]
+* [[Saving state]]
+* [[Troubleshooting]]
+
 #### Hemisphere docs:
 
 * [[Gestures / Button combos|Hemisphere-Gestures]]
