@@ -2,6 +2,8 @@ By default, all [builds](https://github.com/djphazer/O_C-Phazerville/releases) i
 
 Or you can roll your own! Generate a [custom firmware](https://github.com/djphazer/O_C-BenisphereSuite/discussions/38) with your choice of Apps! (Read and leave a comment on the Discussion, and a robot will build it for you.)
 
+## Your choices of default builds
+
 ### Flipped Operation
 
 Files with "_flipped" are for running the module upside-down.
@@ -13,4 +15,5 @@ Files with "**+VOR**" are only for **Plum Audio / 4ROBOTS** hardware variants eq
 Standard 8HP uO_C, After Later uO_C 1U, or full-size 14HP O_C modules should be installed _without_ VOR - your outputs will behave strangely if you do!
 
 ### Other options
+
 Buchla models and Teensy 4.0 have their own default builds on the [Releases](https://github.com/djphazer/O_C-Phazerville/releases) page
