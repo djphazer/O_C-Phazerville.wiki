@@ -30,7 +30,11 @@ You can find links to documentation for (almost) every single O_C function on th
 
 [[Read the docs for all Apps and Applets|App-and-Applet-Index]]
 
-[[List of Hemisphere Gestures / Button combos|Hemisphere-Gestures]]
+Hemisphere docs:
+
+* [[List of Hemisphere Gestures / Button combos|Hemisphere-Gestures]]
+* [[Clock Set-Up]]
+* [[Config Menu|Hemisphere-Config]]
 
 ***
 
