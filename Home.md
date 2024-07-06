@@ -7,7 +7,7 @@ Read a bit about my [[Development Philosophy|_Philosophy]] to understand my moti
 
 ### Key Features:
 * Optimize all the things, and squeeze more apps on the same hardware (you can even [choose your own selection](https://github.com/djphazer/O_C-Phazerville/discussions/38))
-* Many new and improved Hemisphere applets
+* Many new and improved [[Hemisphere applets|App-and-Applet-Index#hemisphere-applets]]
 * New UI features and QoL improvements
 * Hemisphere [[presets|Hemisphere-Config#presets-floating-menu]] and auto save (with MIDI PC loading)
 * [[Trigger and CV Input re-mapping|Hemisphere-Config#input-mapping-page-3]] (including internal routing)
