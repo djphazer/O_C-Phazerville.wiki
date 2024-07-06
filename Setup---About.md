@@ -33,7 +33,7 @@ Pages:
 * (12-21) DAC B -3v through 5v 
 * (22-31) DAC C -3v through 5v
 * (32-41) DAC D -3v through 5v
-* (42) ADC CV1 _All ADC values should be around 0v (-1v ≬ 1v)_
+* (42) ADC CV1 _[All ADC values should be around 0v (-1v ≬ 1v)]_
 * (43) ADC CV2
 * (44) ADC CV3
 * (45) ADC CV4
