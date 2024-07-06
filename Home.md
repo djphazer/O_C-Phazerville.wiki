@@ -49,7 +49,7 @@ You can find links to documentation for (almost) every single O_C function on th
 
 ***
 
-## For First Time Ornament and Crime Users
+## New to Ornament and Crime?
 
 Ornament and Crime is a Polymorphic CV Generator — a swiss army knife of eurorack control voltage. It can perform as a sequencer, envelope generator, quantizer, and [[much more|App-and-Applet-Index#apps-and-applets-by-function]] via its many apps and applets.
 
