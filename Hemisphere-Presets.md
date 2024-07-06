@@ -6,10 +6,10 @@ The first three options are **Load**, **Save**, and **(auto)**. Rotate either en
 
 ### Load Presets via MIDI PC
 Sending MIDI Program Change messages to Channel 1 will load the corresponding preset
-Value 0: Preset A
-Value 1: Preset B
-Value 2: Preset C
-Value 3: Preset D
+* Value 0: Preset A
+* Value 1: Preset B
+* Value 2: Preset C
+* Value 3: Preset D
 
 ### **Auto-save**
 
