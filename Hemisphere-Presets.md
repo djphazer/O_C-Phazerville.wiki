@@ -18,7 +18,7 @@ Sending MIDI Program Change messages to Channel 1 will load the corresponding pr
 * Value 1: Preset B
 * Value 2: Preset C
 * Value 3: Preset D
-* ...Etcetera (up to however many presets are enabled in your build)
+* ...Etcetera (up to however many presets are enabled in your build: 4, 8, or 16)
 
 ***
 
