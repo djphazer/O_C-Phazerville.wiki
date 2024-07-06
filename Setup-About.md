@@ -13,7 +13,11 @@ On the calibration confirmation screen, you can toggle user calibration / settin
 
 There is no cursor wrapping in the calibration routine, so note the displayed list of encoder scrolling reversals at the calibration confirmation screen.
 
-In the calibration confirmation page OR last page, press either of the UP and DOWN buttons to select encoder reversal for L, R, both (LR), or neither (normal). If you want to use non-default calibration, you will need to scroll through the entire calibration routine to save the encoder reversal setting (you will have another opportunity to edit encoder settings at the last page). Press the RIGHT encoder to accept the listed encoder directions.
+In the calibration confirmation page OR last page, press either of the UP and DOWN buttons to select encoder reversal for L, R, both (LR), or neither (normal).
+
+If you want to use non-default calibration, you will need to scroll through the entire calibration routine to save the encoder reversal setting (you will have another opportunity to edit encoder settings at the last page).
+
+Press the RIGHT encoder to accept the listed encoder reversal settings.
 
 ***
 
