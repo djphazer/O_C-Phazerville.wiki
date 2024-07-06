@@ -4,14 +4,19 @@ The first three options are **Load**, **Save**, and **(auto)**. Rotate either en
 ![Screenshot 2024-06-13 14-10-47](https://github.com/djphazer/O_C-Phazerville/assets/109086194/c1413c95-627c-40d2-88ff-79b00829f31b)
 ![Screenshot 2024-06-13 14-13-35](https://github.com/djphazer/O_C-Phazerville/assets/109086194/9343eb3d-77d8-41fa-ba64-b616aa35d544)
 
+***
+
 ### Load Presets via MIDI PC
+
 Sending MIDI Program Change messages to Channel 1 will load the corresponding preset
 * Value 0: Preset A
 * Value 1: Preset B
 * Value 2: Preset C
 * Value 3: Preset D
 
-### **Auto-save**
+***
+
+### Auto-save
 
 New in v1.6.999
 
