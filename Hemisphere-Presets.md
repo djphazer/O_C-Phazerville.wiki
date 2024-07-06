@@ -1,6 +1,6 @@
 ## Floating menu: Presets
 
-The first three options in the [[config menu|Hemisphere-Config]] are **Load**, **Save**, and **(auto)**.
+The first three options in the [[config menu|Hemisphere-Config]] are **Load**, **Save**, and **(auto)**
 
 Rotate either encoder to select, push to enter. Press UP or DOWN buttons to cancel. Both applets (plus Clock Setup) with their state are recalled, along with the rest of the Config options on this page.
 
