@@ -4,8 +4,8 @@ As of v1.7.1, the config menu is split into several pages. Rotate LEFT encoder t
 
 * **Floating Menu:** [[Presets|Hemisphere-Presets]]
 * **Page 1:** [[General Settings|Hemisphere-General-Settings]]
-* **Page 2** [[Quantizer Set-Up|Hemisphere-Quantizer-Set‐Up]]
+* **Page 2** [[Quantizer Set-Up|Hemisphere-Quantizer-Setup]]
 * **Page 3:** [[Input Mapping|Hemisphere-Input-Mapping]]
 * **Page 4:** [[Applet Filtering|Hemisphere-Applet-Filtering]]
 
-See also: [[Clock Set-Up|Clock-Setup]]
+See also: [[Clock-Setup]]
