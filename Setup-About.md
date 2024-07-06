@@ -1,6 +1,6 @@
-Press the LEFT encoder to enter the Calibration routine, press RIGHT to confirm (LEFT to cancel)
+Press the LEFT encoder to enter the Calibration routine
 
-Press the RIGHT encoder to reset calibration / settings to defaults, press RIGHT again to confirm (LEFT to cancel)
+Press the RIGHT encoder to reset calibration / settings to defaults - press RIGHT again to confirm (LEFT to cancel)
 
 On the calibration confirmation screen, you can toggle user calibration / settings or default
 * Rotate RIGHT encoder to change
