@@ -1,5 +1,5 @@
 ## Hemisphere Config: Presets (floating menu)
-The first three options in the config menu are **Load**, **Save**, and **(auto)**. Rotate either encoder to select, push to start. Press UP or DOWN buttons to cancel. Both applets (plus Clock Setup) with their state are recalled, along with the rest of the Config options on this page.
+The first three options in the [[config menu|Hemisphere-Config]] are **Load**, **Save**, and **(auto)**. Rotate either encoder to select, push to start. Press UP or DOWN buttons to cancel. Both applets (plus Clock Setup) with their state are recalled, along with the rest of the Config options on this page.
 
 ![Screenshot 2024-06-13 14-10-47](https://github.com/djphazer/O_C-Phazerville/assets/109086194/c1413c95-627c-40d2-88ff-79b00829f31b)
 ![Screenshot 2024-06-13 14-13-35](https://github.com/djphazer/O_C-Phazerville/assets/109086194/9343eb3d-77d8-41fa-ba64-b616aa35d544)
