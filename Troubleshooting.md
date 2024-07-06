@@ -6,4 +6,4 @@ If applets like Stairs, Carpeggio or Shredder appear unresponsive, you might nee
 
 If your encoders don't rotate the way you expect, you can flip the behaviour of one, the other, or both as part of the [[Setup / About|Setup-About]] calibration routine.
 
-After selecting "Calibrate" in Select / About, press either the UP and DOWN buttons to select encoder reversal for L, R, both (LR), or neither (normal), and press the RIGHT encoder to accept. If you want to use non-default calibration, you will need to scroll through the entire calibration routine to save the encoder reversal setting (rotate LEFT encoder to the last page, press RIGHT encoder to save).
+After selecting "Calibrate" in Select / About (short press of LEFT encoder), press either the UP and DOWN buttons to select encoder reversal for L, R, both (LR), or neither (normal), and press the RIGHT encoder to accept. If you want to use non-default calibration, you will need to scroll through the entire calibration routine to save the encoder reversal setting (rotate LEFT encoder to the last page, press RIGHT encoder to save).
