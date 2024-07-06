@@ -15,7 +15,7 @@
 * [[Gestures / Button Combos|Hemisphere-Gestures]]
 * [[Clock Setup]]
 * [[Configuration Menu|Hemisphere-Config]]
-    * [[Save\/Load Presets|Hemisphere-Presets]]
+    * [[Save \/ Load Presets|Hemisphere-Presets]]
     * [[General Settings|Hemisphere-General-Settings]]
     * [[Quantizer Set-Up|Hemisphere-Quantizer-Setup]]
     * [[Input Mapping|Hemisphere-Input-Mapping]]
