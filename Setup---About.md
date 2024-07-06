@@ -5,15 +5,15 @@ Press the RIGHT encoder to reset calibration / settings to defaults, press RIGHT
 On the calibration confirmation screen, you can toggle user calibration / settings or default
 * Rotate RIGHT encoder to change
 * To edit user calibration, select "No", and press the RIGHT encoder (OK)
-    * _Note: this will accept the displayed encoder reversal setting_
 * To accept the defaults, select "Yes", and press the RIGHT encoder (OK)
+    * _Note: this will accept the displayed encoder reversal setting_
 * To cancel, press the LEFT encoder (Cancel)
 
 ### Encoder scrolling reversal
 
 There is no cursor wrapping in the calibration routine, so note the displayed list of encoder scrolling reversals at the calibration confirmation screen.
 
-Press UP and DOWN buttons to select encoder reversal for L, R, both (LR), or neither (normal)
+Press UP and DOWN buttons to select encoder reversal for L, R, both (LR), or neither (normal). If you want to use non-default calibration, you will need to scroll through the entire calibration routine to save the encoder reversal setting.
 
 ***
 
