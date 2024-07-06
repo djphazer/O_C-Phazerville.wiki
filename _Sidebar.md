@@ -1,6 +1,5 @@
 # [[Home]]
-* [About](home#phazerville-suite)
-    * [[Development Philosophy|_Philosophy]]
+* [[Development Philosophy|_Philosophy]]
 * [Quick Links](home#quick-links)
 * [New to o_C?](home#for-first-time-ornament-and-crime-users)
 
