@@ -13,7 +13,7 @@ Read a bit about my [[Development Philosophy|_Philosophy]] to understand my moti
 * [[Hemisphere Presets]], auto save, and MIDI program changes
 * [[Trigger and CV Input re-mapping|Hemisphere-Config#input-mapping-page-3]] (including internal routing)
 * [[Internal clock improvements|Clock-Setup]]: swing, per channel multiplication / division, manual performance triggers
-* [[Global per-channel quantization|Hemisphere-Config#quantizer-setup-page-2]] (with pop-up editor and performance transposition)
+* [[Global per-channel quantization|Hemisphere-Quantizer-Set‐Up]] (with pop-up editor and performance transposition)
 * USB MIDI In clock sync
 * Experimental automatic USB MIDI Out
 * And [someday very soon](https://ko-fi.com/djphazer): Teensy 4.1 compatibility
