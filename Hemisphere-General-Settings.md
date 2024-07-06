@@ -1,6 +1,6 @@
 ## Page 1: General Settings
 
-The first full-screen page in the [[config menu|Hemisphere config]] (after the floating [[presets menu|hemisphere presets]] is for General Settings
+The first full-screen page in the [[config menu|Hemisphere config]] (after the floating [[presets menu|hemisphere presets]]) is for General Settings
 
 ![Screenshot 2024-06-13 14-11-32](https://github.com/djphazer/O_C-Phazerville/assets/109086194/34eed3aa-3307-4734-90d4-a6e65442d4af)
 
