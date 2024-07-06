@@ -5,7 +5,7 @@ Want to roll your own mix of Apps? You can request a **Custom Build** for Teensy
 
 Read a bit about my [[Development Philosophy|_Philosophy]] to understand my motives behind this project.
 
-Key Features:
+### Key Features:
 * Optimize all the things, and squeeze more apps on the same hardware (you can even [choose your own selection](https://github.com/djphazer/O_C-Phazerville/discussions/38))
 * Many new and improved Hemisphere applets
 * New UI features and QoL improvements
