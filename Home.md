@@ -15,7 +15,7 @@ Read a bit about my [[Development Philosophy|_Philosophy]] to understand my moti
 * [[Global per-channel quantization|Hemisphere-Config#quantizer-setup-page-2]] (with pop-up editor and performance transposition)
 * USB MIDI In clock sync
 * Experimental automatic USB MIDI Out
-* And someday soon: Teensy 4.1 compatibility
+* And [someday very soon](https://ko-fi.com/djphazer): Teensy 4.1 compatibility
 
 ***
 
