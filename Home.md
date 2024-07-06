@@ -27,7 +27,7 @@
 
 You can find links to documentation for (almost) every single O_C function on this page, or on the sidebar.
 
-**[Full PDF Manual](https://drive.google.com/file/d/1vHzAUG-yznWaD2wKO5yT4EoQFyG3BZsm/view)** compiled by Saverio Paiella (June 20, 2024)
+**[𝌆 Full PDF Manual](https://drive.google.com/file/d/1vHzAUG-yznWaD2wKO5yT4EoQFyG3BZsm/view)** compiled by Saverio Paiella (June 20, 2024)
 
 ↯ [Download a **Release**](https://github.com/djphazer/O_C-Phazerville/releases) or ᛃ [Request a **Custom Build**](https://github.com/djphazer/O_C-Phazerville/discussions/38).
 
