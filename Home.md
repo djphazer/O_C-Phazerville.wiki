@@ -9,7 +9,7 @@ Read a bit about my [[Development Philosophy|_Philosophy]] to understand my moti
 * More apps now fit on the same hardware (you can even [choose your own selection](https://github.com/djphazer/O_C-Phazerville/discussions/38))
 * Many new and improved [[Hemisphere applets|App-and-Applet-Index#hemisphere-applets]]
 * New full screen apps: [[Scenes]], [[Calibr8or]], and [Passencore](https://llllllll.co/t/passencore-chord-ornament-music-theory-crime/45925)
-* New UI features and QoL improvements
+* New UI feature, codebase optimizations, and QoL improvements
 * [[Hemisphere presets|Hemisphere-Config#presets-floating-menu]], auto save, and MIDI program changes
 * [[Trigger and CV Input re-mapping|Hemisphere-Config#input-mapping-page-3]] (including internal routing)
 * [[Internal clock improvements|Clock-Setup]]: swing, per channel multiplication / division, manual performance triggers
