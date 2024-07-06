@@ -30,6 +30,7 @@ Not all the apps can fit at once on Teensy 3.2 hardware, but you can use the [de
 * [References](https://ornament-and-cri.me/user-manual-v1_3/#anchor-references) - Tuning utility
 * [Passencore](https://llllllll.co/t/passencore-chord-ornament-music-theory-crime/45925) - Generate a chord progression from LFOs
 * [Backup / Restore](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Backup-and-Restore) - Transfer app and calibration data as SysEx
+* [[Setup / About|Setup-About]] - Check your version, change encoder directions, adjust display/DAC/ADC, screen off time
 </details>
 
 ## Hemisphere Applets
