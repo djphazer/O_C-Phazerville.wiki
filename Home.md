@@ -5,6 +5,8 @@
 > Want to roll your own mix of Apps? You can request a **Custom Build** for Teensy 3.2 with a simple bot command on [this discussion post](https://github.com/djphazer/O_C-Phazerville/discussions/38).
 > 
 > Read a bit about my [[Development Philosophy|_Philosophy]] to understand my motives behind this project.
+> 
+> - [DJ Phazer](https://ko-fi.com/djphazer)
 
 ## Key Features:
 * More apps now fit on the same hardware (you can even [choose your own selection](https://github.com/djphazer/O_C-Phazerville/discussions/38))
