@@ -3,7 +3,7 @@
 * [Quick Links](home#quick-links)
     * [Download a Release](https://github.com/djphazer/O_C-Phazerville/releases)
     * [Request a custom build](https://github.com/djphazer/O_C-Phazerville/discussions/38)
-* [New to o_C?](home#for-first-time-ornament-and-crime-users)
+* [New to o_C?](home#new-to-ornament-and-crime)
 
 ## Installation
 * [Firmware update procedure](https://ornament-and-cri.me/firmware/)
