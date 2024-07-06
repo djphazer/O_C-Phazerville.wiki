@@ -12,7 +12,7 @@ Read a bit about my [[Development Philosophy|_Philosophy]] to understand my moti
 * New UI features and QoL improvements
 * [[Hemisphere presets|Hemisphere-Config#presets-floating-menu]], auto save, and MIDI program changes
 * [[Trigger and CV Input re-mapping|Hemisphere-Config#input-mapping-page-3]] (including internal routing)
-* [[Internal clock improvements|Clock-Setup]] (swing, per channel mult/div, manual triggers)
+* [[Internal clock improvements|Clock-Setup]]: swing, per channel multiplication / division, manual performance triggers
 * [[Global per-channel quantization|Hemisphere-Config#quantizer-setup-page-2]] (with pop-up editor and performance transposition)
 * USB MIDI In clock sync
 * Experimental automatic USB MIDI Out
