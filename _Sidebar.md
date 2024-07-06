@@ -15,8 +15,8 @@
 * [[Clock Set-Up|Clock-Setup]]
 * [[Configuration Menu|Hemisphere-Config]]
     * [[Save\/Load Presets|Hemisphere-Presets]]
-    * [[General Settings|Hemisphere-Config#general-settings-page-1]]
-    * [[Quantizer Set-Up|Hemisphere-Config#quantizer-setup-page-2]]
+    * [[General Settings|Hemisphere-General-Settings]]
+    * [[Quantizer Set-Up|Hemisphere-Quantizer-Set‐Up]]
     * [[Input Mapping|Hemisphere-Config#input-mapping-page-3]]
     * [[Applet Filtering|Hemisphere-Config#applet-filtering-page-4]]
 
