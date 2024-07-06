@@ -17,7 +17,7 @@
 * [[Configuration Menu|Hemisphere-Config]]
     * [[Save\/Load Presets|Hemisphere-Presets]]
     * [[General Settings|Hemisphere-General-Settings]]
-    * [[Quantizer Set-Up|Hemisphere-Quantizer-Set‐Up]]
+    * [[Quantizer Set-Up|Hemisphere-Quantizer-Setup]]
     * [[Input Mapping|Hemisphere-Input-Mapping]]
     * [[Applet Filtering|Hemisphere-Applet-Filtering]]
 
