@@ -2,7 +2,7 @@ By default, all [builds](https://github.com/djphazer/O_C-Phazerville/releases) i
 
 Or you can roll your own! Generate a [custom firmware](https://github.com/djphazer/O_C-BenisphereSuite/discussions/38) with your choice of Apps! (Read and leave a comment on the Discussion, and a robot will build it for you.)
 
-## Your choices of default builds
+## Your choices of (default builds)(https://github.com/djphazer/O_C-Phazerville/releases)
 
 ### Flipped Operation
 
