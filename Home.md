@@ -6,8 +6,9 @@ Want to roll your own mix of Apps? You can request a **Custom Build** for Teensy
 Read a bit about my [[Development Philosophy|_Philosophy]] to understand my motives behind this project.
 
 ### Key Features:
-* Optimize all the things, and squeeze more apps on the same hardware (you can even [choose your own selection](https://github.com/djphazer/O_C-Phazerville/discussions/38))
+* More apps now fit on the same hardware (you can even [choose your own selection](https://github.com/djphazer/O_C-Phazerville/discussions/38))
 * Many new and improved [[Hemisphere applets|App-and-Applet-Index#hemisphere-applets]]
+* New full screen apps: [[Scenes]] and [[Calibr8or]]
 * New UI features and QoL improvements
 * Hemisphere [[presets|Hemisphere-Config#presets-floating-menu]] and auto save (with MIDI PC loading)
 * [[Trigger and CV Input re-mapping|Hemisphere-Config#input-mapping-page-3]] (including internal routing)
