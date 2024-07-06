@@ -4,9 +4,7 @@ The first three options in the [[config menu|Hemisphere-Config]] are **Load**, *
 
 Rotate either encoder to select, push to enter. Press UP or DOWN buttons to cancel. Both applets (plus Clock Setup) with their state are recalled, along with the rest of the Config options on this page.
 
-Presets are saved with the name of the applets in each hemisphere.
-
-Note that [default builds](https://github.com/djphazer/O_C-Phazerville/releases) have 4 preset slots, but you can enable 8 or 16 with a [custom build](https://github.com/djphazer/O_C-Phazerville/discussions/38)
+Presets are saved with the name of the applets in each hemisphere. Note that [default builds](https://github.com/djphazer/O_C-Phazerville/releases) have 4 preset slots, but you can enable 8 or 16 with a [custom build](https://github.com/djphazer/O_C-Phazerville/discussions/38)
 
 ![Screenshot 2024-06-13 14-10-47](https://github.com/djphazer/O_C-Phazerville/assets/109086194/c1413c95-627c-40d2-88ff-79b00829f31b)
 ![Screenshot 2024-06-13 14-13-35](https://github.com/djphazer/O_C-Phazerville/assets/109086194/9343eb3d-77d8-41fa-ba64-b616aa35d544)
