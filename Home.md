@@ -28,7 +28,7 @@ You can find links to documentation for (almost) every single O_C function on th
 
 [Download a **Release**](https://github.com/djphazer/O_C-Phazerville/releases) or [Request a **Custom Build**](https://github.com/djphazer/O_C-Phazerville/discussions/38).
 
-[[Index of all Apps and Applets|App-and-Applet-Index]]
+**[[⧉ Index of all Apps and Applets|App-and-Applet-Index]]**
 
 #### Installation
 * [Firmware update procedure](https://ornament-and-cri.me/firmware/)
