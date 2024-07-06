@@ -1,6 +1,6 @@
 Long-press DOWN button to enter the Hemisphere Configuration menu. Short-press UP or DOWN button to exit.
 
-As of v1.7.1, the menu is split into several pages. Rotate LEFT encoder to jump to different pages. Use RIGHT encoder to move the cursor and push to edit.
+As of v1.7.1, the config menu is split into several pages. Rotate LEFT encoder to jump to different pages. Use RIGHT encoder to move the cursor and push to edit.
 
 * **Floating Menu:** [[Presets|Hemisphere-Config#presets-floating-menu]]
 * **Page 1:** [[General Settings|Hemisphere-Config#general-settings-page-1]]
@@ -16,7 +16,17 @@ The first three options are **Load**, **Save**, and **(auto)**. Rotate either en
 ![Screenshot 2024-06-13 14-10-47](https://github.com/djphazer/O_C-Phazerville/assets/109086194/c1413c95-627c-40d2-88ff-79b00829f31b)
 ![Screenshot 2024-06-13 14-13-35](https://github.com/djphazer/O_C-Phazerville/assets/109086194/9343eb3d-77d8-41fa-ba64-b616aa35d544)
 
-### **Auto-save** - New in v1.6.999
+### Load Presets via MIDI PC
+Sending MIDI Program Change messages to Channel 1 will load the corresponding preset
+Value 0: Preset A
+Value 1: Preset B
+Value 2: Preset C
+Value 3: Preset D
+
+### **Auto-save**
+
+New in v1.6.999
+
 If enabled, settings are automatically stored in the last loaded Preset when the screensaver is invoked, or when loading the main App menu via Right Encoder Long-press. (You can set the screensaver timeout as low as 1 minute in Calibration)
 
 ![Screenshot 2024-06-13 14-11-00](https://github.com/djphazer/O_C-Phazerville/assets/109086194/a80339d8-373c-41e2-bcd6-7f4782c05262)
