@@ -9,13 +9,12 @@ The **Clocks/Triggers** screen, fka Clock Setup, is accessed by dual-pressing bo
   - When Paused, the clock is armed - a single pulse on TR1 will immediately start the clock
 * **Tempo** - pretty self-explanatory :P
   - Manual Tap-Tempo - press the encoder button 4 times on this parameter to detect and set the BPM accordingly
-* **Swing/Shuffle** (new in v1.6.999) - delays every other clock pulse within a beat
-  - (this setting is not currently saved)
+* **Swing/Shuffle** - delays every other clock pulse within a beat
 * **Sync** - aka PPQN; expected resolution of external clock pulses on TR1
   - set to 0 to ignore incoming pulses
 * **Multipliers/Dividers** - virtual triggers generated for each channel in relation to Tempo
   - set to 0 to disable internal clock on that channel; physical triggers will pass thru instead
-* **Trigger Input Remapping** (new in v1.6.999) - reroute physical trigger inputs to the applets
+* **Trigger Input Remapping** - reroute physical trigger inputs to the applets
   - only applies when the internal clock is not running, or if multiplier is set to "x0" for that channel
   - to mimic legacy "Clock Forwarding" function, simply set channel 3 to "TR1" instead of "TR3" (saved settings will automatically load like this)
 * **Manual Triggers** - The four Button icons at the bottom enable you to manually fire each trigger
