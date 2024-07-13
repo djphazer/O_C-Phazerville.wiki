@@ -8,7 +8,7 @@ Not all the apps can fit at once on Teensy 3.2 hardware, but you can use the [de
 * Hemisphere - 2 [Applets](#applets) at a time
 * [[Calibr8or]] - Quad performance quantizer with pitch tracking calibration
 * [[Scenes|Scenes]] - Macro CV switch / crossfader
-* [[Captain MIDI]]
+* [[Captain MIDI]] - Configurable CV-to-MIDI and MIDI-to-CV interface
 * [[Pong]] - It's Pong!
 * [Enigma](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Enigma) – Sequencer of shift registers (Turing Machines)
 * [The Darkest Timeline](https://github.com/Chysn/O_C-HemisphereSuite/wiki/The-Darkest-Timeline-2.0) - Parallel universe sequencer
