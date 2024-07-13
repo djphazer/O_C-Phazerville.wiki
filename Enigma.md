@@ -104,7 +104,7 @@ As with the Song screen, the RIGHT encoder is used to select the Track. This scr
 
 * **Track Number**
 * **Track Step Location:** Shows the Step number, and the number of times the Register has started playing during this step, after the semicolon
-* **Clock Divide value: **Specifies how many clock pulses are required to advance the Register on this track
+* **Clock Divide value:** Specifies how many clock pulses are required to advance the Register on this track
 * **One Shot/Loop:** Specifies whether the Track plays once and stops, or loops. You can set up a short looping triggered rhythm that plays alongside a longer melody; or, a looping melodic ostinato that goes on throughout a composition.
 * **Play Status:** The play icon, solid, indicates that the Track is playing. The play icon, blinking, indicates that the Track is paused, but will continue playback when the UP button is pressed. The stop icon indicates that the Track has run out of material to play.
 
