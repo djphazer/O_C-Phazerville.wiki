@@ -19,7 +19,7 @@
     * [[Global per-channel quantization|Hemisphere-Quantizer-Setup]] (with pop-up editor and performance transposition)
     * Intuitive USB MIDI In clock sync
     * Experimental [[automatic USB MIDI Out|Hemisphere-General-Settings#auto-midi-output]]
-* And [someday very soon](https://ko-fi.com/djphazer): Teensy 4.1 compatibility
+* And [someday very soon](https://ko-fi.com/djphazer): Next-gen hardware running Teensy 4.1
 
 ***
 
