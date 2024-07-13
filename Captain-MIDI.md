@@ -12,9 +12,9 @@ Blog post on Captain MIDI with SuperCollider: https://madskjeldgaard.dk/posts/he
 The back of the Ornament and Crime module has a micro USB port. This is what you use to make a MIDI connection to a USB host, usually a Windows, macOS, or Linux computer. Hemisphere Suite uses a class-compliant MIDI interface, which should be recognized as "Hemisphere" by your operating system and DAW/MIDI software.
 
 ## Basic Controls and Navigation
-* Right Encoder: Selects parameter or value. Pushing the right encoder switches between parameter selection and value editing.
-* Left Encoder: Selects Setup screen (Assign, Channel, Transpose, Range High, Range Low). Pushing the left encoder toggles between the Setup screen and the Log Display. When the log is displayed, the left encoder scrolls through the last 100 MIDI events sent and/or received. A left encoder button long-press (held for about 2 seconds, and released) initiates a Panic! function: Captain MIDI sends Note Off for all notes and on all channels.
-* Up/Down Buttons: Selects which Setup (from 1-4) is active. If the down button is long-pressed, the active Setup may be copied to another Setup.
+* RIGHT encoder: Selects parameter or value. Pushing the RIGHT encoder switches between parameter selection and value editing.
+* LEFT encoder: Selects Setup screen (Assign, Channel, Transpose, Range High, Range Low). Pushing the LEFT encoder toggles between the Setup screen and the Log Display. When the log is displayed, the LEFT encoder scrolls through the last 100 MIDI events sent and/or received. A LEFT encoder button long-press (held for about 2 seconds, and released) initiates a Panic! function: Captain MIDI sends Note Off for all notes and on all channels.
+* UP/DOWN buttons: Selects which Setup (from 1-4) is active. If the DOWN button is long-pressed, the active Setup may be copied to another Setup.
 
 ## Setup Screen Basics
 Each of the Setup screens has eight parameters. The input or output (I/O) name is shown on the left, and the value is on the right. The parameters are arranged in groups of four, with the MIDI-to-CV parameters and then CV-to-MIDI parameters:
@@ -68,21 +68,21 @@ These screens set the low and high values transmitted or recognized by the assig
 Range screens are note-specific screens, and only assignments set to Note or Legato, and have a MIDI channel set, will be shown.
 
 ## Setups
-Captain MIDI has four independent Setups. A Setup consists of information for assignments, channels, transposition, and note range for all eight inputs and outputs. Use the Up and Down buttons to change the active Setup. The active Setup number is shown at the top of all of the Setup screens.
+Captain MIDI has four independent Setups. A Setup consists of information for assignments, channels, transposition, and note range for all eight inputs and outputs. Use the UP and DOWN buttons to change the active Setup. The active Setup number is shown at the top of all of the Setup screens.
 
 ### Copying Setups
-To copy the information for the active Setup to another Setup, long-press the Down button. When you release the button, a Copy screen will open. Choose the copy's destination with the Up and Down buttons, and then push the right encoder ("[Copy]") to execute the copy. To leave the Copy screen without changing any data, push the left encoder ("[Cancel]") or long-press the Down button again.
+To copy the information for the active Setup to another Setup, long-press the DOWN button. When you release the button, a Copy screen will open. Choose the copy's destination with the UP and DOWN buttons, and then push the RIGHT encoder ("[Copy]") to execute the copy. To leave the Copy screen without changing any data, push the LEFT encoder ("[Cancel]") or long-press the DOWN button again.
 
-If you select a Setup as its own copy destination, the display will change to a SysEx dump screen. The right encoder option becomes "[Dump]". If you push the right encoder, Captain MIDI will send a system exclusive file containing the data for the active Setup.
+If you select a Setup as its own copy destination, the display will change to a SysEx dump screen. The RIGHT encoder option becomes "[Dump]". If you push the RIGHT encoder, Captain MIDI will send a system exclusive file containing the data for the active Setup.
 
 ### Saving Setups
 There are two ways to save Setup data.
 
-Save all four Setups in the module: Long-press the left encoder to get to the main menu, then long-press the left encoder again to save data for all apps. A bar indicator will confirm the save operation. The Ornament and Crime module will recall the saved Setups on power-up.
+Save all four Setups in the module: Long-press the LEFT encoder to get to the main menu, then long-press the LEFT encoder again to save data for all apps. A bar indicator will confirm the save operation. The Ornament and Crime module will recall the saved Setups on power-up.
 
 Save using MIDI system exclusive: Follow the SysEx dump procedure from the Copying Setups section above, and capture the system exclusive dump with SysEx librarian software. To restore a Setup from a SysEx dump, simply send the SysEx file back to the module whenever Captain MIDI is running.
 
-_Shortcut: When you long-press the right encoder to go to the main menu, the current Setup's data also is dumped via SysEx._
+_Shortcut: When you long-press the RIGHT encoder to go to the main menu, the current Setup's data also is dumped via SysEx._
 
 Notes about System Exclusive:
 
@@ -91,12 +91,12 @@ Notes about System Exclusive:
 * Data received from a SysEx dump will overwrite Setups in memory, but not data saved via the first save method; that is, unless you long-press to save the new Setup data, Captain MIDI will return to its previously-saved state at the next power-up.
 
 ## Log Display
-Captain MIDI logs the most recent 100 MIDI messages, in and out. Push the left encoder button to see the MIDI log. When the log is being displayed, use the left encoder to scroll through the events. Push the left encoder button again to return to the Setup screens.
+Captain MIDI logs the most recent 100 MIDI messages, in and out. Push the LEFT encoder button to see the MIDI log. When the log is being displayed, use the LEFT encoder to scroll through the events. Push the LEFT encoder button again to return to the Setup screens.
 
 Captain MIDI can be used to identify the applications associated with Hemisphere Suite system exclusive data. Open the log and send the system exclusive file to Captain MIDI. If it's a Hemisphere Suite file, Captain MIDI will identify it. Note that SysEx messages are logged only while you are viewing the Log Display.
 
 ## Panic! Function
-Long-press the left encoder if notes get hung. Captain MIDI will send Note Off messages on all 16 MIDI channels for all MIDI notes.
+Long-press the LEFT encoder if notes get hung. Captain MIDI will send Note Off messages on all 16 MIDI channels for all MIDI notes.
 
 ## Credits
 App © 2018-2022 by Jason Justian and Beige Maze Laboratories. Wiki text by [Chysn](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Captain-MIDI), under MIT License
