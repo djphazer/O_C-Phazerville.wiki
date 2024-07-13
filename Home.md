@@ -54,7 +54,7 @@ You can find links to documentation for (almost) every single O_C function on th
 
 ## New to Ornament and Crime?
 
-**_Ornament and Crime_** is a Polymorphic CV Generator — a swiss army knife of modular control voltage. It can perform as an _excellent_ sequencer, envelope generator, quantizer, and [[much more|App-and-Applet-Index#apps-and-applets-by-function]] via its many apps and applets.
+**_Ornament and Crime_** is a Polymorphic CV Generator — a swiss army knife of modular control voltage. It can perform as an _excellent_ sequencer, envelope generator, quantizer, MIDI-to-CV and/or CV-to-MIDI interface, and [[much more|App-and-Applet-Index#apps-and-applets-by-function]] via its many apps and applets.
 
 **_o_C_** is a **collaborative open-source project** originated by [Patrick Dowling, mxmxmx, and Tim Churches](https://ornament-and-cri.me/), and extended by many contributors (special thanks to [Chysn](https://github.com/Chysn/O_C-Hemisphere) for the original Hemisphere Suite). The **_Phazerville_** firmware optimizes the code base so that more apps can fit on the original hardware (which come in many flavours, for Eurorack and otherwise — _See [[Build Choices]]_), and paves the way for new hardware on the Teensy 4.1 platform.
 
