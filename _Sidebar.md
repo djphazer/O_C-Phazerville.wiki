@@ -29,7 +29,7 @@
  * [[Scenes|Scenes]]
  * [[Captain MIDI]]
  * [[Pong]]
- * [Enigma](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Enigma)
+ * [[Enigma]]
  * [The Darkest Timeline](https://github.com/Chysn/O_C-HemisphereSuite/wiki/The-Darkest-Timeline-2.0)
  * [Neural Net](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Neural-Net)
  * [Scale Editor](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Scale-Editor)
