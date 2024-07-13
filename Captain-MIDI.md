@@ -99,4 +99,4 @@ Captain MIDI can be used to identify the applications associated with Hemisphere
 Long-press the left encoder if notes get hung. Captain MIDI will send Note Off messages on all 16 MIDI channels for all MIDI notes.
 
 ## Credits
-App and wiki text © 2018-2022 by Jason Justian and Beige Maze Laboratories, under MIT License
+Original app © 2018-2022 by Jason Justian and Beige Maze Laboratories. Wiki text by Chysn, under MIT License
