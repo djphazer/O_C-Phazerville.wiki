@@ -25,7 +25,7 @@ _Note: Some applets (eg. Button2) override the default cursor behaviour, usually
 
 Setting the cursor configuration to **"modal + wrap"** will allow infinite looping scrolling: the cursor will wrap from the last parameter to the first, and vice versa.
 
-Setting the cursor to simply **"modal"** will prevent this looped scrolling, terminating at the beginning and end of the parameter list.
+Setting the cursor to simply **"modal"** will prevent looped scrolling, terminating at the beginning and end of the parameter list.
 
 ***
 
