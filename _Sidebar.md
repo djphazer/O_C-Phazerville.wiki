@@ -28,7 +28,7 @@
  * [[Calibr8or|Calibr8or]]
  * [[Scenes|Scenes]]
  * [[Captain MIDI]]
- * [Pong](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Pong)
+ * [[Pong]]
  * [Enigma](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Enigma)
  * [The Darkest Timeline](https://github.com/Chysn/O_C-HemisphereSuite/wiki/The-Darkest-Timeline-2.0)
  * [Neural Net](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Neural-Net)
