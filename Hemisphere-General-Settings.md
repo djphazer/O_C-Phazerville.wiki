@@ -21,9 +21,11 @@ Options are:
 ### Cursor Wrap
 As of v1.7, the Legacy cursor mode (press encoder to step to next parameter) has been removed.
 
-Most applets use a **modal** edit cursor: rotate encoder to move cursor, push to toggle editing, rotate to edit parameter, push again to untoggle editing. Some applets (eg. Button2) override the default cursor behaviour, usually to enable different functionality when scrolling CW versus CCW.
+Most applets use a **modal** edit cursor: rotate encoder to move cursor, push to toggle editing, rotate to edit parameter, push again to untoggle editing.
 
 Setting the cursor configuration to **"modal + wrap"** will allow infinite looping scrolling: the cursor will wrap from the last parameter to the first, and vice versa. Setting the cursor to **"modal"** will prevent this looped scrolling, terminating at the beginning and end of the parameter list.
+
+_Note: Some applets (eg. Button2) override the default cursor behaviour, usually to enable different functionality when scrolling CW versus CCW._
 
 ***
 
