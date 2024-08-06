@@ -1,3 +1,6 @@
+# New Website
+This Wiki is being migrated to **[firmware.phazerville.com](https://firmware.phazerville.com/)** (published from the `wiki-docs` code branch)
+
 # Phazerville Suite
 #### _Note from the Mayor:_
 > Thanks for checking out my firmware. I've basically tried to hoard all the notable Apps and Applets in one repo! All the full-screen apps from [Hemisphere](https://github.com/Chysn/O_C-HemisphereSuite/wiki) are here, plus all of the [stock O&C firmware](https://ornament-and-cri.me/user-manual-v1_3/) apps and a few new ones, albeit in limited combinations depending on which .hex file you grabbed from the [Release page](https://github.com/djphazer/O_C-Phazerville/releases) (now version 1.7.1).
