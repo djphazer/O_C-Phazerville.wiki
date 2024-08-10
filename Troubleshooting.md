@@ -1,8 +1,12 @@
-If applets like Stairs, Carpeggio or Shredder appear unresponsive, you might need to [calibrate your ADC](https://www.youtube.com/shorts/AIadpDclP7M) to eliminate an offset on the inputs. This can be done without a fancy multimeter - go to the **[[Setup / About|Setup-About]]** app and just skip all the other Calibration steps. Simply unplug all CV/Trigger inputs and outputs, enter the Calibration routine and ensure that all ADC values are around 0v (-1v < > +1v).
-
+# New Website
+This Wiki has been migrated to **[firmware.phazerville.com](https://firmware.phazerville.com/Troubleshooting)**
 
 ***
 
+## Troubleshooting Tips
+If applets like Stairs, Carpeggio or Shredder appear unresponsive, you might need to [calibrate your ADC](https://www.youtube.com/shorts/AIadpDclP7M) to eliminate an offset on the inputs. This can be done without a fancy multimeter - go to the **[[Setup / About|Setup-About]]** app and just skip all the other Calibration steps. Simply unplug all CV/Trigger inputs and outputs, enter the Calibration routine and ensure that all ADC values are around 0v (-1v < > +1v).
+
+***
 
 If your encoders don't rotate the way you expect, you can flip the behaviour of one, the other, or both as part of the [[Setup / About|Setup-About]] calibration routine.
 

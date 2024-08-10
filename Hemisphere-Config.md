@@ -1,11 +1,4 @@
-Long-press DOWN button to enter the Hemisphere Configuration menu. Short-press UP or DOWN button to exit.
+# New Website
+This Wiki has been migrated to **[firmware.phazerville.com](https://firmware.phazerville.com/Hemisphere-Config)**
 
-As of v1.7.1, the config menu is split into several pages. Rotate LEFT encoder to jump to different pages. Use RIGHT encoder to move the cursor and push to edit.
-
-* **Floating Menu:** [[Presets|Hemisphere-Presets]]
-* **Page 1:** [[General Settings|Hemisphere-General-Settings]]
-* **Page 2** [[Quantizer Set-Up|Hemisphere-Quantizer-Setup]]
-* **Page 3:** [[Input Mapping|Hemisphere-Input-Mapping]]
-* **Page 4:** [[Applet Filtering|Hemisphere-Applet-Filtering]]
-
-See also: [[Clock-Setup]]
+***
