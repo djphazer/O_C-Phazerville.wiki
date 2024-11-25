@@ -2,7 +2,9 @@ Allow me to explain my motives behind this project...
 
 ### A Brief History
 
-As a youth, I first learned the BASIC programming language on an old Apple IIc - a very procedural programming paradigm. After highschool, I studied Computer Science in undergraduate programs from 2005 to 2009, when the focus was on Object-Oriented paradigms using languages like Java. I became increasingly disenchanted with the state of the industry and job prospects, and financial troubles prevented me from completing my degree. For many years I gave up on software development entirely.
+As a youth, I first learned the BASIC programming language on an old Apple IIc - a very procedural programming paradigm. I had lots of fun with it, especially once I learned how to draw graphics using (x,y) coordinates and basic math inside a loop.
+
+After highschool, I studied Computer Science in undergraduate programs from 2005 to 2009, when the focus was on Object-Oriented paradigms using languages like Java. I became increasingly disenchanted with the state of the industry and job prospects, and financial troubles prevented me from completing my degree. For many years I gave up on software development entirely.
 
 ### Renewed Interest
 
