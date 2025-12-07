@@ -3,12 +3,14 @@
 
 ***
 
+# Development
+
 ### Roadmap
 
 * TODO: describe future goals here
 * Jump to v2.0 happens in 2026 - lots of refactoring
 
-### Development
+### Guidelines / Suggestions
 
 * TODO: rewrite API-notes.md here
 * Write code, not comments
