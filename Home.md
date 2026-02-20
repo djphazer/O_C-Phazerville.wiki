@@ -5,6 +5,10 @@
 
 # Development
 
+To customize App selection, edit `platformio.ini` (or `OC_options.h` if using Arduino IDE)
+
+To customize Applet selection, edit `hemisphere_config.h`
+
 ## Roadmap
 
 * TODO: describe future goals here
