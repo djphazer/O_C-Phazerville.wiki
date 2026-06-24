@@ -5,14 +5,33 @@
 
 # Development
 
-To customize App selection, edit `platformio.ini` (or `OC_options.h` if using Arduino IDE)
+To customize App selection, edit `apps/_config.h` directly (formerly in `OC_apps.cpp`).
+Build flags are set in `platformio.ini` for different App combos (or `OC_options.h` if using Arduino IDE).
 
-To customize Applet selection, edit `hemisphere_config.h`
+To customize Applet selection, edit `applets/_config.h` (or `hemisphere_config.h` on older branches)
+
+See also: [API-notes.md](https://github.com/djphazer/O_C-Phazerville/blob/main/API-notes.md)
 
 ## Roadmap
 
-* TODO: describe future goals here
-* Jump to v2.0 happens in 2026 - lots of refactoring
+v2.0 has landed! More ideas are scribbled in the [TODO.md](https://github.com/djphazer/O_C-Phazerville/blob/main/TODO.md) file in the repo.
+
+## T41 Multi-Boot
+The release builds now consist of 3 hex files stitched together:
+* Slot A == `T41_audio`
+* Slot B == `T41`
+* Slot X == `T41_MTP`
+
+If you build and upload only one of them, it erases all of flash from 0 up to the last page that slot will occupy. So you can safely reflash Slot A, leaving the later ones on an older version. But uploading Slot B by itself erases Slot A, killing the software bootloader.
+
+To ensure all slots work, you have to make a complete stitched build. There's a `build.sh` that does the full thing, but that includes the T40 builds. It takes like 5 minutes... for ORN8 modules, it really just needs to be the main 3 in succession:
+```
+pio run -t clean
+pio run -e T41_audio -e T41 -e T41_MTP
+```
+The MTP build also runs the Python script to assemble the 3 hex files into ONE.
+
+If you don't wanna screw around with multiboot, just use an env entry that's configured for `slot0.ld` to upload, and keep booting into Slot A only.
 
 ## Guidelines / Suggestions
 
@@ -20,8 +39,6 @@ To customize Applet selection, edit `hemisphere_config.h`
 * Less is more
 * Organize and squash your commits with `git rebase -i`
 * `git pull --rebase`
-
-TODO: rewrite API-notes.md here
 
 ### Using `CONSTRAIN()` vs `constrain()`
 Throughout the codebase, you may notice these two macros which perform a similar operation in two distinct ways:
