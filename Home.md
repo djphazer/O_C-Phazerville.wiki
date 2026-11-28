@@ -40,6 +40,8 @@ If you don't wanna screw around with multiboot, just use an env entry that's con
 * Organize and squash your commits with `git rebase -i`
 * `git pull --rebase`
 
+While rebasing, if you run into conflicts that aren't related to your own changes, you might need to use `git rebase --skip` to drop old versions of my commits.
+
 ### Using `CONSTRAIN()` vs `constrain()`
 Throughout the codebase, you may notice these two macros which perform a similar operation in two distinct ways:
 * `CONSTRAIN(param, min, max)` - reads, clamps and replaces the existing value of a variable
